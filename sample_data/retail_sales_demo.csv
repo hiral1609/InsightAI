@@ -1,0 +1,1504 @@
+order_id,order_date,customer_id,product_name,category,region,quantity,revenue,profit
+ORD-10001,2026-05-25,CUST-1065,Enterprise CRM Pro,Software,Europe,4,2626.02,1645.33
+ORD-10002,2026-05-25,CUST-1060,AI Inventory Sensor,Hardware,North America,4,793.0,287.5
+ORD-10003,2026-05-25,CUST-1065,Cloud Analytics Suite,Software,Asia Pacific,5,2128.02,1117.76
+ORD-10004,2026-05-25,CUST-1058,Enterprise CRM Pro,Software,North America,5,3785.91,2268.14
+ORD-10005,2026-05-25,CUST-1004,Security Compliance Pack,Software,Europe,4,1461.8,829.18
+ORD-10006,2026-05-25,CUST-1063,Data Pipeline Connector,Services,Europe,4,943.17,528.05
+ORD-10007,2026-05-25,CUST-1027,Executive BI Onboarding,Services,Asia Pacific,2,1162.15,507.59
+ORD-10008,2026-05-25,CUST-1060,Wireless Barcode Scanner,Hardware,North America,5,636.62,206.07
+ORD-10009,2026-05-25,CUST-1047,Executive BI Onboarding,Services,Europe,1,518.6,259.41
+ORD-10010,2026-05-25,CUST-1062,Executive BI Onboarding,Services,Europe,4,2267.57,1104.54
+ORD-10011,2026-05-26,CUST-1027,Executive BI Onboarding,Services,North America,2,1157.62,563.58
+ORD-10012,2026-05-26,CUST-1025,Data Pipeline Connector,Services,Europe,3,686.44,317.63
+ORD-10013,2026-05-26,CUST-1063,Wireless Barcode Scanner,Hardware,North America,3,342.81,99.46
+ORD-10014,2026-05-26,CUST-1013,Security Compliance Pack,Software,Asia Pacific,1,352.91,217.26
+ORD-10015,2026-05-26,CUST-1004,AI Inventory Sensor,Hardware,North America,3,611.45,247.0
+ORD-10016,2026-05-26,CUST-1060,Security Compliance Pack,Software,North America,5,1914.08,1136.82
+ORD-10017,2026-05-27,CUST-1064,AI Inventory Sensor,Hardware,Asia Pacific,4,773.64,301.79
+ORD-10018,2026-05-27,CUST-1008,AI Inventory Sensor,Hardware,Europe,7,1319.34,474.41
+ORD-10019,2026-05-27,CUST-1002,Cloud Analytics Suite,Software,North America,8,3712.88,2189.59
+ORD-10020,2026-05-27,CUST-1050,Enterprise CRM Pro,Software,North America,1,755.96,467.09
+ORD-10021,2026-05-27,CUST-1025,AI Inventory Sensor,Hardware,North America,5,1024.5,398.13
+ORD-10022,2026-05-27,CUST-1028,AI Inventory Sensor,Hardware,Europe,2,378.93,141.22
+ORD-10023,2026-05-27,CUST-1059,Smart POS Terminal,Hardware,Asia Pacific,4,1278.2,374.55
+ORD-10024,2026-05-28,CUST-1016,Enterprise CRM Pro,Software,Europe,5,3677.61,2199.42
+ORD-10025,2026-05-28,CUST-1058,Enterprise CRM Pro,Software,North America,6,4517.41,2618.98
+ORD-10026,2026-05-28,CUST-1028,Smart POS Terminal,Hardware,North America,6,2042.9,755.53
+ORD-10027,2026-05-28,CUST-1057,Wireless Barcode Scanner,Hardware,Asia Pacific,3,386.78,119.67
+ORD-10028,2026-05-28,CUST-1008,Smart POS Terminal,Hardware,North America,7,2402.98,742.32
+ORD-10029,2026-05-28,CUST-1065,Smart POS Terminal,Hardware,North America,1,296.31,104.28
+ORD-10030,2026-05-28,CUST-1026,Executive BI Onboarding,Services,North America,6,3677.41,1765.48
+ORD-10031,2026-05-28,CUST-1002,Wireless Barcode Scanner,Hardware,North America,4,506.66,123.94
+ORD-10032,2026-05-29,CUST-1020,Enterprise CRM Pro,Software,North America,4,3022.26,1796.35
+ORD-10033,2026-05-29,CUST-1058,Security Compliance Pack,Software,North America,1,338.82,188.67
+ORD-10034,2026-05-29,CUST-1060,Executive BI Onboarding,Services,Europe,4,2434.53,1257.49
+ORD-10035,2026-05-29,CUST-1005,AI Inventory Sensor,Hardware,Asia Pacific,5,1004.44,417.46
+ORD-10036,2026-05-29,CUST-1049,AI Inventory Sensor,Hardware,Europe,6,1155.09,426.82
+ORD-10037,2026-05-29,CUST-1013,Wireless Barcode Scanner,Hardware,North America,4,524.88,149.31
+ORD-10038,2026-05-29,CUST-1060,Data Pipeline Connector,Services,North America,6,1355.12,634.18
+ORD-10039,2026-05-29,CUST-1002,Wireless Barcode Scanner,Hardware,Europe,7,796.97,271.38
+ORD-10040,2026-05-29,CUST-1021,Smart POS Terminal,Hardware,North America,1,292.36,82.6
+ORD-10041,2026-05-29,CUST-1001,Executive BI Onboarding,Services,North America,6,3485.27,1628.44
+ORD-10042,2026-05-30,CUST-1002,AI Inventory Sensor,Hardware,North America,7,1299.21,423.43
+ORD-10043,2026-05-30,CUST-1004,Cloud Analytics Suite,Software,Europe,5,1953.82,1232.82
+ORD-10044,2026-05-30,CUST-1059,Executive BI Onboarding,Services,Asia Pacific,2,1188.45,610.31
+ORD-10045,2026-05-30,CUST-1064,Security Compliance Pack,Software,Europe,1,369.8,222.51
+ORD-10046,2026-05-31,CUST-1005,AI Inventory Sensor,Hardware,Europe,5,918.78,330.12
+ORD-10047,2026-05-31,CUST-1017,AI Inventory Sensor,Hardware,Asia Pacific,5,1020.52,385.46
+ORD-10048,2026-05-31,CUST-1058,Security Compliance Pack,Software,North America,6,2269.12,1444.36
+ORD-10049,2026-05-31,CUST-1020,Data Pipeline Connector,Services,Europe,2,461.03,250.51
+ORD-10050,2026-05-31,CUST-1010,Executive BI Onboarding,Services,Asia Pacific,7,4100.8,1763.91
+ORD-10051,2026-06-01,CUST-1052,Cloud Analytics Suite,Software,Europe,3,1290.9,789.61
+ORD-10052,2026-06-01,CUST-1056,Security Compliance Pack,Software,Europe,1,339.82,188.28
+ORD-10053,2026-06-01,CUST-1055,Security Compliance Pack,Software,North America,3,1160.85,720.36
+ORD-10054,2026-06-01,CUST-1061,Executive BI Onboarding,Services,Asia Pacific,4,2184.24,999.8
+ORD-10055,2026-06-01,CUST-1001,Smart POS Terminal,Hardware,North America,9,2780.69,1022.08
+ORD-10056,2026-06-01,CUST-1061,AI Inventory Sensor,Hardware,Europe,5,939.68,343.14
+ORD-10057,2026-06-01,CUST-1065,Executive BI Onboarding,Services,Asia Pacific,3,1798.68,892.95
+ORD-10058,2026-06-01,CUST-1047,Cloud Analytics Suite,Software,North America,5,1937.17,1112.94
+ORD-10059,2026-06-01,CUST-1025,Executive BI Onboarding,Services,North America,2,1078.42,571.79
+ORD-10060,2026-06-01,CUST-1004,AI Inventory Sensor,Hardware,Asia Pacific,7,1264.93,531.81
+ORD-10061,2026-06-01,CUST-1059,Security Compliance Pack,Software,North America,4,1512.04,832.91
+ORD-10062,2026-06-01,CUST-1009,Executive BI Onboarding,Services,North America,4,2365.78,1049.9
+ORD-10063,2026-06-02,CUST-1059,Enterprise CRM Pro,Software,Europe,6,4446.72,2520.7
+ORD-10064,2026-06-02,CUST-1059,Enterprise CRM Pro,Software,Asia Pacific,5,3602.72,2379.8
+ORD-10065,2026-06-02,CUST-1001,AI Inventory Sensor,Hardware,North America,8,1582.18,625.91
+ORD-10066,2026-06-03,CUST-1063,Cloud Analytics Suite,Software,North America,3,1202.83,638.71
+ORD-10067,2026-06-03,CUST-1063,Executive BI Onboarding,Services,North America,3,1776.75,881.92
+ORD-10068,2026-06-03,CUST-1063,Wireless Barcode Scanner,Hardware,North America,4,497.09,156.07
+ORD-10069,2026-06-03,CUST-1060,Smart POS Terminal,Hardware,Europe,1,316.72,104.04
+ORD-10070,2026-06-03,CUST-1005,Security Compliance Pack,Software,North America,8,2825.11,1670.62
+ORD-10071,2026-06-03,CUST-1021,Wireless Barcode Scanner,Hardware,Europe,1,115.62,34.75
+ORD-10072,2026-06-03,CUST-1003,AI Inventory Sensor,Hardware,North America,5,892.73,347.0
+ORD-10073,2026-06-03,CUST-1062,AI Inventory Sensor,Hardware,Europe,4,777.36,278.25
+ORD-10074,2026-06-04,CUST-1001,Cloud Analytics Suite,Software,Asia Pacific,3,1243.4,672.38
+ORD-10075,2026-06-04,CUST-1004,Executive BI Onboarding,Services,Asia Pacific,7,4201.54,1952.34
+ORD-10076,2026-06-04,CUST-1002,Executive BI Onboarding,Services,Europe,6,3668.56,1979.03
+ORD-10077,2026-06-04,CUST-1056,AI Inventory Sensor,Hardware,North America,1,184.55,73.25
+ORD-10078,2026-06-04,CUST-1008,Executive BI Onboarding,Services,North America,6,3145.5,1636.78
+ORD-10079,2026-06-04,CUST-1049,Enterprise CRM Pro,Software,Latin America,6,4561.7,2632.06
+ORD-10080,2026-06-04,CUST-1005,Data Pipeline Connector,Services,North America,10,2416.21,1247.54
+ORD-10081,2026-06-04,CUST-1060,Security Compliance Pack,Software,North America,6,2087.79,1200.58
+ORD-10082,2026-06-04,CUST-1055,Cloud Analytics Suite,Software,Europe,3,1180.4,648.32
+ORD-10083,2026-06-04,CUST-1057,Wireless Barcode Scanner,Hardware,Europe,3,386.13,91.5
+ORD-10084,2026-06-04,CUST-1057,Executive BI Onboarding,Services,North America,3,1796.68,858.65
+ORD-10085,2026-06-04,CUST-1056,Data Pipeline Connector,Services,Asia Pacific,3,746.95,419.81
+ORD-10086,2026-06-04,CUST-1026,Security Compliance Pack,Software,North America,4,1355.03,796.52
+ORD-10087,2026-06-04,CUST-1010,Security Compliance Pack,Software,Europe,3,1034.99,561.98
+ORD-10088,2026-06-04,CUST-1027,Data Pipeline Connector,Services,Europe,1,221.15,109.11
+ORD-10089,2026-06-05,CUST-1063,Data Pipeline Connector,Services,Asia Pacific,3,680.24,316.25
+ORD-10090,2026-06-05,CUST-1064,Data Pipeline Connector,Services,Europe,6,1606.44,818.3
+ORD-10091,2026-06-05,CUST-1003,AI Inventory Sensor,Hardware,Asia Pacific,7,1430.9,599.13
+ORD-10092,2026-06-05,CUST-1028,Wireless Barcode Scanner,Hardware,North America,1,113.02,35.15
+ORD-10093,2026-06-05,CUST-1063,Wireless Barcode Scanner,Hardware,Asia Pacific,5,648.1,152.87
+ORD-10094,2026-06-05,CUST-1049,Executive BI Onboarding,Services,North America,6,3038.97,1464.04
+ORD-10095,2026-06-05,CUST-1023,Smart POS Terminal,Hardware,North America,5,1634.2,504.18
+ORD-10096,2026-06-05,CUST-1025,Security Compliance Pack,Software,Asia Pacific,6,2116.34,1292.74
+ORD-10097,2026-06-05,CUST-1061,AI Inventory Sensor,Hardware,North America,6,1040.03,375.48
+ORD-10098,2026-06-05,CUST-1062,Enterprise CRM Pro,Software,Asia Pacific,6,3995.43,2433.03
+ORD-10099,2026-06-05,CUST-1059,Data Pipeline Connector,Services,Europe,6,1496.22,758.71
+ORD-10100,2026-06-05,CUST-1017,Executive BI Onboarding,Services,Latin America,1,546.19,233.8
+ORD-10101,2026-06-05,CUST-1014,Smart POS Terminal,Hardware,North America,6,1838.9,607.66
+ORD-10102,2026-06-05,CUST-1062,Executive BI Onboarding,Services,Latin America,4,2149.2,1134.0
+ORD-10103,2026-06-05,CUST-1060,AI Inventory Sensor,Hardware,North America,2,395.33,154.53
+ORD-10104,2026-06-05,CUST-1026,Data Pipeline Connector,Services,Europe,2,472.56,226.19
+ORD-10105,2026-06-05,CUST-1057,Smart POS Terminal,Hardware,North America,2,667.59,222.04
+ORD-10106,2026-06-05,CUST-1063,Wireless Barcode Scanner,Hardware,Europe,5,649.76,219.82
+ORD-10107,2026-06-06,CUST-1028,Smart POS Terminal,Hardware,Europe,1,344.71,100.78
+ORD-10108,2026-06-06,CUST-1006,Cloud Analytics Suite,Software,North America,5,2148.76,1197.95
+ORD-10109,2026-06-06,CUST-1007,AI Inventory Sensor,Hardware,North America,7,1372.23,473.2
+ORD-10110,2026-06-06,CUST-1015,Cloud Analytics Suite,Software,North America,3,1159.62,618.6
+ORD-10111,2026-06-07,CUST-1020,Cloud Analytics Suite,Software,Europe,3,1355.91,841.94
+ORD-10112,2026-06-07,CUST-1021,AI Inventory Sensor,Hardware,North America,2,375.91,151.11
+ORD-10113,2026-06-07,CUST-1060,Smart POS Terminal,Hardware,North America,3,941.3,343.94
+ORD-10114,2026-06-08,CUST-1002,Cloud Analytics Suite,Software,North America,4,1626.79,957.05
+ORD-10115,2026-06-08,CUST-1062,Data Pipeline Connector,Services,Europe,1,261.76,139.86
+ORD-10116,2026-06-08,CUST-1060,AI Inventory Sensor,Hardware,Asia Pacific,2,408.39,152.96
+ORD-10117,2026-06-08,CUST-1059,Smart POS Terminal,Hardware,Europe,3,1006.85,320.39
+ORD-10118,2026-06-09,CUST-1004,Executive BI Onboarding,Services,North America,7,4087.23,2078.89
+ORD-10119,2026-06-09,CUST-1050,Wireless Barcode Scanner,Hardware,Asia Pacific,2,227.7,71.31
+ORD-10120,2026-06-09,CUST-1048,Enterprise CRM Pro,Software,North America,6,3756.87,2111.32
+ORD-10121,2026-06-09,CUST-1010,Data Pipeline Connector,Services,Europe,8,2104.47,1103.47
+ORD-10122,2026-06-09,CUST-1007,Enterprise CRM Pro,Software,North America,6,3994.12,2554.78
+ORD-10123,2026-06-09,CUST-1057,Security Compliance Pack,Software,North America,1,394.12,224.82
+ORD-10124,2026-06-10,CUST-1052,Enterprise CRM Pro,Software,Asia Pacific,3,1915.18,1276.96
+ORD-10125,2026-06-10,CUST-1004,Executive BI Onboarding,Services,Asia Pacific,7,3679.4,1633.45
+ORD-10126,2026-06-10,CUST-1009,Security Compliance Pack,Software,Latin America,5,1920.06,1239.21
+ORD-10127,2026-06-10,CUST-1061,Executive BI Onboarding,Services,Europe,4,2368.5,1156.76
+ORD-10128,2026-06-10,CUST-1063,Executive BI Onboarding,Services,North America,6,3562.74,1539.04
+ORD-10129,2026-06-10,CUST-1003,Cloud Analytics Suite,Software,Asia Pacific,6,2508.48,1520.94
+ORD-10130,2026-06-10,CUST-1026,Security Compliance Pack,Software,North America,3,1119.09,659.25
+ORD-10131,2026-06-10,CUST-1062,Data Pipeline Connector,Services,Europe,3,690.73,349.0
+ORD-10132,2026-06-10,CUST-1004,Smart POS Terminal,Hardware,North America,5,1531.24,604.21
+ORD-10133,2026-06-10,CUST-1060,Executive BI Onboarding,Services,North America,4,2146.37,953.53
+ORD-10134,2026-06-11,CUST-1003,Security Compliance Pack,Software,Europe,3,1158.8,747.66
+ORD-10135,2026-06-11,CUST-1063,Smart POS Terminal,Hardware,Latin America,6,2065.72,596.21
+ORD-10136,2026-06-11,CUST-1048,AI Inventory Sensor,Hardware,North America,3,604.48,238.17
+ORD-10137,2026-06-11,CUST-1001,Cloud Analytics Suite,Software,Europe,4,1831.85,1080.99
+ORD-10138,2026-06-11,CUST-1026,Enterprise CRM Pro,Software,Asia Pacific,3,2041.98,1329.74
+ORD-10139,2026-06-11,CUST-1064,Cloud Analytics Suite,Software,North America,3,1385.02,736.9
+ORD-10140,2026-06-11,CUST-1063,Cloud Analytics Suite,Software,North America,2,842.28,483.45
+ORD-10141,2026-06-12,CUST-1024,Cloud Analytics Suite,Software,Europe,3,1294.42,740.6
+ORD-10142,2026-06-12,CUST-1002,Data Pipeline Connector,Services,North America,7,1865.88,894.93
+ORD-10143,2026-06-12,CUST-1002,AI Inventory Sensor,Hardware,Europe,6,1047.61,450.5
+ORD-10144,2026-06-12,CUST-1047,Cloud Analytics Suite,Software,North America,3,1260.11,735.69
+ORD-10145,2026-06-12,CUST-1060,Executive BI Onboarding,Services,Latin America,5,2787.82,1222.03
+ORD-10146,2026-06-12,CUST-1021,Executive BI Onboarding,Services,Latin America,1,543.66,280.17
+ORD-10147,2026-06-12,CUST-1063,Executive BI Onboarding,Services,Asia Pacific,5,3038.08,1435.67
+ORD-10148,2026-06-12,CUST-1006,Enterprise CRM Pro,Software,Europe,8,5072.32,3119.43
+ORD-10149,2026-06-12,CUST-1008,Smart POS Terminal,Hardware,North America,6,2054.13,653.83
+ORD-10150,2026-06-12,CUST-1016,AI Inventory Sensor,Hardware,Asia Pacific,4,769.55,289.92
+ORD-10151,2026-06-13,CUST-1062,Security Compliance Pack,Software,Asia Pacific,2,738.92,457.54
+ORD-10152,2026-06-13,CUST-1064,Security Compliance Pack,Software,North America,3,1153.12,678.47
+ORD-10153,2026-06-13,CUST-1053,Security Compliance Pack,Software,Asia Pacific,5,1806.95,1116.06
+ORD-10154,2026-06-13,CUST-1019,Security Compliance Pack,Software,North America,3,1020.77,562.45
+ORD-10155,2026-06-13,CUST-1055,Smart POS Terminal,Hardware,Europe,2,610.89,185.55
+ORD-10156,2026-06-14,CUST-1016,Cloud Analytics Suite,Software,North America,5,2314.34,1259.7
+ORD-10157,2026-06-14,CUST-1062,Security Compliance Pack,Software,Asia Pacific,4,1398.27,860.02
+ORD-10158,2026-06-14,CUST-1062,Data Pipeline Connector,Services,North America,3,761.1,352.23
+ORD-10159,2026-06-14,CUST-1051,Data Pipeline Connector,Services,Asia Pacific,3,797.17,448.39
+ORD-10160,2026-06-14,CUST-1055,AI Inventory Sensor,Hardware,North America,3,580.77,209.13
+ORD-10161,2026-06-15,CUST-1006,AI Inventory Sensor,Hardware,Europe,8,1616.33,549.75
+ORD-10162,2026-06-15,CUST-1059,Smart POS Terminal,Hardware,North America,1,293.78,109.56
+ORD-10163,2026-06-15,CUST-1019,Wireless Barcode Scanner,Hardware,North America,6,690.13,171.48
+ORD-10164,2026-06-15,CUST-1061,Cloud Analytics Suite,Software,Europe,2,784.5,420.93
+ORD-10165,2026-06-15,CUST-1019,Security Compliance Pack,Software,Asia Pacific,6,2273.81,1258.38
+ORD-10166,2026-06-15,CUST-1025,Executive BI Onboarding,Services,North America,4,2244.34,1127.42
+ORD-10167,2026-06-15,CUST-1059,Data Pipeline Connector,Services,Europe,6,1473.54,694.66
+ORD-10168,2026-06-15,CUST-1024,Executive BI Onboarding,Services,Latin America,2,1105.45,471.11
+ORD-10169,2026-06-15,CUST-1016,AI Inventory Sensor,Hardware,Europe,5,1004.94,420.62
+ORD-10170,2026-06-15,CUST-1061,Security Compliance Pack,Software,North America,5,1832.85,1186.15
+ORD-10171,2026-06-15,CUST-1065,Wireless Barcode Scanner,Hardware,North America,1,114.08,33.55
+ORD-10172,2026-06-15,CUST-1001,Smart POS Terminal,Hardware,North America,3,999.68,284.09
+ORD-10173,2026-06-15,CUST-1007,Smart POS Terminal,Hardware,Asia Pacific,2,677.14,256.48
+ORD-10174,2026-06-16,CUST-1060,AI Inventory Sensor,Hardware,North America,6,1040.29,354.9
+ORD-10175,2026-06-16,CUST-1059,Cloud Analytics Suite,Software,North America,3,1408.78,755.76
+ORD-10176,2026-06-16,CUST-1022,Security Compliance Pack,Software,Europe,2,802.89,517.66
+ORD-10177,2026-06-16,CUST-1005,Security Compliance Pack,Software,North America,8,3072.8,1868.17
+ORD-10178,2026-06-16,CUST-1061,Smart POS Terminal,Hardware,Europe,5,1434.24,410.1
+ORD-10179,2026-06-16,CUST-1021,Security Compliance Pack,Software,Europe,2,771.54,493.16
+ORD-10180,2026-06-16,CUST-1024,AI Inventory Sensor,Hardware,Europe,2,379.02,135.6
+ORD-10181,2026-06-16,CUST-1006,AI Inventory Sensor,Hardware,Europe,4,712.22,304.36
+ORD-10182,2026-06-16,CUST-1063,Wireless Barcode Scanner,Hardware,North America,1,121.83,41.7
+ORD-10183,2026-06-16,CUST-1005,AI Inventory Sensor,Hardware,North America,6,1172.05,405.17
+ORD-10184,2026-06-17,CUST-1015,Enterprise CRM Pro,Software,North America,1,674.2,398.98
+ORD-10185,2026-06-17,CUST-1063,Security Compliance Pack,Software,North America,1,338.39,187.09
+ORD-10186,2026-06-17,CUST-1051,Security Compliance Pack,Software,North America,1,392.57,247.52
+ORD-10187,2026-06-17,CUST-1064,Cloud Analytics Suite,Software,Europe,3,1260.32,704.36
+ORD-10188,2026-06-17,CUST-1057,Cloud Analytics Suite,Software,Latin America,5,2003.54,1277.13
+ORD-10189,2026-06-18,CUST-1048,Security Compliance Pack,Software,Asia Pacific,4,1442.5,853.65
+ORD-10190,2026-06-18,CUST-1064,Smart POS Terminal,Hardware,Europe,6,1856.84,593.28
+ORD-10191,2026-06-18,CUST-1019,Smart POS Terminal,Hardware,Europe,2,639.15,203.56
+ORD-10192,2026-06-18,CUST-1020,Executive BI Onboarding,Services,North America,1,524.27,265.69
+ORD-10193,2026-06-18,CUST-1051,Security Compliance Pack,Software,North America,5,1748.67,1117.78
+ORD-10194,2026-06-18,CUST-1048,Wireless Barcode Scanner,Hardware,Latin America,5,558.31,191.76
+ORD-10195,2026-06-18,CUST-1051,Wireless Barcode Scanner,Hardware,Latin America,6,667.95,208.17
+ORD-10196,2026-06-18,CUST-1004,Cloud Analytics Suite,Software,Europe,6,2568.59,1479.23
+ORD-10197,2026-06-19,CUST-1060,Wireless Barcode Scanner,Hardware,North America,3,369.83,127.91
+ORD-10198,2026-06-19,CUST-1010,Cloud Analytics Suite,Software,Asia Pacific,9,4141.48,2339.67
+ORD-10199,2026-06-19,CUST-1012,Cloud Analytics Suite,Software,Asia Pacific,2,937.8,555.99
+ORD-10200,2026-06-19,CUST-1013,Data Pipeline Connector,Services,Europe,3,679.45,377.35
+ORD-10201,2026-06-19,CUST-1026,Enterprise CRM Pro,Software,North America,5,3144.3,1957.18
+ORD-10202,2026-06-19,CUST-1053,Wireless Barcode Scanner,Hardware,Europe,1,126.44,34.8
+ORD-10203,2026-06-20,CUST-1013,AI Inventory Sensor,Hardware,North America,2,410.5,151.31
+ORD-10204,2026-06-20,CUST-1060,Cloud Analytics Suite,Software,Asia Pacific,1,441.14,275.52
+ORD-10205,2026-06-20,CUST-1022,Security Compliance Pack,Software,Europe,3,1109.07,731.13
+ORD-10206,2026-06-20,CUST-1003,Cloud Analytics Suite,Software,Latin America,8,3698.01,1942.99
+ORD-10207,2026-06-21,CUST-1047,Smart POS Terminal,Hardware,North America,6,1922.29,629.87
+ORD-10208,2026-06-21,CUST-1062,Wireless Barcode Scanner,Hardware,North America,2,229.89,60.77
+ORD-10209,2026-06-21,CUST-1007,Smart POS Terminal,Hardware,Latin America,7,2356.63,935.84
+ORD-10210,2026-06-21,CUST-1063,Executive BI Onboarding,Services,Asia Pacific,1,593.54,288.15
+ORD-10211,2026-06-22,CUST-1064,Data Pipeline Connector,Services,Europe,6,1334.93,639.3
+ORD-10212,2026-06-22,CUST-1064,Data Pipeline Connector,Services,North America,2,491.11,281.08
+ORD-10213,2026-06-22,CUST-1010,Wireless Barcode Scanner,Hardware,North America,4,447.68,113.45
+ORD-10214,2026-06-22,CUST-1053,Enterprise CRM Pro,Software,Latin America,4,2612.22,1713.8
+ORD-10215,2026-06-22,CUST-1063,Executive BI Onboarding,Services,Europe,6,3265.61,1407.05
+ORD-10216,2026-06-22,CUST-1060,AI Inventory Sensor,Hardware,Europe,6,1192.31,458.87
+ORD-10217,2026-06-22,CUST-1014,AI Inventory Sensor,Hardware,North America,4,780.38,290.43
+ORD-10218,2026-06-22,CUST-1003,Wireless Barcode Scanner,Hardware,Asia Pacific,9,1034.19,251.18
+ORD-10219,2026-06-22,CUST-1052,Data Pipeline Connector,Services,Europe,6,1611.31,835.23
+ORD-10220,2026-06-22,CUST-1028,AI Inventory Sensor,Hardware,Europe,1,192.14,66.74
+ORD-10221,2026-06-23,CUST-1061,Security Compliance Pack,Software,Europe,5,1781.16,1103.43
+ORD-10222,2026-06-23,CUST-1063,Executive BI Onboarding,Services,Europe,3,1658.28,858.08
+ORD-10223,2026-06-23,CUST-1020,Smart POS Terminal,Hardware,Asia Pacific,4,1325.61,392.03
+ORD-10224,2026-06-23,CUST-1048,Enterprise CRM Pro,Software,North America,5,3736.39,2214.6
+ORD-10225,2026-06-23,CUST-1002,Data Pipeline Connector,Services,Latin America,3,704.35,368.75
+ORD-10226,2026-06-23,CUST-1065,Enterprise CRM Pro,Software,Asia Pacific,6,4045.47,2497.71
+ORD-10227,2026-06-23,CUST-1015,Enterprise CRM Pro,Software,North America,2,1285.82,804.96
+ORD-10228,2026-06-23,CUST-1023,Wireless Barcode Scanner,Hardware,North America,2,256.7,84.15
+ORD-10229,2026-06-23,CUST-1060,Wireless Barcode Scanner,Hardware,Europe,2,238.12,59.81
+ORD-10230,2026-06-24,CUST-1004,Executive BI Onboarding,Services,North America,8,4866.4,2334.66
+ORD-10231,2026-06-24,CUST-1063,Executive BI Onboarding,Services,Asia Pacific,3,1811.63,958.41
+ORD-10232,2026-06-24,CUST-1024,Data Pipeline Connector,Services,Asia Pacific,1,221.56,114.61
+ORD-10233,2026-06-24,CUST-1052,AI Inventory Sensor,Hardware,Europe,5,1005.77,334.96
+ORD-10234,2026-06-24,CUST-1059,Data Pipeline Connector,Services,North America,6,1611.31,909.99
+ORD-10235,2026-06-24,CUST-1027,Cloud Analytics Suite,Software,North America,5,2186.65,1383.4
+ORD-10236,2026-06-24,CUST-1054,Smart POS Terminal,Hardware,North America,2,591.46,179.46
+ORD-10237,2026-06-25,CUST-1057,Security Compliance Pack,Software,North America,6,2088.83,1197.2
+ORD-10238,2026-06-25,CUST-1011,Wireless Barcode Scanner,Hardware,Latin America,3,362.34,94.34
+ORD-10239,2026-06-25,CUST-1024,Wireless Barcode Scanner,Hardware,Asia Pacific,5,577.57,133.14
+ORD-10240,2026-06-25,CUST-1065,Wireless Barcode Scanner,Hardware,Europe,1,115.39,33.73
+ORD-10241,2026-06-25,CUST-1025,Executive BI Onboarding,Services,North America,3,1640.61,726.23
+ORD-10242,2026-06-25,CUST-1018,Executive BI Onboarding,Services,North America,3,1802.4,895.92
+ORD-10243,2026-06-25,CUST-1023,Executive BI Onboarding,Services,Latin America,4,2430.27,1092.42
+ORD-10244,2026-06-25,CUST-1065,AI Inventory Sensor,Hardware,Asia Pacific,1,187.52,64.52
+ORD-10245,2026-06-26,CUST-1010,Cloud Analytics Suite,Software,Europe,7,2939.53,1540.94
+ORD-10246,2026-06-26,CUST-1060,Cloud Analytics Suite,Software,Europe,1,463.46,288.33
+ORD-10247,2026-06-26,CUST-1006,Enterprise CRM Pro,Software,Asia Pacific,5,3335.94,2115.89
+ORD-10248,2026-06-26,CUST-1002,Wireless Barcode Scanner,Hardware,Asia Pacific,6,767.29,217.1
+ORD-10249,2026-06-26,CUST-1058,Security Compliance Pack,Software,Asia Pacific,5,1951.38,1229.22
+ORD-10250,2026-06-26,CUST-1003,Data Pipeline Connector,Services,North America,5,1225.27,649.29
+ORD-10251,2026-06-26,CUST-1061,Wireless Barcode Scanner,Hardware,Asia Pacific,5,640.38,199.39
+ORD-10252,2026-06-26,CUST-1004,Enterprise CRM Pro,Software,Europe,7,5066.39,3395.21
+ORD-10253,2026-06-26,CUST-1017,Security Compliance Pack,Software,Latin America,4,1461.29,962.11
+ORD-10254,2026-06-27,CUST-1028,Data Pipeline Connector,Services,Asia Pacific,2,473.94,252.5
+ORD-10255,2026-06-27,CUST-1065,Wireless Barcode Scanner,Hardware,Europe,1,115.68,36.49
+ORD-10256,2026-06-27,CUST-1006,Smart POS Terminal,Hardware,Europe,5,1694.18,480.65
+ORD-10257,2026-06-27,CUST-1004,Wireless Barcode Scanner,Hardware,Latin America,6,699.5,233.63
+ORD-10258,2026-06-27,CUST-1008,Enterprise CRM Pro,Software,Asia Pacific,7,5121.06,3018.78
+ORD-10259,2026-06-28,CUST-1054,Cloud Analytics Suite,Software,Asia Pacific,1,424.16,253.16
+ORD-10260,2026-06-28,CUST-1064,AI Inventory Sensor,Hardware,North America,5,915.67,356.59
+ORD-10261,2026-06-28,CUST-1059,Enterprise CRM Pro,Software,Latin America,5,3353.87,1946.24
+ORD-10262,2026-06-29,CUST-1064,Security Compliance Pack,Software,North America,4,1547.83,953.01
+ORD-10263,2026-06-29,CUST-1057,AI Inventory Sensor,Hardware,Europe,6,1120.52,405.1
+ORD-10264,2026-06-29,CUST-1005,Executive BI Onboarding,Services,Europe,9,4706.0,2115.64
+ORD-10265,2026-06-29,CUST-1028,Smart POS Terminal,Hardware,Asia Pacific,5,1691.49,489.4
+ORD-10266,2026-06-29,CUST-1008,Security Compliance Pack,Software,North America,6,2380.23,1369.59
+ORD-10267,2026-06-30,CUST-1005,Wireless Barcode Scanner,Hardware,Europe,7,846.88,270.28
+ORD-10268,2026-06-30,CUST-1049,Wireless Barcode Scanner,Hardware,Asia Pacific,1,121.74,35.29
+ORD-10269,2026-06-30,CUST-1065,Wireless Barcode Scanner,Hardware,Europe,3,369.26,111.61
+ORD-10270,2026-06-30,CUST-1055,Security Compliance Pack,Software,North America,5,1987.81,1191.14
+ORD-10271,2026-06-30,CUST-1062,AI Inventory Sensor,Hardware,Europe,3,530.68,183.63
+ORD-10272,2026-06-30,CUST-1012,Enterprise CRM Pro,Software,North America,3,2176.05,1226.98
+ORD-10273,2026-06-30,CUST-1002,Wireless Barcode Scanner,Hardware,Europe,10,1254.39,337.62
+ORD-10274,2026-06-30,CUST-1016,Enterprise CRM Pro,Software,Europe,5,3284.86,2196.57
+ORD-10275,2026-06-30,CUST-1062,Security Compliance Pack,Software,Asia Pacific,3,1041.97,598.54
+ORD-10276,2026-06-30,CUST-1022,Security Compliance Pack,Software,North America,4,1610.93,1061.33
+ORD-10277,2026-07-01,CUST-1053,Cloud Analytics Suite,Software,Europe,3,1347.99,754.91
+ORD-10278,2026-07-01,CUST-1005,AI Inventory Sensor,Hardware,North America,5,933.56,324.27
+ORD-10279,2026-07-01,CUST-1049,Wireless Barcode Scanner,Hardware,Asia Pacific,1,117.99,29.64
+ORD-10280,2026-07-01,CUST-1007,Smart POS Terminal,Hardware,North America,2,642.53,181.58
+ORD-10281,2026-07-01,CUST-1057,Cloud Analytics Suite,Software,North America,2,847.2,447.84
+ORD-10282,2026-07-01,CUST-1059,AI Inventory Sensor,Hardware,Asia Pacific,1,176.81,75.76
+ORD-10283,2026-07-01,CUST-1006,Smart POS Terminal,Hardware,North America,8,2641.11,929.49
+ORD-10284,2026-07-01,CUST-1028,Security Compliance Pack,Software,Europe,6,2142.58,1214.69
+ORD-10285,2026-07-01,CUST-1019,AI Inventory Sensor,Hardware,North America,5,854.41,318.44
+ORD-10286,2026-07-01,CUST-1063,Data Pipeline Connector,Services,Europe,4,1019.85,481.71
+ORD-10287,2026-07-01,CUST-1055,Wireless Barcode Scanner,Hardware,Europe,2,222.84,57.23
+ORD-10288,2026-07-01,CUST-1005,Data Pipeline Connector,Services,Europe,5,1326.16,642.08
+ORD-10289,2026-07-01,CUST-1065,Data Pipeline Connector,Services,North America,4,885.51,488.41
+ORD-10290,2026-07-01,CUST-1060,Security Compliance Pack,Software,Latin America,6,2224.94,1222.33
+ORD-10291,2026-07-01,CUST-1057,Cloud Analytics Suite,Software,Europe,3,1303.3,701.74
+ORD-10292,2026-07-02,CUST-1021,AI Inventory Sensor,Hardware,North America,6,1184.18,409.52
+ORD-10293,2026-07-02,CUST-1065,Security Compliance Pack,Software,North America,5,1878.72,1223.42
+ORD-10294,2026-07-02,CUST-1054,Enterprise CRM Pro,Software,North America,6,3876.49,2211.96
+ORD-10295,2026-07-02,CUST-1007,Executive BI Onboarding,Services,North America,5,2944.57,1337.47
+ORD-10296,2026-07-02,CUST-1051,Data Pipeline Connector,Services,Asia Pacific,2,484.45,278.25
+ORD-10297,2026-07-02,CUST-1004,Wireless Barcode Scanner,Hardware,Europe,9,1024.19,254.33
+ORD-10298,2026-07-02,CUST-1006,AI Inventory Sensor,Hardware,Asia Pacific,4,746.08,275.84
+ORD-10299,2026-07-02,CUST-1018,Enterprise CRM Pro,Software,Europe,1,709.16,428.93
+ORD-10300,2026-07-02,CUST-1007,Smart POS Terminal,Hardware,North America,4,1254.02,410.43
+ORD-10301,2026-07-02,CUST-1056,Wireless Barcode Scanner,Hardware,North America,2,221.85,64.74
+ORD-10302,2026-07-03,CUST-1024,Data Pipeline Connector,Services,Asia Pacific,5,1255.77,717.67
+ORD-10303,2026-07-03,CUST-1028,Security Compliance Pack,Software,North America,6,2050.59,1190.07
+ORD-10304,2026-07-03,CUST-1001,Data Pipeline Connector,Services,Latin America,4,945.39,489.31
+ORD-10305,2026-07-03,CUST-1011,Wireless Barcode Scanner,Hardware,Latin America,1,111.64,38.34
+ORD-10306,2026-07-03,CUST-1003,Security Compliance Pack,Software,Europe,6,2389.01,1434.1
+ORD-10307,2026-07-03,CUST-1058,Security Compliance Pack,Software,North America,5,1817.37,1042.33
+ORD-10308,2026-07-04,CUST-1008,Wireless Barcode Scanner,Hardware,North America,7,886.17,231.84
+ORD-10309,2026-07-04,CUST-1016,Enterprise CRM Pro,Software,North America,5,3445.23,2078.7
+ORD-10310,2026-07-04,CUST-1009,Cloud Analytics Suite,Software,Europe,5,2075.91,1089.18
+ORD-10311,2026-07-04,CUST-1005,Data Pipeline Connector,Services,North America,8,1816.61,1011.55
+ORD-10312,2026-07-04,CUST-1065,Security Compliance Pack,Software,Europe,3,1208.05,701.86
+ORD-10313,2026-07-04,CUST-1056,Executive BI Onboarding,Services,North America,4,2102.28,1037.63
+ORD-10314,2026-07-05,CUST-1001,Smart POS Terminal,Hardware,North America,5,1436.17,450.27
+ORD-10315,2026-07-05,CUST-1014,Smart POS Terminal,Hardware,North America,6,1833.19,533.03
+ORD-10316,2026-07-05,CUST-1003,Smart POS Terminal,Hardware,North America,8,2742.15,933.72
+ORD-10317,2026-07-06,CUST-1007,Security Compliance Pack,Software,Europe,8,2996.59,1926.28
+ORD-10318,2026-07-06,CUST-1028,Wireless Barcode Scanner,Hardware,North America,3,334.26,94.86
+ORD-10319,2026-07-06,CUST-1015,AI Inventory Sensor,Hardware,North America,1,180.2,76.99
+ORD-10320,2026-07-06,CUST-1024,Security Compliance Pack,Software,Europe,4,1445.11,824.99
+ORD-10321,2026-07-06,CUST-1020,Smart POS Terminal,Hardware,North America,4,1243.33,471.06
+ORD-10322,2026-07-06,CUST-1059,Data Pipeline Connector,Services,North America,5,1336.22,749.05
+ORD-10323,2026-07-06,CUST-1002,Enterprise CRM Pro,Software,Europe,6,4230.28,2502.69
+ORD-10324,2026-07-06,CUST-1058,Enterprise CRM Pro,Software,North America,3,1900.81,1200.82
+ORD-10325,2026-07-06,CUST-1006,Executive BI Onboarding,Services,Asia Pacific,6,3473.53,1508.35
+ORD-10326,2026-07-06,CUST-1060,Smart POS Terminal,Hardware,Latin America,2,610.48,213.98
+ORD-10327,2026-07-06,CUST-1008,Smart POS Terminal,Hardware,Europe,6,2083.11,697.1
+ORD-10328,2026-07-06,CUST-1065,Smart POS Terminal,Hardware,Europe,6,1753.62,686.64
+ORD-10329,2026-07-06,CUST-1016,Cloud Analytics Suite,Software,Latin America,3,1273.22,725.66
+ORD-10330,2026-07-06,CUST-1014,Smart POS Terminal,Hardware,Asia Pacific,3,868.09,247.1
+ORD-10331,2026-07-07,CUST-1026,Executive BI Onboarding,Services,Europe,1,546.58,246.26
+ORD-10332,2026-07-07,CUST-1017,Executive BI Onboarding,Services,North America,2,1097.39,506.39
+ORD-10333,2026-07-07,CUST-1059,Executive BI Onboarding,Services,Europe,3,1711.88,917.47
+ORD-10334,2026-07-07,CUST-1062,Smart POS Terminal,Hardware,Latin America,3,935.41,340.3
+ORD-10335,2026-07-07,CUST-1011,Cloud Analytics Suite,Software,Latin America,1,433.61,232.06
+ORD-10336,2026-07-07,CUST-1064,Executive BI Onboarding,Services,Europe,6,3451.11,1703.1
+ORD-10337,2026-07-07,CUST-1062,Wireless Barcode Scanner,Hardware,Asia Pacific,6,667.65,198.12
+ORD-10338,2026-07-07,CUST-1049,Executive BI Onboarding,Services,Asia Pacific,3,1580.07,727.91
+ORD-10339,2026-07-07,CUST-1007,AI Inventory Sensor,Hardware,Asia Pacific,3,595.43,204.81
+ORD-10340,2026-07-08,CUST-1065,Security Compliance Pack,Software,North America,6,2314.01,1380.53
+ORD-10341,2026-07-08,CUST-1019,Enterprise CRM Pro,Software,Europe,5,3421.18,2161.43
+ORD-10342,2026-07-08,CUST-1064,Data Pipeline Connector,Services,Asia Pacific,1,239.26,115.25
+ORD-10343,2026-07-08,CUST-1004,Wireless Barcode Scanner,Hardware,North America,5,611.55,208.12
+ORD-10344,2026-07-08,CUST-1011,Wireless Barcode Scanner,Hardware,North America,5,583.53,203.26
+ORD-10345,2026-07-08,CUST-1002,Cloud Analytics Suite,Software,North America,6,2610.94,1475.72
+ORD-10346,2026-07-08,CUST-1008,AI Inventory Sensor,Hardware,Asia Pacific,4,809.3,294.87
+ORD-10347,2026-07-08,CUST-1004,Executive BI Onboarding,Services,Europe,5,2930.33,1332.03
+ORD-10348,2026-07-09,CUST-1064,Cloud Analytics Suite,Software,North America,2,864.91,493.99
+ORD-10349,2026-07-09,CUST-1056,Smart POS Terminal,Hardware,Europe,6,1767.05,670.92
+ORD-10350,2026-07-09,CUST-1012,Security Compliance Pack,Software,North America,6,2274.57,1415.3
+ORD-10351,2026-07-09,CUST-1015,Wireless Barcode Scanner,Hardware,Europe,3,364.48,98.13
+ORD-10352,2026-07-09,CUST-1026,Data Pipeline Connector,Services,North America,3,683.99,386.22
+ORD-10353,2026-07-10,CUST-1059,Cloud Analytics Suite,Software,Asia Pacific,2,898.48,474.96
+ORD-10354,2026-07-10,CUST-1064,Cloud Analytics Suite,Software,Europe,3,1161.96,687.21
+ORD-10355,2026-07-10,CUST-1010,Enterprise CRM Pro,Software,North America,5,3505.57,2214.02
+ORD-10356,2026-07-10,CUST-1064,Enterprise CRM Pro,Software,Asia Pacific,3,1977.68,1239.42
+ORD-10357,2026-07-10,CUST-1020,Wireless Barcode Scanner,Hardware,North America,6,760.59,263.89
+ORD-10358,2026-07-10,CUST-1018,AI Inventory Sensor,Hardware,Europe,3,536.87,205.79
+ORD-10359,2026-07-11,CUST-1002,Cloud Analytics Suite,Software,Asia Pacific,10,3921.64,2364.83
+ORD-10360,2026-07-11,CUST-1059,Executive BI Onboarding,Services,Europe,5,2925.09,1434.29
+ORD-10361,2026-07-11,CUST-1061,AI Inventory Sensor,Hardware,Asia Pacific,1,194.78,72.55
+ORD-10362,2026-07-12,CUST-1026,Data Pipeline Connector,Services,North America,4,995.56,536.49
+ORD-10363,2026-07-12,CUST-1064,Data Pipeline Connector,Services,Europe,5,1233.0,656.87
+ORD-10364,2026-07-12,CUST-1026,Data Pipeline Connector,Services,North America,4,1050.81,569.0
+ORD-10365,2026-07-12,CUST-1001,Smart POS Terminal,Hardware,Europe,4,1346.01,472.74
+ORD-10366,2026-07-12,CUST-1021,Security Compliance Pack,Software,North America,6,2299.67,1385.25
+ORD-10367,2026-07-12,CUST-1008,Wireless Barcode Scanner,Hardware,North America,3,358.08,122.93
+ORD-10368,2026-07-13,CUST-1060,Enterprise CRM Pro,Software,Europe,3,1897.59,1272.9
+ORD-10369,2026-07-13,CUST-1057,Security Compliance Pack,Software,Europe,4,1560.8,936.22
+ORD-10370,2026-07-13,CUST-1056,Enterprise CRM Pro,Software,North America,6,4430.19,2628.27
+ORD-10371,2026-07-13,CUST-1059,Wireless Barcode Scanner,Hardware,Latin America,1,125.82,35.92
+ORD-10372,2026-07-13,CUST-1003,Data Pipeline Connector,Services,Europe,4,1043.84,498.43
+ORD-10373,2026-07-13,CUST-1058,Enterprise CRM Pro,Software,North America,2,1295.59,813.11
+ORD-10374,2026-07-13,CUST-1061,Wireless Barcode Scanner,Hardware,Europe,3,396.97,134.29
+ORD-10375,2026-07-13,CUST-1053,Enterprise CRM Pro,Software,Asia Pacific,4,2850.13,1832.23
+ORD-10376,2026-07-14,CUST-1020,Wireless Barcode Scanner,Hardware,Europe,4,465.58,136.56
+ORD-10377,2026-07-14,CUST-1062,Smart POS Terminal,Hardware,North America,2,610.04,192.33
+ORD-10378,2026-07-14,CUST-1053,Data Pipeline Connector,Services,Europe,5,1172.45,636.8
+ORD-10379,2026-07-14,CUST-1015,Security Compliance Pack,Software,North America,3,1000.29,614.3
+ORD-10380,2026-07-14,CUST-1055,Data Pipeline Connector,Services,Asia Pacific,5,1199.06,557.5
+ORD-10381,2026-07-15,CUST-1065,Data Pipeline Connector,Services,Asia Pacific,1,265.26,122.85
+ORD-10382,2026-07-15,CUST-1009,Smart POS Terminal,Hardware,North America,4,1251.22,400.54
+ORD-10383,2026-07-15,CUST-1013,Enterprise CRM Pro,Software,Europe,6,4482.39,2861.15
+ORD-10384,2026-07-15,CUST-1024,Wireless Barcode Scanner,Hardware,North America,6,675.18,188.26
+ORD-10385,2026-07-15,CUST-1027,Security Compliance Pack,Software,Latin America,6,2184.51,1377.15
+ORD-10386,2026-07-15,CUST-1005,Executive BI Onboarding,Services,North America,8,4634.13,2141.65
+ORD-10387,2026-07-15,CUST-1062,Enterprise CRM Pro,Software,Asia Pacific,3,2192.14,1298.92
+ORD-10388,2026-07-15,CUST-1062,Enterprise CRM Pro,Software,North America,4,2993.17,1991.35
+ORD-10389,2026-07-16,CUST-1062,Wireless Barcode Scanner,Hardware,Europe,4,491.61,138.35
+ORD-10390,2026-07-16,CUST-1062,Enterprise CRM Pro,Software,North America,3,2169.18,1412.57
+ORD-10391,2026-07-16,CUST-1060,Enterprise CRM Pro,Software,Europe,2,1491.0,965.47
+ORD-10392,2026-07-16,CUST-1064,Security Compliance Pack,Software,Europe,1,361.45,230.49
+ORD-10393,2026-07-16,CUST-1027,Security Compliance Pack,Software,Asia Pacific,6,2157.59,1311.5
+ORD-10394,2026-07-16,CUST-1059,Data Pipeline Connector,Services,North America,5,1198.58,586.73
+ORD-10395,2026-07-16,CUST-1061,AI Inventory Sensor,Hardware,Europe,6,1036.77,403.28
+ORD-10396,2026-07-16,CUST-1019,AI Inventory Sensor,Hardware,Europe,2,375.32,146.31
+ORD-10397,2026-07-16,CUST-1025,AI Inventory Sensor,Hardware,Europe,5,988.94,356.97
+ORD-10398,2026-07-17,CUST-1065,Cloud Analytics Suite,Software,Latin America,2,910.5,476.97
+ORD-10399,2026-07-17,CUST-1064,Enterprise CRM Pro,Software,North America,5,3490.26,2117.0
+ORD-10400,2026-07-17,CUST-1025,Executive BI Onboarding,Services,Asia Pacific,4,2125.18,936.03
+ORD-10401,2026-07-17,CUST-1059,Security Compliance Pack,Software,Europe,2,698.35,388.8
+ORD-10402,2026-07-17,CUST-1057,Cloud Analytics Suite,Software,North America,4,1549.68,909.32
+ORD-10403,2026-07-17,CUST-1060,Security Compliance Pack,Software,Europe,3,1082.23,606.21
+ORD-10404,2026-07-17,CUST-1008,Smart POS Terminal,Hardware,Asia Pacific,3,1021.68,286.4
+ORD-10405,2026-07-17,CUST-1016,Executive BI Onboarding,Services,Europe,4,2226.42,983.59
+ORD-10406,2026-07-17,CUST-1059,Smart POS Terminal,Hardware,Europe,4,1163.89,443.83
+ORD-10407,2026-07-17,CUST-1014,Data Pipeline Connector,Services,Asia Pacific,3,692.1,333.87
+ORD-10408,2026-07-17,CUST-1010,Wireless Barcode Scanner,Hardware,Europe,3,391.49,93.84
+ORD-10409,2026-07-18,CUST-1062,Executive BI Onboarding,Services,North America,3,1740.86,906.87
+ORD-10410,2026-07-18,CUST-1065,Wireless Barcode Scanner,Hardware,North America,2,223.15,71.52
+ORD-10411,2026-07-18,CUST-1053,Security Compliance Pack,Software,North America,4,1399.61,778.5
+ORD-10412,2026-07-18,CUST-1048,AI Inventory Sensor,Hardware,North America,2,356.43,143.65
+ORD-10413,2026-07-18,CUST-1053,Smart POS Terminal,Hardware,Asia Pacific,6,1854.57,705.3
+ORD-10414,2026-07-18,CUST-1059,Executive BI Onboarding,Services,Asia Pacific,5,2848.82,1410.77
+ORD-10415,2026-07-18,CUST-1056,Wireless Barcode Scanner,Hardware,North America,5,671.79,194.21
+ORD-10416,2026-07-18,CUST-1001,Data Pipeline Connector,Services,Europe,3,709.74,388.74
+ORD-10417,2026-07-18,CUST-1002,Wireless Barcode Scanner,Hardware,North America,6,762.26,178.97
+ORD-10418,2026-07-19,CUST-1018,Smart POS Terminal,Hardware,Latin America,5,1442.76,569.46
+ORD-10419,2026-07-19,CUST-1059,Executive BI Onboarding,Services,Latin America,3,1590.6,823.14
+ORD-10420,2026-07-19,CUST-1024,Data Pipeline Connector,Services,North America,4,1041.87,564.76
+ORD-10421,2026-07-20,CUST-1057,AI Inventory Sensor,Hardware,North America,2,345.15,142.24
+ORD-10422,2026-07-20,CUST-1017,Executive BI Onboarding,Services,North America,2,1082.58,553.16
+ORD-10423,2026-07-20,CUST-1058,Wireless Barcode Scanner,Hardware,Latin America,3,385.04,109.72
+ORD-10424,2026-07-20,CUST-1018,Security Compliance Pack,Software,Europe,4,1444.28,801.38
+ORD-10425,2026-07-20,CUST-1050,Cloud Analytics Suite,Software,Europe,6,2336.66,1389.32
+ORD-10426,2026-07-20,CUST-1005,Security Compliance Pack,Software,North America,7,2427.66,1390.92
+ORD-10427,2026-07-20,CUST-1005,Enterprise CRM Pro,Software,Europe,2,1276.65,799.13
+ORD-10428,2026-07-20,CUST-1004,Smart POS Terminal,Hardware,Europe,4,1374.26,402.65
+ORD-10429,2026-07-21,CUST-1061,Data Pipeline Connector,Services,North America,2,537.32,271.61
+ORD-10430,2026-07-21,CUST-1063,Enterprise CRM Pro,Software,Europe,1,751.11,471.8
+ORD-10431,2026-07-21,CUST-1055,Data Pipeline Connector,Services,North America,1,242.7,116.16
+ORD-10432,2026-07-21,CUST-1065,Executive BI Onboarding,Services,North America,1,583.97,315.3
+ORD-10433,2026-07-21,CUST-1047,Data Pipeline Connector,Services,North America,4,996.44,540.15
+ORD-10434,2026-07-21,CUST-1017,Cloud Analytics Suite,Software,Europe,5,2181.6,1188.79
+ORD-10435,2026-07-21,CUST-1053,Security Compliance Pack,Software,Asia Pacific,5,1771.77,975.02
+ORD-10436,2026-07-21,CUST-1002,AI Inventory Sensor,Hardware,North America,10,2003.5,681.67
+ORD-10437,2026-07-21,CUST-1013,Enterprise CRM Pro,Software,North America,2,1468.35,991.02
+ORD-10438,2026-07-22,CUST-1060,Smart POS Terminal,Hardware,Latin America,4,1165.79,409.26
+ORD-10439,2026-07-22,CUST-1051,Security Compliance Pack,Software,North America,2,703.22,428.16
+ORD-10440,2026-07-22,CUST-1049,Security Compliance Pack,Software,Europe,2,796.41,478.39
+ORD-10441,2026-07-22,CUST-1055,Enterprise CRM Pro,Software,Asia Pacific,5,3614.97,2404.0
+ORD-10442,2026-07-22,CUST-1007,Enterprise CRM Pro,Software,North America,8,5076.99,2990.12
+ORD-10443,2026-07-22,CUST-1001,AI Inventory Sensor,Hardware,Europe,5,997.31,417.5
+ORD-10444,2026-07-22,CUST-1050,Enterprise CRM Pro,Software,Europe,1,714.7,418.25
+ORD-10445,2026-07-22,CUST-1007,AI Inventory Sensor,Hardware,Latin America,8,1434.08,587.23
+ORD-10446,2026-07-23,CUST-1062,Data Pipeline Connector,Services,Asia Pacific,5,1170.87,638.21
+ORD-10447,2026-07-23,CUST-1028,Wireless Barcode Scanner,Hardware,North America,3,359.51,114.71
+ORD-10448,2026-07-23,CUST-1049,Enterprise CRM Pro,Software,Europe,2,1289.63,763.5
+ORD-10449,2026-07-23,CUST-1026,Wireless Barcode Scanner,Hardware,Europe,3,335.84,87.48
+ORD-10450,2026-07-23,CUST-1059,Wireless Barcode Scanner,Hardware,North America,5,626.13,144.38
+ORD-10451,2026-07-23,CUST-1014,Smart POS Terminal,Hardware,Europe,2,665.23,221.98
+ORD-10452,2026-07-24,CUST-1015,Security Compliance Pack,Software,North America,4,1452.07,826.72
+ORD-10453,2026-07-24,CUST-1026,Enterprise CRM Pro,Software,North America,6,3902.07,2527.74
+ORD-10454,2026-07-24,CUST-1006,AI Inventory Sensor,Hardware,Europe,7,1378.8,585.01
+ORD-10455,2026-07-24,CUST-1011,Wireless Barcode Scanner,Hardware,Latin America,4,500.05,131.05
+ORD-10456,2026-07-24,CUST-1049,Enterprise CRM Pro,Software,North America,2,1458.18,871.92
+ORD-10457,2026-07-24,CUST-1024,Wireless Barcode Scanner,Hardware,North America,4,529.83,177.48
+ORD-10458,2026-07-24,CUST-1065,Enterprise CRM Pro,Software,Asia Pacific,1,632.06,360.29
+ORD-10459,2026-07-24,CUST-1013,AI Inventory Sensor,Hardware,North America,2,410.94,141.14
+ORD-10460,2026-07-24,CUST-1058,Cloud Analytics Suite,Software,Asia Pacific,1,414.24,247.54
+ORD-10461,2026-07-24,CUST-1060,Executive BI Onboarding,Services,North America,2,1068.14,539.77
+ORD-10462,2026-07-24,CUST-1054,Data Pipeline Connector,Services,Europe,1,253.12,124.65
+ORD-10463,2026-07-24,CUST-1010,Enterprise CRM Pro,Software,North America,6,4124.21,2403.8
+ORD-10464,2026-07-24,CUST-1050,Smart POS Terminal,Hardware,North America,1,327.91,128.96
+ORD-10465,2026-07-25,CUST-1064,Smart POS Terminal,Hardware,Asia Pacific,4,1333.47,433.62
+ORD-10466,2026-07-25,CUST-1005,Cloud Analytics Suite,Software,North America,7,3191.08,1904.24
+ORD-10467,2026-07-25,CUST-1060,Cloud Analytics Suite,Software,Asia Pacific,6,2411.03,1253.97
+ORD-10468,2026-07-26,CUST-1059,Cloud Analytics Suite,Software,North America,3,1406.72,894.29
+ORD-10469,2026-07-26,CUST-1059,Smart POS Terminal,Hardware,North America,4,1312.08,382.53
+ORD-10470,2026-07-26,CUST-1049,Cloud Analytics Suite,Software,North America,2,885.69,536.1
+ORD-10471,2026-07-26,CUST-1051,Security Compliance Pack,Software,Latin America,1,393.62,229.78
+ORD-10472,2026-07-27,CUST-1059,Cloud Analytics Suite,Software,North America,1,398.44,220.97
+ORD-10473,2026-07-27,CUST-1003,Wireless Barcode Scanner,Hardware,North America,6,755.69,209.0
+ORD-10474,2026-07-27,CUST-1006,Executive BI Onboarding,Services,Europe,4,2359.06,1252.02
+ORD-10475,2026-07-27,CUST-1053,Security Compliance Pack,Software,Latin America,6,2167.22,1171.24
+ORD-10476,2026-07-27,CUST-1001,Enterprise CRM Pro,Software,North America,6,4325.84,2832.9
+ORD-10477,2026-07-28,CUST-1061,Cloud Analytics Suite,Software,North America,1,444.83,238.73
+ORD-10478,2026-07-28,CUST-1052,Wireless Barcode Scanner,Hardware,Asia Pacific,2,251.91,72.56
+ORD-10479,2026-07-28,CUST-1052,Enterprise CRM Pro,Software,North America,3,1943.82,1119.46
+ORD-10480,2026-07-28,CUST-1015,Cloud Analytics Suite,Software,Latin America,3,1240.36,778.69
+ORD-10481,2026-07-28,CUST-1021,Security Compliance Pack,Software,Latin America,1,371.25,215.87
+ORD-10482,2026-07-29,CUST-1049,Cloud Analytics Suite,Software,North America,1,393.06,237.23
+ORD-10483,2026-07-29,CUST-1012,Smart POS Terminal,Hardware,Europe,1,296.9,110.33
+ORD-10484,2026-07-29,CUST-1010,Enterprise CRM Pro,Software,Latin America,8,5702.93,3679.48
+ORD-10485,2026-07-29,CUST-1060,Data Pipeline Connector,Services,Asia Pacific,3,739.2,368.76
+ORD-10486,2026-07-29,CUST-1002,Security Compliance Pack,Software,Europe,3,1013.95,570.74
+ORD-10487,2026-07-29,CUST-1022,Wireless Barcode Scanner,Hardware,Europe,1,120.8,32.9
+ORD-10488,2026-07-29,CUST-1053,Cloud Analytics Suite,Software,Asia Pacific,3,1281.92,815.24
+ORD-10489,2026-07-29,CUST-1024,Smart POS Terminal,Hardware,Europe,1,343.64,109.38
+ORD-10490,2026-07-29,CUST-1059,Cloud Analytics Suite,Software,North America,5,1951.89,1029.48
+ORD-10491,2026-07-30,CUST-1001,AI Inventory Sensor,Hardware,Asia Pacific,2,363.43,116.84
+ORD-10492,2026-07-30,CUST-1062,Security Compliance Pack,Software,Asia Pacific,4,1568.7,923.62
+ORD-10493,2026-07-30,CUST-1053,Data Pipeline Connector,Services,Asia Pacific,2,532.24,262.39
+ORD-10494,2026-07-30,CUST-1011,Executive BI Onboarding,Services,North America,2,1127.43,593.0
+ORD-10495,2026-07-30,CUST-1049,Smart POS Terminal,Hardware,North America,3,1008.45,301.44
+ORD-10496,2026-07-30,CUST-1048,Enterprise CRM Pro,Software,Europe,5,3528.94,2303.91
+ORD-10497,2026-07-30,CUST-1006,Wireless Barcode Scanner,Hardware,North America,5,591.47,171.21
+ORD-10498,2026-07-31,CUST-1011,Cloud Analytics Suite,Software,North America,6,2336.7,1454.88
+ORD-10499,2026-07-31,CUST-1013,Cloud Analytics Suite,Software,Europe,4,1853.17,1064.81
+ORD-10500,2026-07-31,CUST-1013,Cloud Analytics Suite,Software,Latin America,6,2783.28,1633.28
+ORD-10501,2026-07-31,CUST-1049,Data Pipeline Connector,Services,Asia Pacific,6,1451.31,714.37
+ORD-10502,2026-07-31,CUST-1049,Security Compliance Pack,Software,North America,6,1999.44,1257.35
+ORD-10503,2026-07-31,CUST-1010,Wireless Barcode Scanner,Hardware,North America,4,503.8,120.04
+ORD-10504,2026-07-31,CUST-1064,Data Pipeline Connector,Services,Europe,1,259.8,135.59
+ORD-10505,2026-07-31,CUST-1055,Security Compliance Pack,Software,North America,1,378.64,210.55
+ORD-10506,2026-07-31,CUST-1020,Data Pipeline Connector,Services,North America,4,1002.25,555.66
+ORD-10507,2026-07-31,CUST-1060,Enterprise CRM Pro,Software,North America,6,4032.89,2577.34
+ORD-10508,2026-07-31,CUST-1051,Cloud Analytics Suite,Software,North America,5,2300.96,1451.71
+ORD-10509,2026-07-31,CUST-1049,Cloud Analytics Suite,Software,Asia Pacific,4,1876.43,1031.56
+ORD-10510,2026-08-01,CUST-1006,Data Pipeline Connector,Services,North America,2,476.58,269.49
+ORD-10511,2026-08-01,CUST-1061,Enterprise CRM Pro,Software,Europe,2,1474.69,948.26
+ORD-10512,2026-08-01,CUST-1001,Smart POS Terminal,Hardware,Europe,2,667.4,261.96
+ORD-10513,2026-08-01,CUST-1001,Security Compliance Pack,Software,Latin America,7,2716.34,1469.01
+ORD-10514,2026-08-02,CUST-1017,AI Inventory Sensor,Hardware,Europe,4,744.79,312.22
+ORD-10515,2026-08-02,CUST-1057,AI Inventory Sensor,Hardware,Latin America,2,392.59,165.12
+ORD-10516,2026-08-02,CUST-1049,AI Inventory Sensor,Hardware,Europe,5,976.13,399.76
+ORD-10517,2026-08-02,CUST-1049,Wireless Barcode Scanner,Hardware,Europe,6,785.66,238.21
+ORD-10518,2026-08-02,CUST-1060,Cloud Analytics Suite,Software,North America,5,2250.49,1276.13
+ORD-10519,2026-08-02,CUST-1057,AI Inventory Sensor,Hardware,Europe,3,582.18,236.47
+ORD-10520,2026-08-02,CUST-1018,Cloud Analytics Suite,Software,Europe,5,2218.18,1227.47
+ORD-10521,2026-08-02,CUST-1065,Data Pipeline Connector,Services,Asia Pacific,2,529.82,291.74
+ORD-10522,2026-08-03,CUST-1065,Security Compliance Pack,Software,North America,3,1004.12,544.21
+ORD-10523,2026-08-03,CUST-1062,Cloud Analytics Suite,Software,North America,2,811.15,479.44
+ORD-10524,2026-08-03,CUST-1017,Wireless Barcode Scanner,Hardware,North America,6,740.75,249.12
+ORD-10525,2026-08-03,CUST-1015,AI Inventory Sensor,Hardware,North America,3,621.34,207.36
+ORD-10526,2026-08-03,CUST-1063,AI Inventory Sensor,Hardware,Asia Pacific,4,731.72,279.74
+ORD-10527,2026-08-03,CUST-1016,Smart POS Terminal,Hardware,Asia Pacific,4,1295.23,442.6
+ORD-10528,2026-08-03,CUST-1047,Security Compliance Pack,Software,Asia Pacific,6,2066.88,1357.53
+ORD-10529,2026-08-03,CUST-1025,Smart POS Terminal,Hardware,Asia Pacific,4,1216.88,451.99
+ORD-10530,2026-08-03,CUST-1027,Wireless Barcode Scanner,Hardware,North America,3,354.41,97.97
+ORD-10531,2026-08-03,CUST-1064,Enterprise CRM Pro,Software,North America,1,729.74,478.01
+ORD-10532,2026-08-04,CUST-1064,Cloud Analytics Suite,Software,Latin America,6,2797.85,1602.04
+ORD-10533,2026-08-04,CUST-1050,Executive BI Onboarding,Services,North America,6,3653.46,1536.21
+ORD-10534,2026-08-04,CUST-1007,Enterprise CRM Pro,Software,North America,4,2859.29,1713.58
+ORD-10535,2026-08-04,CUST-1065,Enterprise CRM Pro,Software,Europe,4,2880.23,1739.26
+ORD-10536,2026-08-04,CUST-1060,Smart POS Terminal,Hardware,North America,4,1209.62,404.15
+ORD-10537,2026-08-04,CUST-1051,Data Pipeline Connector,Services,Asia Pacific,4,1053.15,569.43
+ORD-10538,2026-08-04,CUST-1007,Security Compliance Pack,Software,North America,9,3368.86,1987.23
+ORD-10539,2026-08-04,CUST-1063,AI Inventory Sensor,Hardware,North America,1,199.97,76.81
+ORD-10540,2026-08-04,CUST-1002,Enterprise CRM Pro,Software,North America,8,5061.16,3293.32
+ORD-10541,2026-08-04,CUST-1015,Enterprise CRM Pro,Software,North America,2,1484.9,884.52
+ORD-10542,2026-08-04,CUST-1003,Security Compliance Pack,Software,North America,7,2360.2,1319.41
+ORD-10543,2026-08-04,CUST-1005,Security Compliance Pack,Software,Asia Pacific,3,1189.8,769.56
+ORD-10544,2026-08-05,CUST-1061,Executive BI Onboarding,Services,North America,5,2707.12,1322.65
+ORD-10545,2026-08-05,CUST-1001,Security Compliance Pack,Software,North America,6,2171.11,1299.29
+ORD-10546,2026-08-05,CUST-1006,Enterprise CRM Pro,Software,North America,5,3546.29,2148.23
+ORD-10547,2026-08-05,CUST-1054,Security Compliance Pack,Software,North America,1,370.26,233.35
+ORD-10548,2026-08-05,CUST-1005,Security Compliance Pack,Software,North America,4,1448.65,935.83
+ORD-10549,2026-08-05,CUST-1049,Cloud Analytics Suite,Software,Europe,4,1597.04,893.95
+ORD-10550,2026-08-05,CUST-1026,Cloud Analytics Suite,Software,Europe,5,2296.39,1403.11
+ORD-10551,2026-08-05,CUST-1065,Security Compliance Pack,Software,Asia Pacific,6,2302.67,1465.0
+ORD-10552,2026-08-06,CUST-1064,Wireless Barcode Scanner,Hardware,Asia Pacific,3,346.41,87.53
+ORD-10553,2026-08-06,CUST-1009,Cloud Analytics Suite,Software,Europe,4,1629.66,1018.81
+ORD-10554,2026-08-06,CUST-1004,Wireless Barcode Scanner,Hardware,North America,8,969.74,310.47
+ORD-10555,2026-08-06,CUST-1019,Executive BI Onboarding,Services,North America,2,1216.13,534.87
+ORD-10556,2026-08-06,CUST-1018,Smart POS Terminal,Hardware,Latin America,1,300.62,86.28
+ORD-10557,2026-08-06,CUST-1025,AI Inventory Sensor,Hardware,Europe,2,387.07,167.52
+ORD-10558,2026-08-06,CUST-1054,Executive BI Onboarding,Services,Latin America,5,2965.83,1420.5
+ORD-10559,2026-08-06,CUST-1063,AI Inventory Sensor,Hardware,North America,1,173.34,72.86
+ORD-10560,2026-08-06,CUST-1004,Security Compliance Pack,Software,Latin America,7,2802.35,1556.27
+ORD-10561,2026-08-06,CUST-1047,Security Compliance Pack,Software,North America,2,709.17,384.93
+ORD-10562,2026-08-06,CUST-1048,Wireless Barcode Scanner,Hardware,Europe,4,516.32,144.48
+ORD-10563,2026-08-06,CUST-1003,Executive BI Onboarding,Services,North America,3,1576.81,666.07
+ORD-10564,2026-08-06,CUST-1056,Smart POS Terminal,Hardware,North America,4,1372.85,515.89
+ORD-10565,2026-08-06,CUST-1053,Security Compliance Pack,Software,North America,2,724.45,425.13
+ORD-10566,2026-08-06,CUST-1013,Cloud Analytics Suite,Software,Europe,5,2285.2,1399.05
+ORD-10567,2026-08-06,CUST-1007,AI Inventory Sensor,Hardware,Europe,7,1332.55,469.71
+ORD-10568,2026-08-06,CUST-1050,Enterprise CRM Pro,Software,Latin America,4,2840.18,1731.51
+ORD-10569,2026-08-06,CUST-1012,AI Inventory Sensor,Hardware,Europe,3,586.7,190.56
+ORD-10570,2026-08-07,CUST-1051,Security Compliance Pack,Software,North America,2,778.22,461.1
+ORD-10571,2026-08-07,CUST-1001,Enterprise CRM Pro,Software,Asia Pacific,7,5022.67,3019.86
+ORD-10572,2026-08-07,CUST-1016,Cloud Analytics Suite,Software,Latin America,4,1632.08,970.13
+ORD-10573,2026-08-07,CUST-1005,Executive BI Onboarding,Services,North America,2,1038.37,560.6
+ORD-10574,2026-08-07,CUST-1061,Executive BI Onboarding,Services,North America,1,552.04,279.39
+ORD-10575,2026-08-07,CUST-1065,Cloud Analytics Suite,Software,Latin America,3,1404.76,737.1
+ORD-10576,2026-08-07,CUST-1065,Data Pipeline Connector,Services,Asia Pacific,3,682.91,368.5
+ORD-10577,2026-08-07,CUST-1057,Smart POS Terminal,Hardware,Europe,6,1941.87,616.21
+ORD-10578,2026-08-07,CUST-1005,Cloud Analytics Suite,Software,North America,4,1817.86,1099.05
+ORD-10579,2026-08-07,CUST-1053,Enterprise CRM Pro,Software,North America,1,745.45,466.38
+ORD-10580,2026-08-07,CUST-1047,Wireless Barcode Scanner,Hardware,Asia Pacific,3,393.51,108.75
+ORD-10581,2026-08-07,CUST-1051,Data Pipeline Connector,Services,North America,6,1515.01,775.17
+ORD-10582,2026-08-07,CUST-1060,Data Pipeline Connector,Services,North America,3,795.3,385.63
+ORD-10583,2026-08-08,CUST-1019,Data Pipeline Connector,Services,North America,2,1296.85,611.06
+ORD-10584,2026-08-08,CUST-1009,Executive BI Onboarding,Services,North America,4,5570.93,2929.23
+ORD-10585,2026-08-08,CUST-1009,Data Pipeline Connector,Services,North America,10,6392.34,3676.13
+ORD-10586,2026-08-08,CUST-1059,Smart POS Terminal,Hardware,Latin America,1,853.27,340.19
+ORD-10587,2026-08-08,CUST-1028,Enterprise CRM Pro,Software,North America,3,5113.78,3290.08
+ORD-10588,2026-08-08,CUST-1017,Smart POS Terminal,Hardware,North America,1,837.6,250.43
+ORD-10589,2026-08-08,CUST-1062,Enterprise CRM Pro,Software,North America,4,7383.71,4309.41
+ORD-10590,2026-08-08,CUST-1010,Enterprise CRM Pro,Software,North America,4,7342.77,4686.29
+ORD-10591,2026-08-09,CUST-1002,Enterprise CRM Pro,Software,North America,4,3044.37,2062.73
+ORD-10592,2026-08-09,CUST-1009,Security Compliance Pack,Software,Europe,3,996.65,549.58
+ORD-10593,2026-08-09,CUST-1013,Enterprise CRM Pro,Software,Europe,2,1445.98,871.71
+ORD-10594,2026-08-09,CUST-1057,Security Compliance Pack,Software,North America,4,1467.45,819.27
+ORD-10595,2026-08-10,CUST-1028,Enterprise CRM Pro,Software,North America,1,723.69,424.52
+ORD-10596,2026-08-10,CUST-1060,Security Compliance Pack,Software,North America,5,1996.88,1234.54
+ORD-10597,2026-08-10,CUST-1022,Wireless Barcode Scanner,Hardware,Europe,6,735.97,200.63
+ORD-10598,2026-08-10,CUST-1007,Wireless Barcode Scanner,Hardware,Europe,3,353.76,117.31
+ORD-10599,2026-08-10,CUST-1017,Data Pipeline Connector,Services,Asia Pacific,4,909.17,519.1
+ORD-10600,2026-08-10,CUST-1022,Wireless Barcode Scanner,Hardware,Europe,2,233.52,63.99
+ORD-10601,2026-08-10,CUST-1055,Cloud Analytics Suite,Software,Latin America,2,848.16,525.34
+ORD-10602,2026-08-11,CUST-1018,Data Pipeline Connector,Services,North America,4,963.77,463.55
+ORD-10603,2026-08-11,CUST-1047,Cloud Analytics Suite,Software,Europe,3,1198.57,688.08
+ORD-10604,2026-08-11,CUST-1016,Data Pipeline Connector,Services,North America,5,1178.32,618.4
+ORD-10605,2026-08-11,CUST-1058,Security Compliance Pack,Software,Europe,1,344.03,189.94
+ORD-10606,2026-08-11,CUST-1062,Cloud Analytics Suite,Software,Asia Pacific,2,809.64,452.41
+ORD-10607,2026-08-11,CUST-1054,Enterprise CRM Pro,Software,Europe,4,2662.9,1701.73
+ORD-10608,2026-08-11,CUST-1016,Security Compliance Pack,Software,Europe,6,2028.45,1268.67
+ORD-10609,2026-08-11,CUST-1055,Cloud Analytics Suite,Software,Latin America,2,911.86,558.51
+ORD-10610,2026-08-11,CUST-1061,Smart POS Terminal,Hardware,Europe,2,643.5,246.99
+ORD-10611,2026-08-11,CUST-1061,Security Compliance Pack,Software,Europe,4,1580.27,926.4
+ORD-10612,2026-08-11,CUST-1001,Wireless Barcode Scanner,Hardware,Latin America,8,1036.5,351.41
+ORD-10613,2026-08-11,CUST-1047,AI Inventory Sensor,Hardware,Asia Pacific,3,567.25,216.19
+ORD-10614,2026-08-11,CUST-1059,Smart POS Terminal,Hardware,Europe,5,1672.67,546.73
+ORD-10615,2026-08-12,CUST-1012,Executive BI Onboarding,Services,Asia Pacific,3,1600.5,775.51
+ORD-10616,2026-08-12,CUST-1052,Smart POS Terminal,Hardware,Europe,1,341.48,98.53
+ORD-10617,2026-08-12,CUST-1007,Cloud Analytics Suite,Software,Europe,7,3210.48,1822.15
+ORD-10618,2026-08-12,CUST-1008,Smart POS Terminal,Hardware,Europe,5,1592.31,533.66
+ORD-10619,2026-08-12,CUST-1061,AI Inventory Sensor,Hardware,Latin America,6,1086.7,450.64
+ORD-10620,2026-08-13,CUST-1001,Enterprise CRM Pro,Software,Europe,6,4204.32,2776.14
+ORD-10621,2026-08-13,CUST-1003,Security Compliance Pack,Software,Europe,5,1719.0,949.38
+ORD-10622,2026-08-13,CUST-1003,Executive BI Onboarding,Services,Asia Pacific,4,2352.32,1199.99
+ORD-10623,2026-08-13,CUST-1014,Enterprise CRM Pro,Software,North America,5,3603.5,2172.2
+ORD-10624,2026-08-13,CUST-1006,Enterprise CRM Pro,Software,Europe,5,3589.71,2040.89
+ORD-10625,2026-08-13,CUST-1052,Enterprise CRM Pro,Software,Latin America,2,1255.03,753.19
+ORD-10626,2026-08-13,CUST-1060,AI Inventory Sensor,Hardware,North America,5,883.64,341.79
+ORD-10627,2026-08-13,CUST-1063,Data Pipeline Connector,Services,North America,1,255.95,141.48
+ORD-10628,2026-08-13,CUST-1012,Executive BI Onboarding,Services,North America,5,2825.35,1408.82
+ORD-10629,2026-08-13,CUST-1059,Wireless Barcode Scanner,Hardware,Asia Pacific,3,367.83,116.29
+ORD-10630,2026-08-13,CUST-1003,AI Inventory Sensor,Hardware,Asia Pacific,7,1398.65,504.68
+ORD-10631,2026-08-13,CUST-1048,Smart POS Terminal,Hardware,North America,1,289.58,82.14
+ORD-10632,2026-08-14,CUST-1065,Wireless Barcode Scanner,Hardware,Europe,2,254.4,58.74
+ORD-10633,2026-08-14,CUST-1004,Security Compliance Pack,Software,Europe,5,1712.26,1111.56
+ORD-10634,2026-08-14,CUST-1049,Security Compliance Pack,Software,Latin America,2,671.8,368.81
+ORD-10635,2026-08-14,CUST-1061,Cloud Analytics Suite,Software,Europe,3,1271.3,750.98
+ORD-10636,2026-08-14,CUST-1020,Security Compliance Pack,Software,Asia Pacific,2,806.01,469.13
+ORD-10637,2026-08-14,CUST-1004,Executive BI Onboarding,Services,North America,5,3046.99,1509.15
+ORD-10638,2026-08-14,CUST-1060,Smart POS Terminal,Hardware,Europe,2,672.05,188.42
+ORD-10639,2026-08-14,CUST-1063,AI Inventory Sensor,Hardware,Latin America,1,184.89,77.45
+ORD-10640,2026-08-14,CUST-1055,Wireless Barcode Scanner,Hardware,Europe,1,115.24,34.12
+ORD-10641,2026-08-14,CUST-1059,Smart POS Terminal,Hardware,Asia Pacific,2,583.02,228.99
+ORD-10642,2026-08-14,CUST-1011,Security Compliance Pack,Software,North America,6,2017.57,1093.9
+ORD-10643,2026-08-14,CUST-1059,Security Compliance Pack,Software,Europe,6,2041.03,1241.41
+ORD-10644,2026-08-14,CUST-1061,Enterprise CRM Pro,Software,North America,6,4378.68,2912.97
+ORD-10645,2026-08-14,CUST-1006,Executive BI Onboarding,Services,Asia Pacific,7,4047.08,1725.0
+ORD-10646,2026-08-14,CUST-1065,AI Inventory Sensor,Hardware,Asia Pacific,4,752.75,307.88
+ORD-10647,2026-08-14,CUST-1058,Smart POS Terminal,Hardware,North America,4,1383.54,511.03
+ORD-10648,2026-08-14,CUST-1048,Data Pipeline Connector,Services,Europe,3,724.6,358.01
+ORD-10649,2026-08-14,CUST-1048,Enterprise CRM Pro,Software,North America,1,705.91,409.68
+ORD-10650,2026-08-15,CUST-1016,Wireless Barcode Scanner,Hardware,North America,1,132.37,35.26
+ORD-10651,2026-08-15,CUST-1060,Wireless Barcode Scanner,Hardware,North America,4,460.9,148.06
+ORD-10652,2026-08-15,CUST-1020,Smart POS Terminal,Hardware,Europe,4,1185.52,439.57
+ORD-10653,2026-08-15,CUST-1063,AI Inventory Sensor,Hardware,North America,5,989.12,318.82
+ORD-10654,2026-08-16,CUST-1001,Executive BI Onboarding,Services,Asia Pacific,6,3547.65,1717.65
+ORD-10655,2026-08-16,CUST-1047,Security Compliance Pack,Software,North America,2,688.36,422.4
+ORD-10656,2026-08-16,CUST-1050,Smart POS Terminal,Hardware,North America,3,890.33,264.05
+ORD-10657,2026-08-16,CUST-1015,Enterprise CRM Pro,Software,North America,5,3693.33,2233.14
+ORD-10658,2026-08-16,CUST-1056,Security Compliance Pack,Software,Europe,5,1741.06,1002.1
+ORD-10659,2026-08-16,CUST-1016,Smart POS Terminal,Hardware,North America,1,341.74,100.18
+ORD-10660,2026-08-16,CUST-1019,Security Compliance Pack,Software,Europe,3,1113.42,603.95
+ORD-10661,2026-08-17,CUST-1004,Smart POS Terminal,Hardware,Latin America,7,2068.24,742.55
+ORD-10662,2026-08-17,CUST-1065,Security Compliance Pack,Software,North America,6,2267.09,1235.25
+ORD-10663,2026-08-17,CUST-1051,Smart POS Terminal,Hardware,Europe,4,1199.78,455.22
+ORD-10664,2026-08-17,CUST-1058,AI Inventory Sensor,Hardware,Europe,6,1074.81,455.43
+ORD-10665,2026-08-17,CUST-1060,Wireless Barcode Scanner,Hardware,North America,1,117.32,34.5
+ORD-10666,2026-08-17,CUST-1062,Security Compliance Pack,Software,Asia Pacific,5,1753.7,1022.25
+ORD-10667,2026-08-17,CUST-1014,Cloud Analytics Suite,Software,Europe,6,2706.76,1413.64
+ORD-10668,2026-08-17,CUST-1019,Executive BI Onboarding,Services,Europe,1,549.72,258.04
+ORD-10669,2026-08-17,CUST-1059,Enterprise CRM Pro,Software,North America,2,1411.4,877.73
+ORD-10670,2026-08-17,CUST-1009,Wireless Barcode Scanner,Hardware,North America,4,483.0,128.39
+ORD-10671,2026-08-17,CUST-1008,Data Pipeline Connector,Services,North America,6,1547.53,869.82
+ORD-10672,2026-08-18,CUST-1026,AI Inventory Sensor,Hardware,North America,6,1027.78,450.95
+ORD-10673,2026-08-18,CUST-1020,Cloud Analytics Suite,Software,Europe,2,937.44,515.85
+ORD-10674,2026-08-18,CUST-1008,Enterprise CRM Pro,Software,North America,6,3754.93,2407.25
+ORD-10675,2026-08-18,CUST-1060,Smart POS Terminal,Hardware,Asia Pacific,4,1146.87,417.97
+ORD-10676,2026-08-18,CUST-1001,Executive BI Onboarding,Services,Latin America,6,3141.86,1568.64
+ORD-10677,2026-08-18,CUST-1007,Wireless Barcode Scanner,Hardware,Asia Pacific,8,941.46,315.54
+ORD-10678,2026-08-18,CUST-1018,Data Pipeline Connector,Services,North America,6,1379.71,770.66
+ORD-10679,2026-08-18,CUST-1001,Security Compliance Pack,Software,Europe,8,3104.99,1993.35
+ORD-10680,2026-08-18,CUST-1065,Executive BI Onboarding,Services,Europe,1,606.4,301.53
+ORD-10681,2026-08-18,CUST-1009,Data Pipeline Connector,Services,Asia Pacific,7,1613.71,783.23
+ORD-10682,2026-08-18,CUST-1014,Executive BI Onboarding,Services,Latin America,2,1084.92,507.4
+ORD-10683,2026-08-18,CUST-1063,AI Inventory Sensor,Hardware,Latin America,3,588.29,210.97
+ORD-10684,2026-08-19,CUST-1022,Executive BI Onboarding,Services,Europe,4,2118.76,1128.52
+ORD-10685,2026-08-19,CUST-1007,Wireless Barcode Scanner,Hardware,Asia Pacific,7,915.51,246.92
+ORD-10686,2026-08-19,CUST-1014,AI Inventory Sensor,Hardware,North America,1,182.26,64.26
+ORD-10687,2026-08-19,CUST-1009,AI Inventory Sensor,Hardware,Europe,4,706.83,244.92
+ORD-10688,2026-08-19,CUST-1001,Executive BI Onboarding,Services,North America,5,2680.12,1445.59
+ORD-10689,2026-08-19,CUST-1008,Cloud Analytics Suite,Software,Latin America,6,2743.98,1691.16
+ORD-10690,2026-08-19,CUST-1007,AI Inventory Sensor,Hardware,North America,7,1419.86,472.65
+ORD-10691,2026-08-19,CUST-1003,Wireless Barcode Scanner,Hardware,Europe,9,1091.83,262.01
+ORD-10692,2026-08-19,CUST-1022,Security Compliance Pack,Software,Europe,5,1778.52,1147.12
+ORD-10693,2026-08-19,CUST-1015,Executive BI Onboarding,Services,North America,6,3221.62,1608.28
+ORD-10694,2026-08-20,CUST-1064,Cloud Analytics Suite,Software,Asia Pacific,6,2493.73,1382.18
+ORD-10695,2026-08-20,CUST-1062,Smart POS Terminal,Hardware,Asia Pacific,1,300.36,110.3
+ORD-10696,2026-08-20,CUST-1017,AI Inventory Sensor,Hardware,Asia Pacific,5,925.04,349.13
+ORD-10697,2026-08-20,CUST-1062,Enterprise CRM Pro,Software,Asia Pacific,6,4032.93,2439.24
+ORD-10698,2026-08-20,CUST-1025,AI Inventory Sensor,Hardware,North America,1,186.03,63.27
+ORD-10699,2026-08-20,CUST-1004,Cloud Analytics Suite,Software,Asia Pacific,5,2310.5,1358.65
+ORD-10700,2026-08-21,CUST-1017,Wireless Barcode Scanner,Hardware,Asia Pacific,1,120.24,32.22
+ORD-10701,2026-08-21,CUST-1022,Data Pipeline Connector,Services,Latin America,2,528.89,290.63
+ORD-10702,2026-08-21,CUST-1007,Wireless Barcode Scanner,Hardware,North America,5,577.13,148.37
+ORD-10703,2026-08-21,CUST-1008,AI Inventory Sensor,Hardware,North America,3,559.79,220.59
+ORD-10704,2026-08-21,CUST-1009,AI Inventory Sensor,Hardware,North America,5,918.36,347.05
+ORD-10705,2026-08-21,CUST-1027,Wireless Barcode Scanner,Hardware,Europe,4,447.86,153.1
+ORD-10706,2026-08-21,CUST-1052,Security Compliance Pack,Software,Europe,6,2206.36,1307.51
+ORD-10707,2026-08-21,CUST-1050,Executive BI Onboarding,Services,Europe,5,2920.18,1452.18
+ORD-10708,2026-08-21,CUST-1001,Enterprise CRM Pro,Software,North America,7,4450.6,2722.31
+ORD-10709,2026-08-22,CUST-1060,Cloud Analytics Suite,Software,Latin America,2,898.73,482.1
+ORD-10710,2026-08-22,CUST-1007,Enterprise CRM Pro,Software,Europe,7,5288.72,3162.12
+ORD-10711,2026-08-22,CUST-1014,Enterprise CRM Pro,Software,North America,5,3643.44,2231.32
+ORD-10712,2026-08-22,CUST-1004,Wireless Barcode Scanner,Hardware,North America,5,639.56,178.46
+ORD-10713,2026-08-22,CUST-1018,Wireless Barcode Scanner,Hardware,Europe,4,491.28,153.14
+ORD-10714,2026-08-22,CUST-1020,Wireless Barcode Scanner,Hardware,Latin America,1,116.07,33.67
+ORD-10715,2026-08-23,CUST-1064,Cloud Analytics Suite,Software,Europe,6,2617.58,1455.18
+ORD-10716,2026-08-23,CUST-1023,Cloud Analytics Suite,Software,Asia Pacific,5,1962.95,1023.27
+ORD-10717,2026-08-23,CUST-1001,Wireless Barcode Scanner,Hardware,North America,8,935.99,263.47
+ORD-10718,2026-08-23,CUST-1021,AI Inventory Sensor,Hardware,North America,1,194.47,65.42
+ORD-10719,2026-08-23,CUST-1064,Executive BI Onboarding,Services,North America,1,519.79,223.72
+ORD-10720,2026-08-23,CUST-1023,Wireless Barcode Scanner,Hardware,Latin America,4,443.83,116.92
+ORD-10721,2026-08-23,CUST-1020,Wireless Barcode Scanner,Hardware,Asia Pacific,6,757.76,184.77
+ORD-10722,2026-08-23,CUST-1003,Wireless Barcode Scanner,Hardware,North America,7,845.61,219.3
+ORD-10723,2026-08-24,CUST-1043,Executive BI Onboarding,Services,Asia Pacific,1,582.45,272.16
+ORD-10724,2026-08-24,CUST-1010,Executive BI Onboarding,Services,North America,5,2677.79,1347.03
+ORD-10725,2026-08-24,CUST-1019,Enterprise CRM Pro,Software,North America,4,2933.46,1818.33
+ORD-10726,2026-08-24,CUST-1009,Security Compliance Pack,Software,North America,7,2606.77,1682.75
+ORD-10727,2026-08-24,CUST-1037,Executive BI Onboarding,Services,North America,2,1038.53,494.21
+ORD-10728,2026-08-24,CUST-1017,Cloud Analytics Suite,Software,Latin America,1,449.3,269.65
+ORD-10729,2026-08-24,CUST-1028,Wireless Barcode Scanner,Hardware,Latin America,3,342.79,90.19
+ORD-10730,2026-08-24,CUST-1026,Data Pipeline Connector,Services,Europe,6,1464.47,799.6
+ORD-10731,2026-08-24,CUST-1044,Enterprise CRM Pro,Software,North America,4,2930.83,1729.51
+ORD-10732,2026-08-24,CUST-1022,AI Inventory Sensor,Hardware,North America,6,1161.43,397.84
+ORD-10733,2026-08-24,CUST-1003,Executive BI Onboarding,Services,Asia Pacific,7,3951.26,2039.17
+ORD-10734,2026-08-25,CUST-1008,Security Compliance Pack,Software,Asia Pacific,2,697.49,396.37
+ORD-10735,2026-08-25,CUST-1011,AI Inventory Sensor,Hardware,North America,2,342.71,135.22
+ORD-10736,2026-08-25,CUST-1022,Data Pipeline Connector,Services,North America,5,1243.72,633.6
+ORD-10737,2026-08-25,CUST-1008,Wireless Barcode Scanner,Hardware,Europe,7,925.79,237.81
+ORD-10738,2026-08-25,CUST-1003,Security Compliance Pack,Software,North America,3,1130.35,636.11
+ORD-10739,2026-08-25,CUST-1005,Smart POS Terminal,Hardware,Latin America,3,986.5,318.29
+ORD-10740,2026-08-25,CUST-1010,Wireless Barcode Scanner,Hardware,Europe,6,713.26,216.71
+ORD-10741,2026-08-25,CUST-1033,AI Inventory Sensor,Hardware,North America,5,881.83,286.83
+ORD-10742,2026-08-25,CUST-1036,Executive BI Onboarding,Services,Asia Pacific,6,3301.87,1479.88
+ORD-10743,2026-08-25,CUST-1010,Executive BI Onboarding,Services,Europe,9,4842.35,2328.13
+ORD-10744,2026-08-25,CUST-1028,Enterprise CRM Pro,Software,Europe,3,2251.95,1488.07
+ORD-10745,2026-08-25,CUST-1026,Data Pipeline Connector,Services,Europe,2,483.35,241.02
+ORD-10746,2026-08-26,CUST-1015,Data Pipeline Connector,Services,Europe,2,527.59,254.73
+ORD-10747,2026-08-26,CUST-1009,Data Pipeline Connector,Services,Asia Pacific,3,707.94,359.46
+ORD-10748,2026-08-26,CUST-1003,AI Inventory Sensor,Hardware,Latin America,9,1584.79,693.55
+ORD-10749,2026-08-26,CUST-1015,Wireless Barcode Scanner,Hardware,Europe,5,650.02,170.93
+ORD-10750,2026-08-27,CUST-1028,Cloud Analytics Suite,Software,Latin America,4,1665.72,921.39
+ORD-10751,2026-08-27,CUST-1020,Enterprise CRM Pro,Software,North America,2,1388.76,941.74
+ORD-10752,2026-08-27,CUST-1019,AI Inventory Sensor,Hardware,North America,1,183.15,74.37
+ORD-10753,2026-08-27,CUST-1014,Wireless Barcode Scanner,Hardware,Europe,3,398.38,111.4
+ORD-10754,2026-08-27,CUST-1024,Cloud Analytics Suite,Software,Asia Pacific,6,2464.8,1403.62
+ORD-10755,2026-08-27,CUST-1024,Cloud Analytics Suite,Software,North America,1,433.07,261.02
+ORD-10756,2026-08-27,CUST-1046,Security Compliance Pack,Software,Europe,6,2230.53,1283.33
+ORD-10757,2026-08-28,CUST-1054,AI Inventory Sensor,Hardware,Asia Pacific,1,204.48,80.19
+ORD-10758,2026-08-28,CUST-1005,Cloud Analytics Suite,Software,Asia Pacific,7,2885.22,1649.76
+ORD-10759,2026-08-28,CUST-1021,Data Pipeline Connector,Services,Europe,1,241.9,117.48
+ORD-10760,2026-08-28,CUST-1010,Wireless Barcode Scanner,Hardware,Latin America,7,809.68,232.65
+ORD-10761,2026-08-28,CUST-1009,Smart POS Terminal,Hardware,Europe,3,897.89,342.22
+ORD-10762,2026-08-28,CUST-1022,Executive BI Onboarding,Services,Europe,5,2712.15,1410.84
+ORD-10763,2026-08-28,CUST-1021,Security Compliance Pack,Software,Asia Pacific,6,2106.78,1304.12
+ORD-10764,2026-08-28,CUST-1001,Enterprise CRM Pro,Software,Europe,2,1252.21,750.04
+ORD-10765,2026-08-29,CUST-1042,Smart POS Terminal,Hardware,North America,2,611.54,223.81
+ORD-10766,2026-08-29,CUST-1045,Cloud Analytics Suite,Software,Europe,1,401.05,210.88
+ORD-10767,2026-08-29,CUST-1014,Enterprise CRM Pro,Software,North America,6,4290.44,2600.82
+ORD-10768,2026-08-29,CUST-1035,Data Pipeline Connector,Services,North America,1,262.38,121.41
+ORD-10769,2026-08-29,CUST-1020,Executive BI Onboarding,Services,Asia Pacific,5,2904.89,1262.72
+ORD-10770,2026-08-29,CUST-1048,Data Pipeline Connector,Services,Europe,6,1452.4,728.15
+ORD-10771,2026-08-29,CUST-1008,Executive BI Onboarding,Services,Europe,6,3148.35,1495.79
+ORD-10772,2026-08-30,CUST-1010,Smart POS Terminal,Hardware,North America,8,2403.17,950.51
+ORD-10773,2026-08-30,CUST-1027,Wireless Barcode Scanner,Hardware,Europe,2,222.62,59.03
+ORD-10774,2026-08-30,CUST-1004,AI Inventory Sensor,Hardware,North America,8,1392.07,525.73
+ORD-10775,2026-08-31,CUST-1029,Cloud Analytics Suite,Software,North America,6,2523.0,1434.59
+ORD-10776,2026-08-31,CUST-1008,Wireless Barcode Scanner,Hardware,Europe,4,483.61,144.01
+ORD-10777,2026-08-31,CUST-1013,Smart POS Terminal,Hardware,North America,6,1882.6,674.66
+ORD-10778,2026-09-01,CUST-1046,Smart POS Terminal,Hardware,Asia Pacific,4,1245.68,412.56
+ORD-10779,2026-09-01,CUST-1014,Data Pipeline Connector,Services,Europe,3,789.94,398.3
+ORD-10780,2026-09-01,CUST-1027,Enterprise CRM Pro,Software,North America,6,4501.84,2785.95
+ORD-10781,2026-09-01,CUST-1046,AI Inventory Sensor,Hardware,Asia Pacific,6,1105.98,454.31
+ORD-10782,2026-09-01,CUST-1042,Wireless Barcode Scanner,Hardware,Europe,2,255.91,88.27
+ORD-10783,2026-09-01,CUST-1016,Smart POS Terminal,Hardware,Latin America,6,1752.97,655.95
+ORD-10784,2026-09-01,CUST-1020,Enterprise CRM Pro,Software,Europe,4,2683.06,1646.87
+ORD-10785,2026-09-02,CUST-1007,Smart POS Terminal,Hardware,Latin America,7,2118.69,701.39
+ORD-10786,2026-09-02,CUST-1015,Security Compliance Pack,Software,North America,5,1798.58,979.87
+ORD-10787,2026-09-02,CUST-1024,Smart POS Terminal,Hardware,Latin America,2,581.12,206.94
+ORD-10788,2026-09-02,CUST-1009,Wireless Barcode Scanner,Hardware,North America,5,624.27,212.59
+ORD-10789,2026-09-02,CUST-1036,Wireless Barcode Scanner,Hardware,North America,2,232.64,58.0
+ORD-10790,2026-09-02,CUST-1034,Executive BI Onboarding,Services,North America,5,2896.22,1504.68
+ORD-10791,2026-09-02,CUST-1003,Enterprise CRM Pro,Software,North America,8,5638.48,3359.26
+ORD-10792,2026-09-02,CUST-1030,AI Inventory Sensor,Hardware,Asia Pacific,1,177.74,76.35
+ORD-10793,2026-09-02,CUST-1040,Executive BI Onboarding,Services,Asia Pacific,4,2421.92,1287.0
+ORD-10794,2026-09-02,CUST-1021,Executive BI Onboarding,Services,Europe,2,1153.81,495.3
+ORD-10795,2026-09-02,CUST-1052,Wireless Barcode Scanner,Hardware,North America,6,799.46,224.92
+ORD-10796,2026-09-02,CUST-1025,AI Inventory Sensor,Hardware,Asia Pacific,4,828.36,268.08
+ORD-10797,2026-09-03,CUST-1002,Enterprise CRM Pro,Software,Asia Pacific,4,3008.42,1887.56
+ORD-10798,2026-09-03,CUST-1047,AI Inventory Sensor,Hardware,North America,3,558.74,206.4
+ORD-10799,2026-09-03,CUST-1034,Smart POS Terminal,Hardware,North America,1,327.47,99.6
+ORD-10800,2026-09-03,CUST-1002,Cloud Analytics Suite,Software,North America,6,2497.15,1347.49
+ORD-10801,2026-09-03,CUST-1045,Executive BI Onboarding,Services,North America,2,1182.43,543.62
+ORD-10802,2026-09-03,CUST-1014,Data Pipeline Connector,Services,Asia Pacific,3,800.63,382.49
+ORD-10803,2026-09-03,CUST-1028,Cloud Analytics Suite,Software,North America,3,1357.13,706.7
+ORD-10804,2026-09-03,CUST-1058,Security Compliance Pack,Software,Europe,2,796.01,487.25
+ORD-10805,2026-09-03,CUST-1025,Wireless Barcode Scanner,Hardware,North America,4,482.59,153.37
+ORD-10806,2026-09-03,CUST-1001,Smart POS Terminal,Hardware,Asia Pacific,5,1474.22,435.63
+ORD-10807,2026-09-03,CUST-1043,AI Inventory Sensor,Hardware,Asia Pacific,2,360.42,151.09
+ORD-10808,2026-09-04,CUST-1014,Security Compliance Pack,Software,Latin America,2,755.42,425.32
+ORD-10809,2026-09-04,CUST-1001,Enterprise CRM Pro,Software,Asia Pacific,2,1452.46,823.0
+ORD-10810,2026-09-04,CUST-1009,Smart POS Terminal,Hardware,Asia Pacific,9,2620.72,932.74
+ORD-10811,2026-09-04,CUST-1001,Executive BI Onboarding,Services,Latin America,9,4681.01,2083.76
+ORD-10812,2026-09-04,CUST-1052,Cloud Analytics Suite,Software,Europe,5,1932.13,1085.94
+ORD-10813,2026-09-04,CUST-1050,Cloud Analytics Suite,Software,North America,6,2762.18,1483.79
+ORD-10814,2026-09-05,CUST-1010,Security Compliance Pack,Software,North America,6,2061.16,1238.38
+ORD-10815,2026-09-05,CUST-1031,Data Pipeline Connector,Services,Europe,4,915.55,465.1
+ORD-10816,2026-09-05,CUST-1019,Smart POS Terminal,Hardware,Asia Pacific,1,318.51,107.07
+ORD-10817,2026-09-05,CUST-1050,Executive BI Onboarding,Services,North America,4,2108.81,922.54
+ORD-10818,2026-09-05,CUST-1016,Enterprise CRM Pro,Software,Europe,2,1368.0,876.65
+ORD-10819,2026-09-05,CUST-1016,Cloud Analytics Suite,Software,Latin America,1,466.58,288.0
+ORD-10820,2026-09-05,CUST-1043,Enterprise CRM Pro,Software,North America,4,2691.03,1778.11
+ORD-10821,2026-09-06,CUST-1028,Cloud Analytics Suite,Software,Europe,3,1297.96,720.12
+ORD-10822,2026-09-06,CUST-1024,Data Pipeline Connector,Services,Latin America,5,1213.15,599.96
+ORD-10823,2026-09-06,CUST-1001,Security Compliance Pack,Software,North America,5,1972.44,1136.78
+ORD-10824,2026-09-06,CUST-1004,Data Pipeline Connector,Services,Europe,6,1429.59,674.97
+ORD-10825,2026-09-07,CUST-1020,Executive BI Onboarding,Services,Asia Pacific,1,614.05,307.77
+ORD-10826,2026-09-07,CUST-1037,Enterprise CRM Pro,Software,Asia Pacific,5,3389.5,2030.04
+ORD-10827,2026-09-07,CUST-1055,Security Compliance Pack,Software,Asia Pacific,2,704.83,422.01
+ORD-10828,2026-09-07,CUST-1022,Data Pipeline Connector,Services,Europe,5,1244.31,573.79
+ORD-10829,2026-09-07,CUST-1053,Security Compliance Pack,Software,Europe,1,372.56,222.42
+ORD-10830,2026-09-07,CUST-1003,AI Inventory Sensor,Hardware,Europe,8,1523.83,589.4
+ORD-10831,2026-09-07,CUST-1020,Security Compliance Pack,Software,North America,3,1146.75,625.73
+ORD-10832,2026-09-07,CUST-1041,AI Inventory Sensor,Hardware,North America,3,535.78,199.77
+ORD-10833,2026-09-08,CUST-1040,Executive BI Onboarding,Services,Europe,5,2562.44,1169.6
+ORD-10834,2026-09-08,CUST-1018,Enterprise CRM Pro,Software,North America,1,641.0,410.4
+ORD-10835,2026-09-08,CUST-1037,Cloud Analytics Suite,Software,North America,1,433.67,245.88
+ORD-10836,2026-09-08,CUST-1025,Cloud Analytics Suite,Software,Asia Pacific,2,811.03,478.22
+ORD-10837,2026-09-08,CUST-1016,Data Pipeline Connector,Services,North America,2,526.4,270.25
+ORD-10838,2026-09-08,CUST-1006,Executive BI Onboarding,Services,North America,7,4244.14,2189.7
+ORD-10839,2026-09-08,CUST-1013,Enterprise CRM Pro,Software,Asia Pacific,4,2789.83,1605.84
+ORD-10840,2026-09-09,CUST-1026,Cloud Analytics Suite,Software,Asia Pacific,2,870.92,496.83
+ORD-10841,2026-09-09,CUST-1001,Wireless Barcode Scanner,Hardware,North America,10,1318.09,389.47
+ORD-10842,2026-09-09,CUST-1030,Cloud Analytics Suite,Software,Europe,1,410.85,219.75
+ORD-10843,2026-09-09,CUST-1039,Executive BI Onboarding,Services,Latin America,1,596.6,257.53
+ORD-10844,2026-09-09,CUST-1012,Wireless Barcode Scanner,Hardware,Asia Pacific,1,132.09,43.68
+ORD-10845,2026-09-09,CUST-1020,AI Inventory Sensor,Hardware,North America,5,952.84,417.31
+ORD-10846,2026-09-09,CUST-1007,Security Compliance Pack,Software,North America,8,3223.73,1778.86
+ORD-10847,2026-09-09,CUST-1002,Security Compliance Pack,Software,Asia Pacific,3,1185.58,754.09
+ORD-10848,2026-09-09,CUST-1026,Wireless Barcode Scanner,Hardware,Europe,3,352.71,92.78
+ORD-10849,2026-09-09,CUST-1042,Security Compliance Pack,Software,Asia Pacific,6,2054.55,1344.24
+ORD-10850,2026-09-09,CUST-1054,Security Compliance Pack,Software,Europe,2,766.02,472.51
+ORD-10851,2026-09-09,CUST-1051,AI Inventory Sensor,Hardware,Asia Pacific,5,863.51,295.3
+ORD-10852,2026-09-09,CUST-1058,Security Compliance Pack,Software,Latin America,2,717.47,452.84
+ORD-10853,2026-09-09,CUST-1004,Cloud Analytics Suite,Software,Asia Pacific,5,2139.15,1173.88
+ORD-10854,2026-09-09,CUST-1003,Enterprise CRM Pro,Software,North America,8,6018.62,3709.87
+ORD-10855,2026-09-10,CUST-1017,Executive BI Onboarding,Services,Asia Pacific,5,2578.19,1390.84
+ORD-10856,2026-09-10,CUST-1046,Wireless Barcode Scanner,Hardware,Europe,4,512.41,171.92
+ORD-10857,2026-09-10,CUST-1046,Enterprise CRM Pro,Software,Asia Pacific,3,2211.36,1421.65
+ORD-10858,2026-09-10,CUST-1031,Smart POS Terminal,Hardware,North America,1,317.4,123.43
+ORD-10859,2026-09-10,CUST-1027,Executive BI Onboarding,Services,Europe,3,1717.73,878.16
+ORD-10860,2026-09-10,CUST-1039,Executive BI Onboarding,Services,Europe,6,3584.03,1532.2
+ORD-10861,2026-09-10,CUST-1025,Executive BI Onboarding,Services,Asia Pacific,1,580.69,293.82
+ORD-10862,2026-09-10,CUST-1020,AI Inventory Sensor,Hardware,Asia Pacific,3,549.53,202.89
+ORD-10863,2026-09-10,CUST-1037,Enterprise CRM Pro,Software,Asia Pacific,5,3246.31,1960.6
+ORD-10864,2026-09-10,CUST-1002,AI Inventory Sensor,Hardware,Asia Pacific,6,1196.99,479.41
+ORD-10865,2026-09-11,CUST-1015,Data Pipeline Connector,Services,Europe,1,265.98,129.36
+ORD-10866,2026-09-11,CUST-1041,Security Compliance Pack,Software,North America,6,2360.28,1281.26
+ORD-10867,2026-09-11,CUST-1033,Security Compliance Pack,Software,North America,6,2209.13,1339.91
+ORD-10868,2026-09-11,CUST-1021,Data Pipeline Connector,Services,North America,1,251.81,138.03
+ORD-10869,2026-09-11,CUST-1041,Security Compliance Pack,Software,North America,3,1021.31,575.42
+ORD-10870,2026-09-11,CUST-1006,Executive BI Onboarding,Services,Europe,3,1572.65,750.68
+ORD-10871,2026-09-11,CUST-1001,Enterprise CRM Pro,Software,Europe,9,6011.75,3527.81
+ORD-10872,2026-09-11,CUST-1051,Smart POS Terminal,Hardware,Asia Pacific,3,863.42,268.76
+ORD-10873,2026-09-11,CUST-1002,AI Inventory Sensor,Hardware,Asia Pacific,5,959.88,366.8
+ORD-10874,2026-09-11,CUST-1044,Data Pipeline Connector,Services,North America,2,522.31,273.43
+ORD-10875,2026-09-12,CUST-1043,Cloud Analytics Suite,Software,North America,3,1381.31,823.61
+ORD-10876,2026-09-12,CUST-1007,Enterprise CRM Pro,Software,North America,9,5758.67,3590.42
+ORD-10877,2026-09-12,CUST-1015,Data Pipeline Connector,Services,North America,4,1032.42,582.55
+ORD-10878,2026-09-13,CUST-1016,Wireless Barcode Scanner,Hardware,Asia Pacific,4,457.85,150.32
+ORD-10879,2026-09-13,CUST-1009,Executive BI Onboarding,Services,Asia Pacific,5,2666.28,1218.84
+ORD-10880,2026-09-13,CUST-1015,Data Pipeline Connector,Services,North America,1,239.7,129.12
+ORD-10881,2026-09-14,CUST-1024,Enterprise CRM Pro,Software,Europe,4,2691.18,1654.24
+ORD-10882,2026-09-14,CUST-1019,Data Pipeline Connector,Services,North America,2,494.02,231.71
+ORD-10883,2026-09-14,CUST-1026,Executive BI Onboarding,Services,Europe,1,523.12,250.94
+ORD-10884,2026-09-14,CUST-1004,Enterprise CRM Pro,Software,Asia Pacific,5,3322.8,2108.33
+ORD-10885,2026-09-14,CUST-1008,Data Pipeline Connector,Services,North America,8,2148.64,1238.22
+ORD-10886,2026-09-14,CUST-1014,Executive BI Onboarding,Services,Asia Pacific,6,3475.5,1668.6
+ORD-10887,2026-09-14,CUST-1040,Enterprise CRM Pro,Software,Europe,3,2148.97,1297.86
+ORD-10888,2026-09-15,CUST-1009,Smart POS Terminal,Hardware,Europe,7,2064.29,593.1
+ORD-10889,2026-09-15,CUST-1037,Enterprise CRM Pro,Software,Europe,3,2226.55,1449.95
+ORD-10890,2026-09-15,CUST-1002,Wireless Barcode Scanner,Hardware,Asia Pacific,7,782.66,194.7
+ORD-10891,2026-09-15,CUST-1041,Cloud Analytics Suite,Software,Asia Pacific,6,2811.8,1763.54
+ORD-10892,2026-09-15,CUST-1031,Executive BI Onboarding,Services,Asia Pacific,1,522.69,226.86
+ORD-10893,2026-09-15,CUST-1005,Wireless Barcode Scanner,Hardware,Latin America,4,453.55,105.44
+ORD-10894,2026-09-15,CUST-1037,AI Inventory Sensor,Hardware,Latin America,6,1084.37,375.64
+ORD-10895,2026-09-15,CUST-1005,Wireless Barcode Scanner,Hardware,Europe,9,1208.88,354.74
+ORD-10896,2026-09-15,CUST-1004,AI Inventory Sensor,Hardware,North America,4,755.12,280.77
+ORD-10897,2026-09-15,CUST-1006,Enterprise CRM Pro,Software,Asia Pacific,3,1892.4,1090.21
+ORD-10898,2026-09-15,CUST-1053,Executive BI Onboarding,Services,Asia Pacific,5,2751.73,1206.75
+ORD-10899,2026-09-15,CUST-1028,Executive BI Onboarding,Services,Europe,6,3357.23,1501.16
+ORD-10900,2026-09-16,CUST-1014,Cloud Analytics Suite,Software,Asia Pacific,5,2082.25,1099.93
+ORD-10901,2026-09-16,CUST-1002,Executive BI Onboarding,Services,Asia Pacific,2,1030.32,444.57
+ORD-10902,2026-09-16,CUST-1012,Data Pipeline Connector,Services,Asia Pacific,2,475.07,260.11
+ORD-10903,2026-09-16,CUST-1012,Executive BI Onboarding,Services,North America,1,612.97,285.0
+ORD-10904,2026-09-17,CUST-1022,Data Pipeline Connector,Services,North America,1,239.17,117.51
+ORD-10905,2026-09-17,CUST-1046,Enterprise CRM Pro,Software,Europe,3,1930.58,1281.09
+ORD-10906,2026-09-17,CUST-1006,AI Inventory Sensor,Hardware,North America,4,731.37,239.86
+ORD-10907,2026-09-17,CUST-1010,Executive BI Onboarding,Services,North America,5,2594.16,1179.04
+ORD-10908,2026-09-17,CUST-1034,Data Pipeline Connector,Services,Europe,2,473.2,231.69
+ORD-10909,2026-09-17,CUST-1010,Smart POS Terminal,Hardware,North America,3,890.81,266.18
+ORD-10910,2026-09-17,CUST-1012,Wireless Barcode Scanner,Hardware,Europe,5,644.8,173.56
+ORD-10911,2026-09-17,CUST-1042,Executive BI Onboarding,Services,Latin America,5,2926.53,1355.03
+ORD-10912,2026-09-17,CUST-1003,Security Compliance Pack,Software,Europe,6,2005.84,1084.1
+ORD-10913,2026-09-17,CUST-1027,Smart POS Terminal,Hardware,Asia Pacific,6,1923.44,744.35
+ORD-10914,2026-09-17,CUST-1024,Smart POS Terminal,Hardware,Europe,3,919.9,334.68
+ORD-10915,2026-09-18,CUST-1038,Security Compliance Pack,Software,Asia Pacific,5,1918.09,1201.37
+ORD-10916,2026-09-18,CUST-1025,Enterprise CRM Pro,Software,North America,4,2959.24,1705.49
+ORD-10917,2026-09-18,CUST-1002,Security Compliance Pack,Software,Europe,3,1163.86,649.25
+ORD-10918,2026-09-18,CUST-1019,Security Compliance Pack,Software,Latin America,3,1114.3,626.59
+ORD-10919,2026-09-18,CUST-1035,AI Inventory Sensor,Hardware,North America,3,542.78,175.73
+ORD-10920,2026-09-18,CUST-1044,Enterprise CRM Pro,Software,North America,3,2121.06,1250.83
+ORD-10921,2026-09-18,CUST-1017,AI Inventory Sensor,Hardware,North America,5,887.17,330.35
+ORD-10922,2026-09-18,CUST-1019,AI Inventory Sensor,Hardware,North America,1,189.06,63.07
+ORD-10923,2026-09-18,CUST-1015,Enterprise CRM Pro,Software,Europe,3,2053.77,1373.87
+ORD-10924,2026-09-18,CUST-1005,Security Compliance Pack,Software,Asia Pacific,5,1683.03,993.81
+ORD-10925,2026-09-19,CUST-1008,Enterprise CRM Pro,Software,North America,6,4539.83,2878.03
+ORD-10926,2026-09-19,CUST-1004,Enterprise CRM Pro,Software,Asia Pacific,5,3370.77,2256.81
+ORD-10927,2026-09-19,CUST-1010,Data Pipeline Connector,Services,Europe,8,1860.61,1053.46
+ORD-10928,2026-09-19,CUST-1031,AI Inventory Sensor,Hardware,North America,5,1006.1,330.96
+ORD-10929,2026-09-19,CUST-1002,AI Inventory Sensor,Hardware,Asia Pacific,5,891.94,348.97
+ORD-10930,2026-09-20,CUST-1007,AI Inventory Sensor,Hardware,Asia Pacific,5,861.98,355.46
+ORD-10931,2026-09-20,CUST-1019,Executive BI Onboarding,Services,North America,1,598.25,291.52
+ORD-10932,2026-09-20,CUST-1020,Wireless Barcode Scanner,Hardware,Latin America,3,383.02,130.77
+ORD-10933,2026-09-21,CUST-1024,Security Compliance Pack,Software,Asia Pacific,2,801.38,452.4
+ORD-10934,2026-09-21,CUST-1005,Security Compliance Pack,Software,Europe,6,2025.59,1262.29
+ORD-10935,2026-09-21,CUST-1044,AI Inventory Sensor,Hardware,North America,6,1209.0,525.0
+ORD-10936,2026-09-21,CUST-1029,Enterprise CRM Pro,Software,North America,4,2791.54,1799.93
+ORD-10937,2026-09-21,CUST-1005,Security Compliance Pack,Software,Europe,4,1573.99,870.71
+ORD-10938,2026-09-21,CUST-1039,Data Pipeline Connector,Services,North America,5,1200.73,588.33
+ORD-10939,2026-09-22,CUST-1015,Data Pipeline Connector,Services,Asia Pacific,3,710.92,339.9
+ORD-10940,2026-09-22,CUST-1055,Data Pipeline Connector,Services,Asia Pacific,1,242.49,119.81
+ORD-10941,2026-09-22,CUST-1052,Security Compliance Pack,Software,Europe,5,1834.15,1142.05
+ORD-10942,2026-09-22,CUST-1042,Security Compliance Pack,Software,Latin America,3,1052.7,631.61
+ORD-10943,2026-09-22,CUST-1048,AI Inventory Sensor,Hardware,North America,4,750.66,271.58
+ORD-10944,2026-09-22,CUST-1007,Enterprise CRM Pro,Software,Europe,10,6744.26,4126.88
+ORD-10945,2026-09-22,CUST-1032,Enterprise CRM Pro,Software,Europe,3,1897.86,1284.47
+ORD-10946,2026-09-22,CUST-1007,Security Compliance Pack,Software,Asia Pacific,4,1577.01,906.73
+ORD-10947,2026-09-22,CUST-1031,Smart POS Terminal,Hardware,Europe,6,1956.19,724.52
+ORD-10948,2026-09-22,CUST-1002,Data Pipeline Connector,Services,Asia Pacific,2,535.32,259.2
+ORD-10949,2026-09-23,CUST-1016,Security Compliance Pack,Software,North America,1,388.31,216.93
+ORD-10950,2026-09-23,CUST-1044,Wireless Barcode Scanner,Hardware,Europe,1,115.38,26.57
+ORD-10951,2026-09-23,CUST-1038,Cloud Analytics Suite,Software,North America,4,1615.74,966.04
+ORD-10952,2026-09-23,CUST-1004,Security Compliance Pack,Software,North America,8,3194.95,1930.12
+ORD-10953,2026-09-23,CUST-1016,AI Inventory Sensor,Hardware,North America,2,405.37,163.33
+ORD-10954,2026-09-23,CUST-1035,Cloud Analytics Suite,Software,Europe,3,1179.4,616.48
+ORD-10955,2026-09-24,CUST-1010,Wireless Barcode Scanner,Hardware,Europe,6,678.11,230.56
+ORD-10956,2026-09-24,CUST-1013,AI Inventory Sensor,Hardware,Europe,4,727.3,307.3
+ORD-10957,2026-09-24,CUST-1053,Enterprise CRM Pro,Software,Europe,4,2944.56,1728.67
+ORD-10958,2026-09-24,CUST-1038,Wireless Barcode Scanner,Hardware,North America,3,380.43,122.22
+ORD-10959,2026-09-24,CUST-1016,Cloud Analytics Suite,Software,North America,3,1327.36,809.17
+ORD-10960,2026-09-25,CUST-1045,Smart POS Terminal,Hardware,Europe,2,662.02,242.18
+ORD-10961,2026-09-25,CUST-1033,Executive BI Onboarding,Services,Europe,3,1760.87,941.14
+ORD-10962,2026-09-25,CUST-1012,Enterprise CRM Pro,Software,Asia Pacific,4,3041.92,1910.97
+ORD-10963,2026-09-25,CUST-1031,Data Pipeline Connector,Services,North America,2,465.29,233.45
+ORD-10964,2026-09-25,CUST-1028,AI Inventory Sensor,Hardware,Asia Pacific,6,1184.35,517.42
+ORD-10965,2026-09-25,CUST-1044,Executive BI Onboarding,Services,North America,3,1845.07,832.72
+ORD-10966,2026-09-25,CUST-1039,Cloud Analytics Suite,Software,Europe,1,457.62,238.63
+ORD-10967,2026-09-25,CUST-1018,Executive BI Onboarding,Services,Europe,2,1213.27,557.18
+ORD-10968,2026-09-25,CUST-1045,Data Pipeline Connector,Services,Europe,5,1113.78,638.35
+ORD-10969,2026-09-25,CUST-1011,Smart POS Terminal,Hardware,Europe,5,1472.02,443.85
+ORD-10970,2026-09-26,CUST-1017,Wireless Barcode Scanner,Hardware,Latin America,1,115.67,31.36
+ORD-10971,2026-09-26,CUST-1010,Enterprise CRM Pro,Software,North America,4,2547.88,1510.61
+ORD-10972,2026-09-26,CUST-1010,AI Inventory Sensor,Hardware,Asia Pacific,6,1059.3,354.6
+ORD-10973,2026-09-26,CUST-1039,Security Compliance Pack,Software,Europe,2,697.92,454.18
+ORD-10974,2026-09-26,CUST-1001,Security Compliance Pack,Software,Europe,10,3714.85,2327.7
+ORD-10975,2026-09-26,CUST-1035,Cloud Analytics Suite,Software,North America,2,913.9,483.84
+ORD-10976,2026-09-27,CUST-1005,Enterprise CRM Pro,Software,North America,8,5481.54,3523.75
+ORD-10977,2026-09-27,CUST-1021,Executive BI Onboarding,Services,Europe,5,2914.62,1410.38
+ORD-10978,2026-09-27,CUST-1017,Security Compliance Pack,Software,Europe,3,1128.55,669.49
+ORD-10979,2026-09-27,CUST-1056,Security Compliance Pack,Software,Latin America,3,1123.58,707.77
+ORD-10980,2026-09-27,CUST-1024,Wireless Barcode Scanner,Hardware,North America,2,220.97,76.46
+ORD-10981,2026-09-28,CUST-1015,Executive BI Onboarding,Services,Asia Pacific,2,1231.89,569.0
+ORD-10982,2026-09-28,CUST-1005,Wireless Barcode Scanner,Hardware,North America,2,221.64,54.02
+ORD-10983,2026-09-28,CUST-1009,AI Inventory Sensor,Hardware,North America,6,1213.45,420.5
+ORD-10984,2026-09-28,CUST-1005,Cloud Analytics Suite,Software,North America,7,3004.39,1602.52
+ORD-10985,2026-09-28,CUST-1004,Smart POS Terminal,Hardware,Latin America,4,1201.53,374.92
+ORD-10986,2026-09-28,CUST-1003,Wireless Barcode Scanner,Hardware,Asia Pacific,2,221.4,75.09
+ORD-10987,2026-09-28,CUST-1017,AI Inventory Sensor,Hardware,Europe,2,392.2,157.38
+ORD-10988,2026-09-28,CUST-1012,Data Pipeline Connector,Services,Asia Pacific,2,466.84,221.58
+ORD-10989,2026-09-28,CUST-1029,Wireless Barcode Scanner,Hardware,Asia Pacific,3,332.91,109.26
+ORD-10990,2026-09-28,CUST-1014,Data Pipeline Connector,Services,North America,1,224.26,103.85
+ORD-10991,2026-09-28,CUST-1024,Cloud Analytics Suite,Software,Latin America,4,1877.98,1127.42
+ORD-10992,2026-09-28,CUST-1020,Data Pipeline Connector,Services,Europe,1,266.82,147.97
+ORD-10993,2026-09-28,CUST-1023,Data Pipeline Connector,Services,Europe,6,1363.91,766.45
+ORD-10994,2026-09-28,CUST-1033,Security Compliance Pack,Software,Asia Pacific,6,2070.27,1327.81
+ORD-10995,2026-09-29,CUST-1022,AI Inventory Sensor,Hardware,Europe,5,876.38,326.26
+ORD-10996,2026-09-29,CUST-1027,Security Compliance Pack,Software,North America,4,1580.46,966.06
+ORD-10997,2026-09-29,CUST-1004,Executive BI Onboarding,Services,Asia Pacific,4,2413.83,1175.43
+ORD-10998,2026-09-29,CUST-1024,Security Compliance Pack,Software,Europe,1,395.45,252.37
+ORD-10999,2026-09-29,CUST-1019,Smart POS Terminal,Hardware,North America,3,989.85,343.28
+ORD-11000,2026-09-29,CUST-1019,Cloud Analytics Suite,Software,North America,6,2380.09,1368.6
+ORD-11001,2026-09-29,CUST-1019,Security Compliance Pack,Software,North America,4,1370.12,765.3
+ORD-11002,2026-09-29,CUST-1012,Data Pipeline Connector,Services,Asia Pacific,4,1003.54,562.69
+ORD-11003,2026-09-29,CUST-1024,Executive BI Onboarding,Services,Asia Pacific,3,1647.88,767.06
+ORD-11004,2026-09-30,CUST-1016,AI Inventory Sensor,Hardware,Europe,1,180.38,74.0
+ORD-11005,2026-09-30,CUST-1021,Cloud Analytics Suite,Software,Asia Pacific,5,2266.35,1205.23
+ORD-11006,2026-09-30,CUST-1010,Wireless Barcode Scanner,Hardware,Latin America,5,591.83,178.63
+ORD-11007,2026-09-30,CUST-1008,Wireless Barcode Scanner,Hardware,North America,5,563.81,171.01
+ORD-11008,2026-09-30,CUST-1013,Cloud Analytics Suite,Software,Europe,5,1939.07,1071.37
+ORD-11009,2026-09-30,CUST-1024,Cloud Analytics Suite,Software,Latin America,6,2720.96,1703.92
+ORD-11010,2026-09-30,CUST-1010,Cloud Analytics Suite,Software,Europe,3,1388.49,834.96
+ORD-11011,2026-09-30,CUST-1011,Data Pipeline Connector,Services,North America,5,1218.2,680.21
+ORD-11012,2026-09-30,CUST-1018,Smart POS Terminal,Hardware,North America,6,2074.69,709.47
+ORD-11013,2026-10-01,CUST-1020,AI Inventory Sensor,Hardware,Europe,5,921.42,337.33
+ORD-11014,2026-10-01,CUST-1040,Data Pipeline Connector,Services,North America,1,242.55,132.51
+ORD-11015,2026-10-01,CUST-1035,Data Pipeline Connector,Services,Asia Pacific,3,709.49,387.18
+ORD-11016,2026-10-01,CUST-1021,Executive BI Onboarding,Services,Europe,4,2107.62,1025.75
+ORD-11017,2026-10-01,CUST-1016,Wireless Barcode Scanner,Hardware,North America,4,488.93,134.73
+ORD-11018,2026-10-01,CUST-1026,Cloud Analytics Suite,Software,Asia Pacific,1,422.05,259.38
+ORD-11019,2026-10-01,CUST-1001,Security Compliance Pack,Software,North America,4,1469.32,827.33
+ORD-11020,2026-10-01,CUST-1002,Cloud Analytics Suite,Software,Europe,2,883.38,558.63
+ORD-11021,2026-10-01,CUST-1008,Security Compliance Pack,Software,Europe,6,1993.67,1282.63
+ORD-11022,2026-10-02,CUST-1013,Data Pipeline Connector,Services,Europe,2,535.08,271.87
+ORD-11023,2026-10-02,CUST-1013,Security Compliance Pack,Software,North America,3,1187.09,741.04
+ORD-11024,2026-10-02,CUST-1031,Security Compliance Pack,Software,Latin America,3,1123.46,617.42
+ORD-11025,2026-10-02,CUST-1003,Data Pipeline Connector,Services,Europe,7,1880.12,948.54
+ORD-11026,2026-10-02,CUST-1008,Data Pipeline Connector,Services,Europe,3,696.01,347.57
+ORD-11027,2026-10-02,CUST-1003,Data Pipeline Connector,Services,North America,9,2024.02,1009.93
+ORD-11028,2026-10-02,CUST-1020,AI Inventory Sensor,Hardware,North America,5,970.99,376.37
+ORD-11029,2026-10-02,CUST-1016,Cloud Analytics Suite,Software,Asia Pacific,3,1247.44,682.56
+ORD-11030,2026-10-02,CUST-1020,AI Inventory Sensor,Hardware,North America,5,871.11,285.33
+ORD-11031,2026-10-02,CUST-1012,Executive BI Onboarding,Services,Europe,5,3045.52,1628.88
+ORD-11032,2026-10-02,CUST-1018,Security Compliance Pack,Software,North America,3,1128.03,652.69
+ORD-11033,2026-10-03,CUST-1009,Executive BI Onboarding,Services,Latin America,7,3819.24,1845.65
+ORD-11034,2026-10-03,CUST-1012,Security Compliance Pack,Software,Asia Pacific,3,1170.09,736.5
+ORD-11035,2026-10-03,CUST-1025,Wireless Barcode Scanner,Hardware,Latin America,3,374.6,116.12
+ORD-11036,2026-10-04,CUST-1006,Executive BI Onboarding,Services,North America,7,1201.92,539.63
+ORD-11037,2026-10-04,CUST-1015,Smart POS Terminal,Hardware,Asia Pacific,5,455.18,166.05
+ORD-11038,2026-10-04,CUST-1010,Cloud Analytics Suite,Software,Europe,8,998.79,578.59
+ORD-11039,2026-10-04,CUST-1020,Data Pipeline Connector,Services,Europe,5,357.74,195.22
+ORD-11040,2026-10-04,CUST-1058,Wireless Barcode Scanner,Hardware,Asia Pacific,4,149.64,36.56
+ORD-11041,2026-10-04,CUST-1022,Security Compliance Pack,Software,Asia Pacific,2,207.65,121.22
+ORD-11042,2026-10-04,CUST-1017,Smart POS Terminal,Hardware,Latin America,2,179.72,58.86
+ORD-11043,2026-10-04,CUST-1012,Executive BI Onboarding,Services,Europe,6,960.52,468.81
+ORD-11044,2026-10-04,CUST-1023,Enterprise CRM Pro,Software,Asia Pacific,2,422.78,265.23
+ORD-11045,2026-10-04,CUST-1001,Wireless Barcode Scanner,Hardware,Asia Pacific,9,320.86,111.1
+ORD-11046,2026-10-04,CUST-1046,Cloud Analytics Suite,Software,North America,6,737.94,436.66
+ORD-11047,2026-10-05,CUST-1001,Smart POS Terminal,Hardware,North America,6,1904.13,715.24
+ORD-11048,2026-10-05,CUST-1038,Security Compliance Pack,Software,Asia Pacific,3,1180.19,742.39
+ORD-11049,2026-10-05,CUST-1024,AI Inventory Sensor,Hardware,Latin America,2,406.27,152.16
+ORD-11050,2026-10-06,CUST-1020,Data Pipeline Connector,Services,North America,1,267.67,123.3
+ORD-11051,2026-10-06,CUST-1055,AI Inventory Sensor,Hardware,North America,4,684.84,221.36
+ORD-11052,2026-10-06,CUST-1053,AI Inventory Sensor,Hardware,Europe,6,1096.07,414.23
+ORD-11053,2026-10-06,CUST-1012,Data Pipeline Connector,Services,Europe,1,250.18,142.09
+ORD-11054,2026-10-06,CUST-1003,Smart POS Terminal,Hardware,North America,4,1181.99,419.74
+ORD-11055,2026-10-06,CUST-1033,Cloud Analytics Suite,Software,North America,6,2785.4,1669.07
+ORD-11056,2026-10-06,CUST-1002,Cloud Analytics Suite,Software,North America,5,2336.18,1321.88
+ORD-11057,2026-10-06,CUST-1004,Smart POS Terminal,Hardware,Europe,10,2989.16,969.38
+ORD-11058,2026-10-06,CUST-1018,Security Compliance Pack,Software,North America,2,682.61,416.45
+ORD-11059,2026-10-06,CUST-1009,Wireless Barcode Scanner,Hardware,Europe,2,223.77,61.58
+ORD-11060,2026-10-06,CUST-1038,Smart POS Terminal,Hardware,Asia Pacific,6,1870.05,682.45
+ORD-11061,2026-10-06,CUST-1022,Cloud Analytics Suite,Software,North America,3,1359.96,782.54
+ORD-11062,2026-10-06,CUST-1051,Data Pipeline Connector,Services,North America,1,266.68,148.56
+ORD-11063,2026-10-06,CUST-1009,Smart POS Terminal,Hardware,Asia Pacific,9,2989.07,1104.41
+ORD-11064,2026-10-07,CUST-1016,Security Compliance Pack,Software,Europe,4,1546.28,960.45
+ORD-11065,2026-10-07,CUST-1016,Wireless Barcode Scanner,Hardware,North America,3,348.11,80.49
+ORD-11066,2026-10-07,CUST-1017,Wireless Barcode Scanner,Hardware,North America,6,701.35,165.08
+ORD-11067,2026-10-07,CUST-1013,Cloud Analytics Suite,Software,Europe,3,1196.33,759.61
+ORD-11068,2026-10-07,CUST-1021,Data Pipeline Connector,Services,Europe,5,1319.13,667.38
+ORD-11069,2026-10-07,CUST-1003,Wireless Barcode Scanner,Hardware,Asia Pacific,8,884.5,304.85
+ORD-11070,2026-10-07,CUST-1010,AI Inventory Sensor,Hardware,Asia Pacific,10,1871.77,790.17
+ORD-11071,2026-10-07,CUST-1018,Smart POS Terminal,Hardware,North America,4,1173.16,387.94
+ORD-11072,2026-10-08,CUST-1031,Data Pipeline Connector,Services,North America,5,1205.28,657.54
+ORD-11073,2026-10-08,CUST-1008,Enterprise CRM Pro,Software,Asia Pacific,9,6045.7,3939.72
+ORD-11074,2026-10-08,CUST-1014,Executive BI Onboarding,Services,Asia Pacific,4,2347.27,1267.32
+ORD-11075,2026-10-08,CUST-1039,Wireless Barcode Scanner,Hardware,Asia Pacific,3,399.93,101.25
+ORD-11076,2026-10-08,CUST-1017,Wireless Barcode Scanner,Hardware,North America,3,372.29,121.28
+ORD-11077,2026-10-08,CUST-1045,Cloud Analytics Suite,Software,Europe,4,1725.21,901.62
+ORD-11078,2026-10-08,CUST-1013,Enterprise CRM Pro,Software,Europe,5,3569.65,2152.53
+ORD-11079,2026-10-08,CUST-1047,Enterprise CRM Pro,Software,North America,6,4018.88,2375.41
+ORD-11080,2026-10-09,CUST-1001,Security Compliance Pack,Software,North America,7,2482.16,1388.9
+ORD-11081,2026-10-09,CUST-1019,Smart POS Terminal,Hardware,Europe,2,639.08,216.73
+ORD-11082,2026-10-09,CUST-1008,AI Inventory Sensor,Hardware,Latin America,7,1373.94,553.84
+ORD-11083,2026-10-09,CUST-1004,Cloud Analytics Suite,Software,North America,8,3498.77,1988.28
+ORD-11084,2026-10-09,CUST-1006,Data Pipeline Connector,Services,North America,6,1472.91,816.65
+ORD-11085,2026-10-09,CUST-1040,Security Compliance Pack,Software,Europe,6,2285.66,1430.53
+ORD-11086,2026-10-09,CUST-1003,Cloud Analytics Suite,Software,North America,4,1721.59,923.25
+ORD-11087,2026-10-09,CUST-1008,Enterprise CRM Pro,Software,Europe,2,1303.39,884.53
+ORD-11088,2026-10-09,CUST-1008,Smart POS Terminal,Hardware,North America,5,1613.81,603.3
+ORD-11089,2026-10-09,CUST-1025,Smart POS Terminal,Hardware,North America,3,1013.05,352.83
+ORD-11090,2026-10-10,CUST-1026,Smart POS Terminal,Hardware,Europe,4,1251.98,486.98
+ORD-11091,2026-10-10,CUST-1008,Cloud Analytics Suite,Software,Asia Pacific,8,3458.57,1807.76
+ORD-11092,2026-10-10,CUST-1010,Wireless Barcode Scanner,Hardware,Europe,4,529.24,144.45
+ORD-11093,2026-10-10,CUST-1051,Executive BI Onboarding,Services,Asia Pacific,1,532.34,268.93
+ORD-11094,2026-10-10,CUST-1042,Enterprise CRM Pro,Software,North America,4,2904.84,1877.22
+ORD-11095,2026-10-10,CUST-1008,Data Pipeline Connector,Services,North America,2,529.3,294.13
+ORD-11096,2026-10-10,CUST-1026,Security Compliance Pack,Software,North America,2,715.45,409.27
+ORD-11097,2026-10-10,CUST-1025,Enterprise CRM Pro,Software,North America,4,2876.16,1638.0
+ORD-11098,2026-10-10,CUST-1014,Security Compliance Pack,Software,Latin America,3,1136.09,733.33
+ORD-11099,2026-10-10,CUST-1019,Security Compliance Pack,Software,Europe,1,387.87,215.33
+ORD-11100,2026-10-11,CUST-1047,Cloud Analytics Suite,Software,Asia Pacific,3,1241.61,652.71
+ORD-11101,2026-10-11,CUST-1047,Executive BI Onboarding,Services,North America,5,2722.1,1459.5
+ORD-11102,2026-10-11,CUST-1007,Executive BI Onboarding,Services,Europe,6,3620.52,1677.53
+ORD-11103,2026-10-11,CUST-1027,Enterprise CRM Pro,Software,Europe,6,4277.78,2646.19
+ORD-11104,2026-10-11,CUST-1013,Cloud Analytics Suite,Software,Latin America,3,1380.44,726.85
+ORD-11105,2026-10-11,CUST-1011,Smart POS Terminal,Hardware,North America,3,944.27,294.35
+ORD-11106,2026-10-12,CUST-1013,Data Pipeline Connector,Services,Latin America,1,239.25,130.39
+ORD-11107,2026-10-12,CUST-1004,AI Inventory Sensor,Hardware,North America,7,1390.85,594.8
+ORD-11108,2026-10-12,CUST-1002,AI Inventory Sensor,Hardware,Asia Pacific,5,995.95,427.92
+ORD-11109,2026-10-12,CUST-1001,Enterprise CRM Pro,Software,Latin America,10,7375.0,4615.3
+ORD-11110,2026-10-12,CUST-1010,Data Pipeline Connector,Services,North America,8,1901.0,955.74
+ORD-11111,2026-10-12,CUST-1049,AI Inventory Sensor,Hardware,North America,1,174.61,72.42
+ORD-11112,2026-10-13,CUST-1001,AI Inventory Sensor,Hardware,North America,3,534.59,218.43
+ORD-11113,2026-10-13,CUST-1009,Security Compliance Pack,Software,Asia Pacific,6,2419.14,1529.67
+ORD-11114,2026-10-13,CUST-1006,Security Compliance Pack,Software,North America,8,2961.84,1604.26
+ORD-11115,2026-10-13,CUST-1028,Cloud Analytics Suite,Software,Europe,4,1802.64,1096.86
+ORD-11116,2026-10-13,CUST-1022,Enterprise CRM Pro,Software,North America,4,2956.95,1729.02
+ORD-11117,2026-10-13,CUST-1009,Cloud Analytics Suite,Software,Europe,2,806.03,446.48
+ORD-11118,2026-10-13,CUST-1005,Executive BI Onboarding,Services,Asia Pacific,9,4713.91,2318.89
+ORD-11119,2026-10-13,CUST-1027,Security Compliance Pack,Software,Asia Pacific,5,1704.31,922.3
+ORD-11120,2026-10-13,CUST-1005,Executive BI Onboarding,Services,Europe,4,2427.19,1275.75
+ORD-11121,2026-10-13,CUST-1024,Enterprise CRM Pro,Software,Asia Pacific,1,632.18,403.63
+ORD-11122,2026-10-13,CUST-1022,Wireless Barcode Scanner,Hardware,North America,3,348.47,93.29
+ORD-11123,2026-10-14,CUST-1020,AI Inventory Sensor,Hardware,Latin America,5,1000.3,333.72
+ORD-11124,2026-10-14,CUST-1022,Smart POS Terminal,Hardware,Europe,5,1706.93,673.1
+ORD-11125,2026-10-14,CUST-1001,Cloud Analytics Suite,Software,North America,6,2619.83,1418.06
+ORD-11126,2026-10-14,CUST-1009,Wireless Barcode Scanner,Hardware,Asia Pacific,5,614.57,176.76
+ORD-11127,2026-10-14,CUST-1017,AI Inventory Sensor,Hardware,North America,6,1132.84,487.08
+ORD-11128,2026-10-14,CUST-1006,Cloud Analytics Suite,Software,Asia Pacific,5,2043.02,1067.16
+ORD-11129,2026-10-14,CUST-1031,AI Inventory Sensor,Hardware,North America,3,595.21,198.19
+ORD-11130,2026-10-14,CUST-1027,Security Compliance Pack,Software,Asia Pacific,2,734.73,455.1
+ORD-11131,2026-10-14,CUST-1011,AI Inventory Sensor,Hardware,Europe,4,746.48,286.58
+ORD-11132,2026-10-15,CUST-1023,Enterprise CRM Pro,Software,Europe,4,2534.69,1631.82
+ORD-11133,2026-10-15,CUST-1041,AI Inventory Sensor,Hardware,Europe,3,550.86,177.58
+ORD-11134,2026-10-15,CUST-1001,Executive BI Onboarding,Services,North America,7,3687.78,1650.74
+ORD-11135,2026-10-15,CUST-1023,Enterprise CRM Pro,Software,Asia Pacific,3,1947.12,1116.3
+ORD-11136,2026-10-15,CUST-1001,Wireless Barcode Scanner,Hardware,North America,4,533.91,155.31
+ORD-11137,2026-10-15,CUST-1009,Smart POS Terminal,Hardware,North America,7,2162.86,773.89
+ORD-11138,2026-10-15,CUST-1010,Smart POS Terminal,Hardware,Europe,6,1731.53,508.18
+ORD-11139,2026-10-15,CUST-1011,Executive BI Onboarding,Services,Asia Pacific,5,2651.64,1331.04
+ORD-11140,2026-10-15,CUST-1006,Smart POS Terminal,Hardware,Latin America,5,1702.95,663.61
+ORD-11141,2026-10-15,CUST-1001,Wireless Barcode Scanner,Hardware,North America,4,526.45,123.4
+ORD-11142,2026-10-15,CUST-1036,Smart POS Terminal,Hardware,Europe,6,1953.05,769.48
+ORD-11143,2026-10-15,CUST-1001,Data Pipeline Connector,Services,North America,10,2641.31,1223.89
+ORD-11144,2026-10-15,CUST-1001,Executive BI Onboarding,Services,North America,9,4712.88,2426.56
+ORD-11145,2026-10-15,CUST-1006,AI Inventory Sensor,Hardware,North America,8,1544.52,575.68
+ORD-11146,2026-10-16,CUST-1025,Security Compliance Pack,Software,Asia Pacific,6,2116.49,1321.63
+ORD-11147,2026-10-16,CUST-1011,Security Compliance Pack,Software,Europe,6,2412.51,1451.16
+ORD-11148,2026-10-16,CUST-1039,AI Inventory Sensor,Hardware,Asia Pacific,5,863.06,309.59
+ORD-11149,2026-10-16,CUST-1012,Wireless Barcode Scanner,Hardware,Asia Pacific,5,632.15,176.9
+ORD-11150,2026-10-16,CUST-1005,Smart POS Terminal,Hardware,Asia Pacific,7,2311.57,881.51
+ORD-11151,2026-10-16,CUST-1004,Data Pipeline Connector,Services,Asia Pacific,6,1444.99,674.27
+ORD-11152,2026-10-16,CUST-1010,Enterprise CRM Pro,Software,Latin America,7,4863.65,3133.34
+ORD-11153,2026-10-16,CUST-1009,Security Compliance Pack,Software,Europe,6,2201.87,1439.82
+ORD-11154,2026-10-16,CUST-1006,Data Pipeline Connector,Services,North America,9,2128.53,1159.14
+ORD-11155,2026-10-17,CUST-1008,Security Compliance Pack,Software,Asia Pacific,6,2004.74,1134.1
+ORD-11156,2026-10-17,CUST-1024,Enterprise CRM Pro,Software,Asia Pacific,2,1401.08,855.67
+ORD-11157,2026-10-17,CUST-1023,Enterprise CRM Pro,Software,Latin America,6,3872.21,2377.94
+ORD-11158,2026-10-17,CUST-1024,Wireless Barcode Scanner,Hardware,North America,4,536.83,134.67
+ORD-11159,2026-10-18,CUST-1017,Data Pipeline Connector,Services,Asia Pacific,5,1193.77,601.94
+ORD-11160,2026-10-18,CUST-1001,Cloud Analytics Suite,Software,Europe,7,2850.23,1681.91
+ORD-11161,2026-10-18,CUST-1004,Smart POS Terminal,Hardware,Asia Pacific,5,1475.61,506.71
+ORD-11162,2026-10-18,CUST-1020,Security Compliance Pack,Software,Europe,5,1721.14,1025.05
+ORD-11163,2026-10-18,CUST-1011,Data Pipeline Connector,Services,North America,3,774.63,395.93
+ORD-11164,2026-10-18,CUST-1003,Smart POS Terminal,Hardware,North America,4,1346.86,501.43
+ORD-11165,2026-10-18,CUST-1036,AI Inventory Sensor,Hardware,North America,2,369.94,156.41
+ORD-11166,2026-10-18,CUST-1004,Cloud Analytics Suite,Software,North America,6,2395.03,1433.65
+ORD-11167,2026-10-18,CUST-1007,Data Pipeline Connector,Services,Europe,3,719.52,394.74
+ORD-11168,2026-10-18,CUST-1001,Wireless Barcode Scanner,Hardware,Europe,6,728.33,238.86
+ORD-11169,2026-10-18,CUST-1023,Data Pipeline Connector,Services,Latin America,4,987.16,530.45
+ORD-11170,2026-10-18,CUST-1034,Cloud Analytics Suite,Software,Asia Pacific,5,2311.18,1437.2
+ORD-11171,2026-10-19,CUST-1003,Smart POS Terminal,Hardware,North America,5,1534.95,603.31
+ORD-11172,2026-10-19,CUST-1005,Data Pipeline Connector,Services,North America,6,1534.34,775.3
+ORD-11173,2026-10-19,CUST-1018,Cloud Analytics Suite,Software,Latin America,1,394.18,209.14
+ORD-11174,2026-10-19,CUST-1028,Executive BI Onboarding,Services,Asia Pacific,3,1806.3,802.33
+ORD-11175,2026-10-19,CUST-1014,Enterprise CRM Pro,Software,Asia Pacific,2,1388.54,814.74
+ORD-11176,2026-10-19,CUST-1017,Smart POS Terminal,Hardware,Latin America,6,1912.3,590.3
+ORD-11177,2026-10-19,CUST-1026,Wireless Barcode Scanner,Hardware,Asia Pacific,2,240.6,73.67
+ORD-11178,2026-10-19,CUST-1042,Enterprise CRM Pro,Software,North America,1,662.47,386.49
+ORD-11179,2026-10-19,CUST-1007,AI Inventory Sensor,Hardware,Asia Pacific,4,782.34,323.67
+ORD-11180,2026-10-19,CUST-1046,Enterprise CRM Pro,Software,North America,1,643.68,405.94
+ORD-11181,2026-10-20,CUST-1020,Wireless Barcode Scanner,Hardware,North America,3,401.24,114.23
+ORD-11182,2026-10-20,CUST-1027,Executive BI Onboarding,Services,Europe,2,1067.67,574.99
+ORD-11183,2026-10-20,CUST-1003,Data Pipeline Connector,Services,Asia Pacific,7,1608.0,926.3
+ORD-11184,2026-10-20,CUST-1023,AI Inventory Sensor,Hardware,North America,3,548.07,192.53
+ORD-11185,2026-10-20,CUST-1016,Data Pipeline Connector,Services,Asia Pacific,2,525.72,258.79
+ORD-11186,2026-10-20,CUST-1001,Executive BI Onboarding,Services,Europe,3,1685.37,765.77
+ORD-11187,2026-10-20,CUST-1014,AI Inventory Sensor,Hardware,Asia Pacific,5,958.53,362.34
+ORD-11188,2026-10-20,CUST-1016,Wireless Barcode Scanner,Hardware,North America,2,232.43,76.93
+ORD-11189,2026-10-20,CUST-1008,Cloud Analytics Suite,Software,Europe,6,2570.38,1566.8
+ORD-11190,2026-10-20,CUST-1005,Executive BI Onboarding,Services,North America,9,5241.27,2222.36
+ORD-11191,2026-10-20,CUST-1001,Security Compliance Pack,Software,North America,6,2040.64,1260.68
+ORD-11192,2026-10-20,CUST-1042,Cloud Analytics Suite,Software,Latin America,1,388.87,217.58
+ORD-11193,2026-10-21,CUST-1004,Smart POS Terminal,Hardware,North America,4,1304.26,449.0
+ORD-11194,2026-10-21,CUST-1007,Executive BI Onboarding,Services,Latin America,5,2890.74,1416.72
+ORD-11195,2026-10-21,CUST-1044,AI Inventory Sensor,Hardware,North America,2,366.96,144.89
+ORD-11196,2026-10-21,CUST-1046,Wireless Barcode Scanner,Hardware,Europe,3,375.75,123.8
+ORD-11197,2026-10-21,CUST-1010,Enterprise CRM Pro,Software,Europe,7,4770.4,3171.39
+ORD-11198,2026-10-21,CUST-1041,Enterprise CRM Pro,Software,Latin America,6,3795.18,2548.74
+ORD-11199,2026-10-21,CUST-1005,Smart POS Terminal,Hardware,Europe,10,3209.07,1224.15
+ORD-11200,2026-10-21,CUST-1014,Cloud Analytics Suite,Software,North America,2,889.2,493.97
+ORD-11201,2026-10-21,CUST-1008,Cloud Analytics Suite,Software,Europe,4,1648.3,899.59
+ORD-11202,2026-10-21,CUST-1001,Data Pipeline Connector,Services,North America,8,1905.68,1033.92
+ORD-11203,2026-10-21,CUST-1013,Enterprise CRM Pro,Software,Europe,2,1504.9,917.49
+ORD-11204,2026-10-21,CUST-1016,Security Compliance Pack,Software,Latin America,5,1975.22,1080.49
+ORD-11205,2026-10-21,CUST-1017,Data Pipeline Connector,Services,Asia Pacific,3,699.31,330.48
+ORD-11206,2026-10-22,CUST-1015,Smart POS Terminal,Hardware,Asia Pacific,3,1007.03,343.63
+ORD-11207,2026-10-22,CUST-1004,Enterprise CRM Pro,Software,Asia Pacific,3,1938.01,1207.37
+ORD-11208,2026-10-22,CUST-1023,Executive BI Onboarding,Services,North America,6,3589.66,1920.48
+ORD-11209,2026-10-22,CUST-1010,AI Inventory Sensor,Hardware,Europe,5,1022.48,446.56
+ORD-11210,2026-10-22,CUST-1042,Data Pipeline Connector,Services,North America,4,1011.1,569.12
+ORD-11211,2026-10-22,CUST-1033,Security Compliance Pack,Software,Europe,1,393.41,215.06
+ORD-11212,2026-10-22,CUST-1017,Cloud Analytics Suite,Software,North America,2,932.75,547.63
+ORD-11213,2026-10-22,CUST-1005,Enterprise CRM Pro,Software,Asia Pacific,5,3605.62,2255.17
+ORD-11214,2026-10-22,CUST-1031,Wireless Barcode Scanner,Hardware,Asia Pacific,4,534.33,169.04
+ORD-11215,2026-10-22,CUST-1007,Cloud Analytics Suite,Software,North America,5,2252.85,1363.39
+ORD-11216,2026-10-22,CUST-1004,Smart POS Terminal,Hardware,Europe,6,2063.64,680.14
+ORD-11217,2026-10-22,CUST-1003,AI Inventory Sensor,Hardware,Europe,9,1852.18,724.22
+ORD-11218,2026-10-22,CUST-1021,Cloud Analytics Suite,Software,North America,5,1932.46,1205.72
+ORD-11219,2026-10-22,CUST-1027,Smart POS Terminal,Hardware,Europe,1,337.1,101.28
+ORD-11220,2026-10-22,CUST-1018,Cloud Analytics Suite,Software,Asia Pacific,3,1211.95,734.23
+ORD-11221,2026-10-22,CUST-1019,Security Compliance Pack,Software,Latin America,5,1797.56,1132.75
+ORD-11222,2026-10-22,CUST-1045,Security Compliance Pack,Software,Asia Pacific,1,372.75,214.91
+ORD-11223,2026-10-23,CUST-1018,Data Pipeline Connector,Services,Europe,6,1369.9,651.11
+ORD-11224,2026-10-23,CUST-1036,AI Inventory Sensor,Hardware,North America,1,189.94,65.96
+ORD-11225,2026-10-23,CUST-1030,AI Inventory Sensor,Hardware,Europe,3,511.58,178.59
+ORD-11226,2026-10-23,CUST-1010,Data Pipeline Connector,Services,Latin America,8,1795.93,950.57
+ORD-11227,2026-10-23,CUST-1031,Wireless Barcode Scanner,Hardware,Asia Pacific,2,243.01,58.87
+ORD-11228,2026-10-23,CUST-1002,Enterprise CRM Pro,Software,North America,6,3790.0,2513.06
+ORD-11229,2026-10-23,CUST-1017,Security Compliance Pack,Software,North America,3,1194.82,673.74
+ORD-11230,2026-10-23,CUST-1014,Executive BI Onboarding,Services,Asia Pacific,2,1017.75,459.2
+ORD-11231,2026-10-23,CUST-1017,Executive BI Onboarding,Services,Asia Pacific,4,2154.2,972.02
+ORD-11232,2026-10-23,CUST-1010,Security Compliance Pack,Software,Asia Pacific,9,3358.18,1947.76
+ORD-11233,2026-10-23,CUST-1004,Enterprise CRM Pro,Software,Asia Pacific,9,6500.05,3792.42
+ORD-11234,2026-10-23,CUST-1010,Security Compliance Pack,Software,North America,8,3000.26,1778.6
+ORD-11235,2026-10-24,CUST-1008,AI Inventory Sensor,Hardware,North America,4,722.74,260.59
+ORD-11236,2026-10-24,CUST-1007,Wireless Barcode Scanner,Hardware,Europe,7,911.63,219.82
+ORD-11237,2026-10-24,CUST-1020,Data Pipeline Connector,Services,Europe,4,1002.99,578.56
+ORD-11238,2026-10-24,CUST-1008,Security Compliance Pack,Software,Asia Pacific,4,1437.56,871.68
+ORD-11239,2026-10-24,CUST-1010,Smart POS Terminal,Hardware,North America,5,1639.32,651.03
+ORD-11240,2026-10-24,CUST-1009,Executive BI Onboarding,Services,North America,9,5140.36,2491.83
+ORD-11241,2026-10-24,CUST-1041,Executive BI Onboarding,Services,North America,4,2275.53,1103.04
+ORD-11242,2026-10-25,CUST-1004,Data Pipeline Connector,Services,Latin America,7,1755.25,976.27
+ORD-11243,2026-10-25,CUST-1007,Enterprise CRM Pro,Software,Asia Pacific,8,5988.27,3726.49
+ORD-11244,2026-10-25,CUST-1022,Executive BI Onboarding,Services,North America,6,3050.5,1640.28
+ORD-11245,2026-10-25,CUST-1027,Enterprise CRM Pro,Software,North America,2,1352.01,821.66
+ORD-11246,2026-10-26,CUST-1046,Smart POS Terminal,Hardware,Europe,5,1614.21,497.91
+ORD-11247,2026-10-26,CUST-1031,Executive BI Onboarding,Services,North America,4,2206.34,1141.64
+ORD-11248,2026-10-26,CUST-1004,Security Compliance Pack,Software,Asia Pacific,5,1752.47,975.26
+ORD-11249,2026-10-26,CUST-1041,Wireless Barcode Scanner,Hardware,North America,3,347.82,88.71
+ORD-11250,2026-10-26,CUST-1027,Executive BI Onboarding,Services,Latin America,6,3108.75,1650.89
+ORD-11251,2026-10-26,CUST-1006,Smart POS Terminal,Hardware,Europe,7,2412.16,963.3
+ORD-11252,2026-10-26,CUST-1004,Smart POS Terminal,Hardware,Latin America,4,1158.93,378.91
+ORD-11253,2026-10-26,CUST-1001,Cloud Analytics Suite,Software,North America,8,3651.22,2200.0
+ORD-11254,2026-10-26,CUST-1003,Wireless Barcode Scanner,Hardware,Asia Pacific,8,992.14,271.85
+ORD-11255,2026-10-27,CUST-1010,Data Pipeline Connector,Services,Latin America,7,1662.97,862.25
+ORD-11256,2026-10-27,CUST-1013,AI Inventory Sensor,Hardware,Latin America,6,1103.67,409.13
+ORD-11257,2026-10-27,CUST-1043,Smart POS Terminal,Hardware,Asia Pacific,2,628.99,220.89
+ORD-11258,2026-10-27,CUST-1004,AI Inventory Sensor,Hardware,Europe,5,925.2,397.64
+ORD-11259,2026-10-27,CUST-1017,Cloud Analytics Suite,Software,North America,6,2549.8,1328.53
+ORD-11260,2026-10-27,CUST-1009,Security Compliance Pack,Software,Asia Pacific,6,1988.24,1155.84
+ORD-11261,2026-10-27,CUST-1010,Smart POS Terminal,Hardware,Asia Pacific,5,1659.23,488.36
+ORD-11262,2026-10-27,CUST-1022,AI Inventory Sensor,Hardware,Asia Pacific,3,618.31,264.24
+ORD-11263,2026-10-27,CUST-1004,Smart POS Terminal,Hardware,North America,7,2233.91,871.78
+ORD-11264,2026-10-27,CUST-1026,Cloud Analytics Suite,Software,North America,6,2592.66,1367.9
+ORD-11265,2026-10-27,CUST-1042,Cloud Analytics Suite,Software,Latin America,2,890.29,523.64
+ORD-11266,2026-10-27,CUST-1009,Executive BI Onboarding,Services,Europe,4,2059.32,1009.38
+ORD-11267,2026-10-27,CUST-1032,Enterprise CRM Pro,Software,Asia Pacific,3,2040.11,1322.04
+ORD-11268,2026-10-27,CUST-1017,Cloud Analytics Suite,Software,North America,5,2081.01,1289.89
+ORD-11269,2026-10-27,CUST-1006,Enterprise CRM Pro,Software,Europe,3,1897.51,1268.43
+ORD-11270,2026-10-27,CUST-1009,AI Inventory Sensor,Hardware,Asia Pacific,7,1397.59,560.38
+ORD-11271,2026-10-27,CUST-1002,Wireless Barcode Scanner,Hardware,Asia Pacific,6,792.15,228.26
+ORD-11272,2026-10-28,CUST-1028,Security Compliance Pack,Software,North America,4,1358.51,802.38
+ORD-11273,2026-10-28,CUST-1009,Smart POS Terminal,Hardware,Europe,5,1604.7,588.57
+ORD-11274,2026-10-28,CUST-1004,Executive BI Onboarding,Services,Asia Pacific,6,3409.79,1476.43
+ORD-11275,2026-10-28,CUST-1004,AI Inventory Sensor,Hardware,North America,4,767.04,284.98
+ORD-11276,2026-10-28,CUST-1013,Security Compliance Pack,Software,Europe,3,1090.31,680.54
+ORD-11277,2026-10-28,CUST-1012,AI Inventory Sensor,Hardware,Europe,5,1032.79,429.11
+ORD-11278,2026-10-28,CUST-1007,Wireless Barcode Scanner,Hardware,Europe,7,929.45,305.82
+ORD-11279,2026-10-28,CUST-1026,Wireless Barcode Scanner,Hardware,North America,6,760.47,237.49
+ORD-11280,2026-10-28,CUST-1006,Enterprise CRM Pro,Software,Europe,3,2214.51,1490.76
+ORD-11281,2026-10-29,CUST-1030,Cloud Analytics Suite,Software,North America,4,1870.41,1049.53
+ORD-11282,2026-10-29,CUST-1021,Executive BI Onboarding,Services,Europe,2,1224.1,601.14
+ORD-11283,2026-10-29,CUST-1029,Enterprise CRM Pro,Software,North America,3,2188.13,1431.22
+ORD-11284,2026-10-29,CUST-1018,Executive BI Onboarding,Services,Europe,6,3149.63,1611.65
+ORD-11285,2026-10-29,CUST-1004,Executive BI Onboarding,Services,North America,10,5084.26,2400.13
+ORD-11286,2026-10-29,CUST-1023,Data Pipeline Connector,Services,North America,6,1350.99,646.25
+ORD-11287,2026-10-29,CUST-1006,Security Compliance Pack,Software,Latin America,3,1186.41,734.02
+ORD-11288,2026-10-29,CUST-1037,Security Compliance Pack,Software,Europe,4,1514.42,971.11
+ORD-11289,2026-10-29,CUST-1007,Enterprise CRM Pro,Software,Europe,4,2786.63,1681.17
+ORD-11290,2026-10-29,CUST-1005,Smart POS Terminal,Hardware,Asia Pacific,6,1816.48,559.13
+ORD-11291,2026-10-29,CUST-1008,Data Pipeline Connector,Services,Europe,9,1995.5,959.66
+ORD-11292,2026-10-29,CUST-1025,Data Pipeline Connector,Services,Europe,5,1330.07,621.96
+ORD-11293,2026-10-29,CUST-1017,Wireless Barcode Scanner,Hardware,Asia Pacific,2,265.52,73.95
+ORD-11294,2026-10-29,CUST-1026,Cloud Analytics Suite,Software,Europe,1,463.2,271.81
+ORD-11295,2026-10-29,CUST-1009,Enterprise CRM Pro,Software,North America,9,6363.26,4083.49
+ORD-11296,2026-10-30,CUST-1038,Enterprise CRM Pro,Software,North America,6,3988.64,2486.75
+ORD-11297,2026-10-30,CUST-1006,Wireless Barcode Scanner,Hardware,Latin America,4,530.76,132.44
+ORD-11298,2026-10-30,CUST-1020,Security Compliance Pack,Software,North America,2,801.74,472.91
+ORD-11299,2026-10-30,CUST-1029,Smart POS Terminal,Hardware,North America,5,1641.41,607.09
+ORD-11300,2026-10-30,CUST-1003,Executive BI Onboarding,Services,Europe,7,4259.86,2167.03
+ORD-11301,2026-10-30,CUST-1033,Executive BI Onboarding,Services,North America,5,2671.39,1180.53
+ORD-11302,2026-10-30,CUST-1010,Cloud Analytics Suite,Software,North America,10,4287.62,2613.36
+ORD-11303,2026-10-30,CUST-1024,Smart POS Terminal,Hardware,Europe,4,1291.72,462.38
+ORD-11304,2026-10-31,CUST-1009,Security Compliance Pack,Software,North America,5,1979.3,1176.95
+ORD-11305,2026-10-31,CUST-1023,Wireless Barcode Scanner,Hardware,Asia Pacific,5,648.3,180.24
+ORD-11306,2026-10-31,CUST-1023,Security Compliance Pack,Software,Latin America,1,349.92,215.06
+ORD-11307,2026-10-31,CUST-1002,Cloud Analytics Suite,Software,Europe,5,1932.79,1201.83
+ORD-11308,2026-10-31,CUST-1017,Data Pipeline Connector,Services,North America,4,1005.58,525.87
+ORD-11309,2026-10-31,CUST-1035,AI Inventory Sensor,Hardware,North America,3,519.15,214.27
+ORD-11310,2026-10-31,CUST-1022,Security Compliance Pack,Software,Europe,1,369.82,201.95
+ORD-11311,2026-10-31,CUST-1037,AI Inventory Sensor,Hardware,North America,4,742.8,257.52
+ORD-11312,2026-10-31,CUST-1008,Cloud Analytics Suite,Software,North America,3,1342.97,801.94
+ORD-11313,2026-11-01,CUST-1024,Wireless Barcode Scanner,Hardware,Latin America,1,126.71,34.36
+ORD-11314,2026-11-01,CUST-1007,Enterprise CRM Pro,Software,North America,8,5945.56,3692.43
+ORD-11315,2026-11-01,CUST-1010,AI Inventory Sensor,Hardware,Europe,6,1127.48,396.01
+ORD-11316,2026-11-01,CUST-1014,Cloud Analytics Suite,Software,North America,1,410.31,262.09
+ORD-11317,2026-11-01,CUST-1001,Enterprise CRM Pro,Software,North America,8,5749.84,3390.85
+ORD-11318,2026-11-02,CUST-1034,Smart POS Terminal,Hardware,Latin America,3,919.55,280.42
+ORD-11319,2026-11-02,CUST-1011,Cloud Analytics Suite,Software,North America,4,1688.62,933.31
+ORD-11320,2026-11-02,CUST-1034,AI Inventory Sensor,Hardware,Latin America,6,1166.95,437.4
+ORD-11321,2026-11-02,CUST-1015,Cloud Analytics Suite,Software,Asia Pacific,6,2352.16,1321.8
+ORD-11322,2026-11-02,CUST-1010,Data Pipeline Connector,Services,North America,6,1548.7,837.34
+ORD-11323,2026-11-02,CUST-1008,Wireless Barcode Scanner,Hardware,Asia Pacific,6,774.27,258.5
+ORD-11324,2026-11-02,CUST-1015,AI Inventory Sensor,Hardware,North America,5,856.91,359.07
+ORD-11325,2026-11-02,CUST-1002,Smart POS Terminal,Hardware,Europe,4,1337.37,453.05
+ORD-11326,2026-11-02,CUST-1006,Cloud Analytics Suite,Software,North America,2,819.22,480.01
+ORD-11327,2026-11-02,CUST-1004,Cloud Analytics Suite,Software,North America,4,1588.82,833.6
+ORD-11328,2026-11-03,CUST-1017,AI Inventory Sensor,Hardware,Asia Pacific,1,171.19,58.79
+ORD-11329,2026-11-03,CUST-1001,Data Pipeline Connector,Services,Europe,7,1711.24,936.65
+ORD-11330,2026-11-03,CUST-1042,Smart POS Terminal,Hardware,Europe,6,1844.83,544.42
+ORD-11331,2026-11-03,CUST-1001,Security Compliance Pack,Software,North America,7,2560.55,1617.2
+ORD-11332,2026-11-03,CUST-1024,AI Inventory Sensor,Hardware,North America,3,597.73,237.15
+ORD-11333,2026-11-03,CUST-1001,AI Inventory Sensor,Hardware,Europe,8,1529.53,563.14
+ORD-11334,2026-11-03,CUST-1023,Executive BI Onboarding,Services,Asia Pacific,5,2927.48,1374.95
+ORD-11335,2026-11-03,CUST-1034,Data Pipeline Connector,Services,Asia Pacific,1,232.23,114.35
+ORD-11336,2026-11-03,CUST-1002,AI Inventory Sensor,Hardware,North America,9,1565.64,551.72
+ORD-11337,2026-11-03,CUST-1022,Enterprise CRM Pro,Software,North America,1,759.49,476.81
+ORD-11338,2026-11-03,CUST-1003,Wireless Barcode Scanner,Hardware,North America,9,1156.13,359.66
+ORD-11339,2026-11-03,CUST-1013,Executive BI Onboarding,Services,North America,5,3006.5,1348.36
+ORD-11340,2026-11-03,CUST-1039,Smart POS Terminal,Hardware,North America,1,330.25,101.63
+ORD-11341,2026-11-04,CUST-1043,Smart POS Terminal,Hardware,North America,6,2029.29,648.76
+ORD-11342,2026-11-04,CUST-1024,Data Pipeline Connector,Services,Europe,3,748.84,356.66
+ORD-11343,2026-11-04,CUST-1010,AI Inventory Sensor,Hardware,Europe,5,890.31,368.44
+ORD-11344,2026-11-04,CUST-1001,Enterprise CRM Pro,Software,Europe,7,5217.37,3437.01
+ORD-11345,2026-11-04,CUST-1011,Security Compliance Pack,Software,Latin America,6,2397.1,1384.54
+ORD-11346,2026-11-04,CUST-1026,Data Pipeline Connector,Services,Asia Pacific,5,1196.21,607.68
+ORD-11347,2026-11-04,CUST-1028,Security Compliance Pack,Software,Europe,6,2365.57,1482.17
+ORD-11348,2026-11-04,CUST-1046,Data Pipeline Connector,Services,North America,1,247.47,116.51
+ORD-11349,2026-11-04,CUST-1004,Cloud Analytics Suite,Software,Europe,4,1791.28,968.91
+ORD-11350,2026-11-04,CUST-1004,Executive BI Onboarding,Services,Asia Pacific,3,1715.7,880.93
+ORD-11351,2026-11-04,CUST-1033,Enterprise CRM Pro,Software,Europe,4,2936.14,1988.3
+ORD-11352,2026-11-04,CUST-1004,Smart POS Terminal,Hardware,North America,8,2552.96,771.27
+ORD-11353,2026-11-05,CUST-1032,Data Pipeline Connector,Services,North America,3,672.13,347.33
+ORD-11354,2026-11-05,CUST-1005,Data Pipeline Connector,Services,North America,5,1235.87,698.23
+ORD-11355,2026-11-05,CUST-1017,Executive BI Onboarding,Services,North America,1,539.47,283.52
+ORD-11356,2026-11-05,CUST-1023,Cloud Analytics Suite,Software,North America,1,465.14,277.28
+ORD-11357,2026-11-05,CUST-1025,Executive BI Onboarding,Services,North America,1,511.26,251.45
+ORD-11358,2026-11-05,CUST-1024,Wireless Barcode Scanner,Hardware,North America,1,128.45,33.32
+ORD-11359,2026-11-05,CUST-1006,Executive BI Onboarding,Services,North America,5,2705.69,1193.22
+ORD-11360,2026-11-05,CUST-1032,Smart POS Terminal,Hardware,North America,5,1532.79,603.49
+ORD-11361,2026-11-06,CUST-1009,Cloud Analytics Suite,Software,Europe,8,3427.68,2037.68
+ORD-11362,2026-11-06,CUST-1005,Executive BI Onboarding,Services,Europe,8,4241.12,2222.78
+ORD-11363,2026-11-06,CUST-1024,Security Compliance Pack,Software,Europe,2,712.01,422.11
+ORD-11364,2026-11-06,CUST-1024,Cloud Analytics Suite,Software,Europe,6,2509.92,1410.76
+ORD-11365,2026-11-06,CUST-1007,Wireless Barcode Scanner,Hardware,North America,8,1038.63,358.35
+ORD-11366,2026-11-06,CUST-1014,Security Compliance Pack,Software,North America,2,682.32,378.05
+ORD-11367,2026-11-06,CUST-1026,Security Compliance Pack,Software,North America,5,1906.34,1041.61
+ORD-11368,2026-11-06,CUST-1008,Security Compliance Pack,Software,Europe,4,1469.13,851.45
+ORD-11369,2026-11-07,CUST-1007,Executive BI Onboarding,Services,North America,5,2836.56,1316.84
+ORD-11370,2026-11-07,CUST-1002,Enterprise CRM Pro,Software,Europe,9,6284.44,4172.34
+ORD-11371,2026-11-07,CUST-1004,Wireless Barcode Scanner,Hardware,Asia Pacific,3,336.83,78.75
+ORD-11372,2026-11-07,CUST-1027,Enterprise CRM Pro,Software,Asia Pacific,5,3515.3,2237.99
+ORD-11373,2026-11-07,CUST-1028,Data Pipeline Connector,Services,Asia Pacific,5,1171.43,676.16
+ORD-11374,2026-11-08,CUST-1035,Wireless Barcode Scanner,Hardware,Europe,1,121.54,42.14
+ORD-11375,2026-11-08,CUST-1031,Wireless Barcode Scanner,Hardware,Europe,2,244.27,57.05
+ORD-11376,2026-11-08,CUST-1001,Executive BI Onboarding,Services,Asia Pacific,9,5243.05,2222.36
+ORD-11377,2026-11-08,CUST-1037,Executive BI Onboarding,Services,Asia Pacific,1,613.16,319.67
+ORD-11378,2026-11-09,CUST-1038,Smart POS Terminal,Hardware,Asia Pacific,2,693.51,269.8
+ORD-11379,2026-11-09,CUST-1019,AI Inventory Sensor,Hardware,Asia Pacific,2,401.6,129.63
+ORD-11380,2026-11-09,CUST-1006,Wireless Barcode Scanner,Hardware,North America,8,1053.6,300.79
+ORD-11381,2026-11-09,CUST-1034,AI Inventory Sensor,Hardware,North America,4,734.15,238.84
+ORD-11382,2026-11-09,CUST-1002,Security Compliance Pack,Software,North America,8,2826.77,1548.68
+ORD-11383,2026-11-09,CUST-1033,AI Inventory Sensor,Hardware,Europe,4,694.0,270.48
+ORD-11384,2026-11-09,CUST-1015,AI Inventory Sensor,Hardware,Latin America,6,1227.27,486.47
+ORD-11385,2026-11-09,CUST-1046,Enterprise CRM Pro,Software,North America,6,4501.63,2779.22
+ORD-11386,2026-11-09,CUST-1004,Wireless Barcode Scanner,Hardware,Asia Pacific,6,748.25,232.76
+ORD-11387,2026-11-09,CUST-1001,Smart POS Terminal,Hardware,North America,5,1635.83,603.55
+ORD-11388,2026-11-09,CUST-1036,Executive BI Onboarding,Services,North America,5,2546.78,1172.21
+ORD-11389,2026-11-09,CUST-1005,Wireless Barcode Scanner,Hardware,North America,7,776.93,187.37
+ORD-11390,2026-11-10,CUST-1020,Cloud Analytics Suite,Software,Europe,1,397.45,217.29
+ORD-11391,2026-11-10,CUST-1025,Data Pipeline Connector,Services,North America,3,718.21,378.35
+ORD-11392,2026-11-10,CUST-1028,Smart POS Terminal,Hardware,North America,2,659.26,242.37
+ORD-11393,2026-11-10,CUST-1006,AI Inventory Sensor,Hardware,Asia Pacific,5,921.58,403.75
+ORD-11394,2026-11-10,CUST-1025,Wireless Barcode Scanner,Hardware,North America,3,362.42,120.13
+ORD-11395,2026-11-10,CUST-1013,Enterprise CRM Pro,Software,Europe,5,3542.26,2391.74
+ORD-11396,2026-11-10,CUST-1002,Wireless Barcode Scanner,Hardware,Asia Pacific,8,932.58,282.78
+ORD-11397,2026-11-10,CUST-1011,Security Compliance Pack,Software,North America,1,384.06,226.74
+ORD-11398,2026-11-11,CUST-1023,AI Inventory Sensor,Hardware,Europe,5,877.98,326.83
+ORD-11399,2026-11-11,CUST-1001,Smart POS Terminal,Hardware,Latin America,8,2637.78,814.05
+ORD-11400,2026-11-11,CUST-1003,Cloud Analytics Suite,Software,Europe,2,831.62,484.55
+ORD-11401,2026-11-11,CUST-1011,Smart POS Terminal,Hardware,Latin America,6,1882.9,551.51
+ORD-11402,2026-11-11,CUST-1003,Smart POS Terminal,Hardware,Europe,10,3272.76,1143.49
+ORD-11403,2026-11-11,CUST-1019,AI Inventory Sensor,Hardware,North America,3,528.64,188.39
+ORD-11404,2026-11-11,CUST-1018,Cloud Analytics Suite,Software,North America,1,399.85,251.23
+ORD-11405,2026-11-11,CUST-1028,Security Compliance Pack,Software,Europe,4,1335.22,789.44
+ORD-11406,2026-11-11,CUST-1008,Wireless Barcode Scanner,Hardware,North America,7,938.29,299.81
+ORD-11407,2026-11-11,CUST-1019,Wireless Barcode Scanner,Hardware,Europe,4,486.15,128.88
+ORD-11408,2026-11-11,CUST-1020,Security Compliance Pack,Software,North America,2,743.82,423.56
+ORD-11409,2026-11-11,CUST-1019,Enterprise CRM Pro,Software,North America,1,756.48,464.2
+ORD-11410,2026-11-12,CUST-1009,Wireless Barcode Scanner,Hardware,Europe,3,384.85,132.18
+ORD-11411,2026-11-12,CUST-1004,Wireless Barcode Scanner,Hardware,North America,2,256.51,89.21
+ORD-11412,2026-11-12,CUST-1010,Security Compliance Pack,Software,Asia Pacific,5,1774.01,1028.99
+ORD-11413,2026-11-12,CUST-1041,Cloud Analytics Suite,Software,North America,6,2709.04,1662.81
+ORD-11414,2026-11-12,CUST-1007,Security Compliance Pack,Software,North America,9,3570.05,1977.51
+ORD-11415,2026-11-12,CUST-1003,Data Pipeline Connector,Services,North America,6,1601.57,793.5
+ORD-11416,2026-11-12,CUST-1008,Wireless Barcode Scanner,Hardware,Europe,6,747.91,214.28
+ORD-11417,2026-11-12,CUST-1014,Smart POS Terminal,Hardware,North America,5,1500.92,482.01
+ORD-11418,2026-11-12,CUST-1041,Data Pipeline Connector,Services,Asia Pacific,2,493.37,280.23
+ORD-11419,2026-11-13,CUST-1008,Enterprise CRM Pro,Software,Latin America,6,3876.65,2503.29
+ORD-11420,2026-11-13,CUST-1037,Wireless Barcode Scanner,Hardware,Europe,6,788.04,187.34
+ORD-11421,2026-11-13,CUST-1024,Executive BI Onboarding,Services,Latin America,5,2554.75,1335.43
+ORD-11422,2026-11-13,CUST-1010,Data Pipeline Connector,Services,North America,9,2415.7,1249.32
+ORD-11423,2026-11-13,CUST-1014,Security Compliance Pack,Software,North America,1,394.02,239.27
+ORD-11424,2026-11-13,CUST-1005,Security Compliance Pack,Software,North America,5,1909.23,1049.88
+ORD-11425,2026-11-13,CUST-1002,Enterprise CRM Pro,Software,North America,9,6428.81,3673.29
+ORD-11426,2026-11-13,CUST-1008,Smart POS Terminal,Hardware,North America,9,2574.26,864.56
+ORD-11427,2026-11-13,CUST-1009,Data Pipeline Connector,Services,Latin America,9,2085.19,1099.37
+ORD-11428,2026-11-13,CUST-1003,Cloud Analytics Suite,Software,Europe,6,2765.41,1549.82
+ORD-11429,2026-11-14,CUST-1006,Executive BI Onboarding,Services,Europe,5,2860.64,1415.63
+ORD-11430,2026-11-14,CUST-1011,AI Inventory Sensor,Hardware,North America,3,602.54,223.23
+ORD-11431,2026-11-14,CUST-1022,Executive BI Onboarding,Services,Europe,2,1023.84,430.53
+ORD-11432,2026-11-14,CUST-1026,Data Pipeline Connector,Services,North America,1,239.98,134.39
+ORD-11433,2026-11-14,CUST-1001,Data Pipeline Connector,Services,Asia Pacific,7,1662.2,909.6
+ORD-11434,2026-11-14,CUST-1008,Data Pipeline Connector,Services,Asia Pacific,7,1749.14,819.27
+ORD-11435,2026-11-15,CUST-1038,Executive BI Onboarding,Services,Asia Pacific,4,2119.62,1144.28
+ORD-11436,2026-11-15,CUST-1002,Cloud Analytics Suite,Software,North America,8,3372.68,1952.61
+ORD-11437,2026-11-15,CUST-1027,AI Inventory Sensor,Hardware,Europe,6,1202.74,419.48
+ORD-11438,2026-11-15,CUST-1018,Security Compliance Pack,Software,North America,6,2226.03,1258.47
+ORD-11439,2026-11-15,CUST-1024,Enterprise CRM Pro,Software,Europe,6,4393.54,2812.54
+ORD-11440,2026-11-15,CUST-1018,Wireless Barcode Scanner,Hardware,Europe,4,486.14,153.21
+ORD-11441,2026-11-15,CUST-1007,Smart POS Terminal,Hardware,Europe,6,1951.51,626.57
+ORD-11442,2026-11-15,CUST-1035,Executive BI Onboarding,Services,North America,3,1703.15,797.41
+ORD-11443,2026-11-15,CUST-1018,Wireless Barcode Scanner,Hardware,Asia Pacific,6,670.34,156.94
+ORD-11444,2026-11-15,CUST-1021,Smart POS Terminal,Hardware,North America,6,1762.58,586.72
+ORD-11445,2026-11-15,CUST-1033,Wireless Barcode Scanner,Hardware,Asia Pacific,3,346.04,103.91
+ORD-11446,2026-11-16,CUST-1021,Enterprise CRM Pro,Software,North America,2,1299.49,815.52
+ORD-11447,2026-11-16,CUST-1018,Data Pipeline Connector,Services,Latin America,2,509.84,251.82
+ORD-11448,2026-11-16,CUST-1006,Enterprise CRM Pro,Software,Europe,5,3768.68,2223.79
+ORD-11449,2026-11-16,CUST-1025,Data Pipeline Connector,Services,Europe,1,230.62,111.04
+ORD-11450,2026-11-16,CUST-1035,Enterprise CRM Pro,Software,Europe,6,3774.21,2237.53
+ORD-11451,2026-11-16,CUST-1002,Enterprise CRM Pro,Software,Latin America,7,4970.27,3115.08
+ORD-11452,2026-11-16,CUST-1003,Data Pipeline Connector,Services,Europe,2,449.51,226.46
+ORD-11453,2026-11-16,CUST-1028,Smart POS Terminal,Hardware,Europe,4,1319.2,522.33
+ORD-11454,2026-11-16,CUST-1031,Smart POS Terminal,Hardware,North America,4,1326.45,411.54
+ORD-11455,2026-11-16,CUST-1040,Security Compliance Pack,Software,Europe,5,1798.8,1175.74
+ORD-11456,2026-11-17,CUST-1008,Security Compliance Pack,Software,North America,4,1606.16,908.22
+ORD-11457,2026-11-17,CUST-1021,Cloud Analytics Suite,Software,Asia Pacific,4,1615.05,952.11
+ORD-11458,2026-11-17,CUST-1007,Wireless Barcode Scanner,Hardware,Europe,6,672.95,202.52
+ORD-11459,2026-11-17,CUST-1036,Enterprise CRM Pro,Software,North America,3,2257.46,1503.8
+ORD-11460,2026-11-17,CUST-1010,Enterprise CRM Pro,Software,North America,5,3554.72,2004.2
+ORD-11461,2026-11-17,CUST-1010,Security Compliance Pack,Software,Europe,5,1685.82,1075.39
+ORD-11462,2026-11-17,CUST-1011,Data Pipeline Connector,Services,North America,4,1067.96,554.55
+ORD-11463,2026-11-17,CUST-1045,Cloud Analytics Suite,Software,North America,2,891.66,473.14
+ORD-11464,2026-11-17,CUST-1033,Enterprise CRM Pro,Software,Latin America,3,2090.57,1320.68
+ORD-11465,2026-11-17,CUST-1015,Cloud Analytics Suite,Software,Europe,3,1196.43,754.11
+ORD-11466,2026-11-17,CUST-1011,Data Pipeline Connector,Services,North America,1,227.81,105.35
+ORD-11467,2026-11-17,CUST-1017,Executive BI Onboarding,Services,Europe,3,1740.76,760.4
+ORD-11468,2026-11-17,CUST-1025,Executive BI Onboarding,Services,North America,4,2268.95,1019.87
+ORD-11469,2026-11-17,CUST-1025,Executive BI Onboarding,Services,North America,4,2311.96,1086.92
+ORD-11470,2026-11-17,CUST-1001,Cloud Analytics Suite,Software,Asia Pacific,7,3106.04,1659.85
+ORD-11471,2026-11-18,CUST-1006,Enterprise CRM Pro,Software,North America,9,6675.85,3999.72
+ORD-11472,2026-11-18,CUST-1028,Wireless Barcode Scanner,Hardware,Europe,1,127.79,30.89
+ORD-11473,2026-11-18,CUST-1027,Cloud Analytics Suite,Software,Europe,2,803.27,451.04
+ORD-11474,2026-11-18,CUST-1014,AI Inventory Sensor,Hardware,Asia Pacific,4,709.7,285.9
+ORD-11475,2026-11-18,CUST-1036,Security Compliance Pack,Software,North America,3,1107.66,728.58
+ORD-11476,2026-11-19,CUST-1002,Data Pipeline Connector,Services,North America,4,896.83,476.61
+ORD-11477,2026-11-19,CUST-1008,Cloud Analytics Suite,Software,Asia Pacific,7,3141.79,1929.58
+ORD-11478,2026-11-19,CUST-1001,Security Compliance Pack,Software,Asia Pacific,5,1894.04,1202.11
+ORD-11479,2026-11-19,CUST-1008,Security Compliance Pack,Software,Latin America,4,1331.81,810.47
+ORD-11480,2026-11-19,CUST-1025,Executive BI Onboarding,Services,Asia Pacific,2,1171.3,512.47
+ORD-11481,2026-11-19,CUST-1045,Security Compliance Pack,Software,North America,5,1810.31,1086.33
+ORD-11482,2026-11-19,CUST-1011,AI Inventory Sensor,Hardware,North America,6,1199.01,407.14
+ORD-11483,2026-11-19,CUST-1041,Data Pipeline Connector,Services,Asia Pacific,1,223.11,127.56
+ORD-11484,2026-11-19,CUST-1004,AI Inventory Sensor,Hardware,North America,8,1608.69,529.46
+ORD-11485,2026-11-19,CUST-1046,Smart POS Terminal,Hardware,Asia Pacific,6,2054.86,790.08
+ORD-11486,2026-11-19,CUST-1034,Data Pipeline Connector,Services,Latin America,4,960.4,454.38
+ORD-11487,2026-11-19,CUST-1019,Data Pipeline Connector,Services,Europe,3,720.87,381.19
+ORD-11488,2026-11-19,CUST-1001,Smart POS Terminal,Hardware,Latin America,5,1427.7,546.56
+ORD-11489,2026-11-20,CUST-1002,Cloud Analytics Suite,Software,Europe,6,2347.65,1375.64
+ORD-11490,2026-11-20,CUST-1017,Smart POS Terminal,Hardware,Europe,1,298.86,86.01
+ORD-11491,2026-11-20,CUST-1029,Enterprise CRM Pro,Software,North America,2,1334.71,767.8
+ORD-11492,2026-11-20,CUST-1024,AI Inventory Sensor,Hardware,Latin America,3,600.87,221.43
+ORD-11493,2026-11-20,CUST-1023,Data Pipeline Connector,Services,Asia Pacific,1,244.21,120.09
+ORD-11494,2026-11-20,CUST-1001,Executive BI Onboarding,Services,Asia Pacific,4,2458.8,1174.92
+ORD-11495,2026-11-20,CUST-1035,Cloud Analytics Suite,Software,Europe,1,407.46,241.57
+ORD-11496,2026-11-20,CUST-1002,Enterprise CRM Pro,Software,Latin America,7,4546.96,2588.29
+ORD-11497,2026-11-20,CUST-1005,Security Compliance Pack,Software,Europe,4,1514.74,910.74
+ORD-11498,2026-11-20,CUST-1028,Data Pipeline Connector,Services,North America,4,1037.47,575.93
+ORD-11499,2026-11-20,CUST-1040,Enterprise CRM Pro,Software,Asia Pacific,4,3022.83,2016.26
+ORD-11500,2026-11-20,CUST-1009,Enterprise CRM Pro,Software,North America,7,5092.79,3172.56
+ORD-11501,2026-11-20,CUST-1006,AI Inventory Sensor,Hardware,North America,8,1579.65,560.83
+ORD-11502,2026-11-20,CUST-1028,Cloud Analytics Suite,Software,Europe,2,882.33,532.23
+ORD-11503,2026-11-20,CUST-1012,AI Inventory Sensor,Hardware,North America,1,190.35,78.68

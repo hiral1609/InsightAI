@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-grid-pattern {
+  background-image: linear-gradient(to right, rgba(168, 85, 247, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 92, 246, 0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(88, 28, 135, 0.24) 0%, rgba(17, 7, 38, 0.86) 45%, rgba(9, 4, 24, 0.94) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(168, 85, 247, 0.24);
+}
+
+.glass-card-hover {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.glass-card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(192, 132, 252, 0.58);
+  box-shadow: 0 20px 44px -12px rgba(147, 51, 234, 0.48), 0 8px 22px -8px rgba(168, 85, 247, 0.32);
+}
+
+.btn-glow {
+  background: linear-gradient(135deg, #6D28D9 0%, #9333EA 50%, #A855F7 100%);
+  background-size: 200% 200%;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 28px -3px rgba(147, 51, 234, 0.65), 0 0 18px -2px rgba(168, 85, 247, 0.5);
+}
+.btn-glow:hover {
+  background-position: right center;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 36px -3px rgba(168, 85, 247, 0.8), 0 0 24px -2px rgba(192, 132, 252, 0.6);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.6);
+}
