@@ -14,13 +14,12 @@ configure_logging(settings.DEBUG)
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    # Ensure schema exists in dev/test; production deployments also run `alembic upgrade head`
     Base.metadata.create_all(bind=engine)
     yield
 
 
 app = FastAPI(
-    title="InsightAI – AI-Powered Business Intelligence API",
+    title="InsightAI ? AI-Powered Business Intelligence API",
     description="REST API for dataset ingestion, automated cleaning, analytics, ML forecasting, RFM segmentation, anomaly detection, AI insights, Ask InsightAI chat, and PDF reporting.",
     version="1.0.0",
     lifespan=lifespan,
@@ -29,6 +28,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins_list,
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
