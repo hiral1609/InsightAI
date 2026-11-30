@@ -227,21 +227,33 @@ USER_MANUAL = [
     ["Local Docker Run", "cd InsightAI && cp .env.example .env && docker compose up -d --build", "Starts Postgres, Redis, API, Worker, UI."],
 ]
 
-GIT_HISTORY = [
-    ["Commit", "Date", "Author", "Commit Message"],
-    ["e64cb22", "2026-11-30", "hiral1609", "Initial commit: InsightAI AI-Powered Business Intelligence Platform"],
-    ["6dd21e6", "2026-11-30", "hiral1609", "docs: add team contributing guide and PR template"],
-    ["3763fa7", "2026-11-30", "hiral1609", "test(backend): add unit tests for data processor and analytics engine"],
-    ["297909d", "2026-11-30", "hiral1609", "test(frontend): add unit tests for API error handling"],
-    ["fef3feb", "2026-11-30", "hiral1609", "docs: add REST API reference guide"],
-    ["7a4b362", "2026-11-30", "hiral1609", "chore(deploy): add Render blueprint, Vercel SPA config, and Postgres URL support"],
-    ["b739552", "2026-11-30", "hiral1609", "docs: add live deployment links to README"],
-    ["7c16f17", "2026-11-30", "hiral1609", "docs: add live app screenshots to README and fix auth UI punctuation"],
-    ["4550e4f", "2026-11-30", "hiral1609", "docs: add project team members and clean production URL to README"],
-    ["99a957f", "2026-11-30", "hiral1609", "perf(frontend): add route code-splitting and automatic backend warmup ping"],
-    ["fa67ffb", "2026-11-30", "hiral1609", "docs: add complete 30-page B.Tech project report PDF with diagrams and tables"],
-    ["b9c1d69", "2026-11-30", "hiral1609", "docs: expand InsightAI B.Tech project report PDF to 52 pages with ML plots, API spec, and RFM tables"],
-]
+GIT_HISTORY = [['Commit', 'Date', 'Author', 'Commit Message'],
+ ['e64cb22', '2026-11-30', 'Hiral Shah (hiral1609)', 'Initial commit: InsightAI AI-Powered Business Intelligence Platform'],
+ ['6dd21e6', '2026-11-30', 'Hiral Shah (hiral1609)', 'docs: add team contributing guide and PR template'],
+ ['3763fa7', '2026-11-30', 'Hiral Shah (hiral1609)', 'test(backend): add unit tests for data processor and analytics engine'],
+ ['297909d', '2026-11-30', 'Hiral Shah (hiral1609)', 'test(frontend): add unit tests for API error handling'],
+ ['fef3feb', '2026-11-30', 'Hiral Shah (hiral1609)', 'docs: add REST API reference guide'],
+ ['7a4b362', '2026-11-30', 'Hiral Shah (hiral1609)', 'chore(deploy): add Render blueprint, Vercel SPA config, and Postgres URL support'],
+ ['b739552', '2026-11-30', 'Hiral Shah (hiral1609)', 'docs: add live deployment links to README'],
+ ['7c16f17', '2026-11-30', 'Hiral Shah (hiral1609)', 'docs: add live app screenshots to README and fix auth UI punctuation'],
+ ['4550e4f', '2026-11-30', 'Hiral Shah (hiral1609)', 'docs: add project team members and clean production URL to README'],
+ ['99a957f', '2026-11-30', 'Hiral Shah (hiral1609)', 'perf(frontend): add route code-splitting and automatic backend warmup ping'],
+ ['fa67ffb', '2026-11-30', 'Hiral Shah (hiral1609)', 'docs: add complete 30-page B.Tech project report PDF with diagrams and tables'],
+ ['b9c1d69',
+  '2026-11-30',
+  'Hiral Shah (hiral1609)',
+  'docs: expand InsightAI B.Tech project report PDF to 52 pages with ML plots, API spec, and RFM tables'],
+ ['6d2668c',
+  '2026-11-30',
+  'Hiral Shah (hiral1609)',
+  'docs: expand InsightAI B.Tech report to 54 pages with Acropolis logos, full-page front matter, and 19 figures'],
+ ['8bc7b38', '2026-11-30', 'Arham Mehta', 'docs(appendix): expand project mentor log book to 8 detailed weekly milestone boxes'],
+ ['4f42811', '2026-11-30', 'Divyanshu Patil', 'docs(report): add configurable table padding and update Appendix A-D table index'],
+ ['fe06318',
+  '2026-11-30',
+  'Hariom Patidar',
+  'docs(appendix): structure Appendices A-D with full-page 8-box log book and 2-page commit trail'],
+ ['9a2586f', '2026-11-30', 'Hiral Shah', 'docs(appendix): align Appendix D version history table heading with team commit audit']]
 
 API_ENDPOINTS = [['Method & Endpoint', 'Auth', 'Description'], ['POST /api/auth/register', 'Public', 'Register new user account and issue signed JWT token'], ['POST /api/auth/login', 'Public', 'Authenticate email/password and return JWT access token'], ['GET / PATCH /api/auth/me', 'JWT', 'Retrieve or update authenticated user profile'], ['POST /api/auth/forgot-password', 'Public', 'Dispatch password reset acknowledgement'], ['POST /api/datasets/upload', 'JWT', 'Upload CSV/XLS/XLSX, clean records, detect roles & store metadata'], ['POST /api/datasets/demo', 'JWT', 'Provision 1,503-row retail & SaaS demo dataset for instant exploration'], ['GET /api/datasets & /{id}', 'JWT', 'List user datasets or retrieve schema and quality report'], ['GET /api/datasets/{id}/preview', 'JWT', 'Preview cleaned rows, column statistics, and quality score'], ['PATCH / DELETE /api/datasets/{id}', 'JWT', 'Rename dataset, override column mappings, or delete dataset'], ['POST /api/datasets/{id}/reanalyze', 'JWT', 'Trigger full background/sync re-analysis of dataset'], ['GET /api/analytics/{id}/overview', 'JWT', 'Compute 6 KPIs + all charts with date/category/region filters'], ['GET /api/analytics/{id}/revenue', 'JWT', 'Return daily, monthly, or yearly revenue, profit & order series'], ['GET /api/analytics/{id}/products', 'JWT', 'Top & bottom products plus category breakdown'], ['GET /api/analytics/{id}/customers', 'JWT', 'Top customers, purchase frequency & monthly customer growth'], ['GET /api/analytics/{id}/regions', 'JWT', 'Geographic sales & revenue share breakdown'], ['POST /api/forecast/{id}', 'JWT', 'Run 7/30/90-day forecast (XGBoost, RF, Linear, Moving Avg)'], ['POST /api/segmentation/{id}', 'JWT', 'Execute K-Means RFM customer clustering'], ['POST /api/anomalies/{id}', 'JWT', 'Detect revenue anomalies via Isolation Forest / Z-score'], ['POST /api/insights/{id}', 'JWT', 'Generate grounded AI executive summary & recommendations'], ['POST /api/chat/{id}', 'JWT', 'Ask InsightAI safe natural-language analytics query'], ['POST /api/reports/{id}', 'JWT', 'Generate multi-section ReportLab + Matplotlib PDF report'], ['GET /api/reports & /{id}/download', 'JWT', 'List generated reports and stream downloadable PDF binary']]
 

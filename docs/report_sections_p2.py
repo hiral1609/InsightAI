@@ -624,7 +624,7 @@ def append_part2(story, styles, make_table):
         styles["Body"],
     ))
     story.append(Paragraph("TABLE XVII. WEEKLY PROJECT LOG BOOK / GUIDE INTERACTION REPORT (8 REVIEWS)", styles["TableLabel"]))
-    story.append(make_table(LOG_BOOK, [1.05 * inch, 1.35 * inch, 2.55 * inch, 1.45 * inch], styles, pad_y=11.0))
+    story.append(make_table(LOG_BOOK, [1.05 * inch, 1.35 * inch, 2.55 * inch, 1.45 * inch], styles, pad_y=6.8))
 
     # Appendix C: User Operation & Docker Manual
     story.append(PageBreak())
@@ -642,7 +642,7 @@ def append_part2(story, styles, make_table):
     ]:
         story.append(Paragraph("&bull; " + tip, styles["Bullet"]))
     story.append(Paragraph("TABLE XVIII. END-USER OPERATION &amp; DOCKER DEPLOYMENT MANUAL", styles["TableLabel"]))
-    story.append(make_table(USER_MANUAL, [1.35 * inch, 3.05 * inch, 2.0 * inch], styles, pad_y=7.0))
+    story.append(make_table(USER_MANUAL, [1.35 * inch, 3.05 * inch, 2.0 * inch], styles, pad_y=4.5))
 
     # Appendix D: Git/GitHub Commits & Version History (2-page audit trail across all 4 team members)
     story.append(PageBreak())
@@ -655,4 +655,4 @@ def append_part2(story, styles, make_table):
         styles["Body"],
     ))
     story.append(Paragraph("TABLE XIX. VERIFIED GITHUB COMMIT &amp; VERSION HISTORY (TEAM COMMIT TRAIL)", styles["TableLabel"]))
-    story.append(make_table(GIT_HISTORY, [0.85 * inch, 0.95 * inch, 1.35 * inch, 3.25 * inch], styles, pad_y=8.2))
+    story.append(make_table(GIT_HISTORY, [0.85 * inch, 0.95 * inch, 1.35 * inch, 3.25 * inch], styles, pad_y=10.2))
