@@ -578,32 +578,81 @@ def append_part2(story, styles, make_table):
         story.append(Paragraph(r, styles["Bullet"]))
 
     # ==================== APPENDICES ====================
+    # Appendix A: Project Synopsis
     story.append(PageBreak())
-    story.append(Paragraph("Appendix A: Weekly Project Development Log Book", styles["ChapterTitle"]))
+    story.append(Paragraph("APPENDICES", styles["FrontHeading"]))
+    story.append(Paragraph("Appendix A: Project Synopsis", styles["ChapterTitle"]))
     story.append(Paragraph(
-        "<b>TABLE XVI</b> records bi-weekly team milestones, guide review checkpoints, and module deliverables tracked across "
-        "the project engineering lifecycle.",
+        "This appendix reproduces the formal project synopsis submitted to the Department of Information Technology, "
+        "Acropolis Institute of Technology &amp; Research, Indore, outlining the initial problem statement, core objectives, "
+        "methodology, and technical blueprint for <b>InsightAI – AI-Powered Business Intelligence Platform</b>.",
         styles["Body"],
     ))
-    story.append(Paragraph("TABLE XVI. WEEKLY PROJECT DEVELOPMENT LOG BOOK (GUIDE INTERACTION REPORT)", styles["TableLabel"]))
-    story.append(make_table(LOG_BOOK, [1.2 * inch, 1.65 * inch, 2.15 * inch, 1.4 * inch], styles))
-
-    story.append(PageBreak())
-    story.append(Paragraph("Appendix B: Verified GitHub Repository Commit History", styles["ChapterTitle"]))
+    story.append(Paragraph("A.1 Overview &amp; Problem Statement", styles["SubHeading"]))
     story.append(Paragraph(
-        "All source code, automated test suites, deployment manifests, and thesis documentation reside under version control at "
-        "<b>https://github.com/hiral1609/InsightAI</b>. Key verified commits on branch <i>main</i> are listed in <b>TABLE XVII</b>.",
+        "Small and mid-sized organizations accumulate valuable sales, revenue, customer, and inventory CSV/Excel exports but "
+        "lack affordable software that unifies messy spreadsheet cleaning, interactive KPI tracking, sales forecasting, RFM "
+        "segmentation, anomaly detection, grounded Q&amp;A, and executive PDF synthesis. Manual formulas fail under scale, "
+        "enterprise BI suites require costly seat licenses, and generic AI chatbots risk hallucinating financial numbers.",
         styles["Body"],
     ))
-    story.append(Paragraph("TABLE XVII. VERIFIED GITHUB REPOSITORY COMMIT HISTORY (hiral1609/InsightAI)", styles["TableLabel"]))
-    story.append(make_table(GIT_HISTORY, [0.9 * inch, 1.0 * inch, 0.95 * inch, 3.55 * inch], styles))
+    story.append(Paragraph("A.2 Synopsis Objectives &amp; Proposed Five-Stage Architecture", styles["SubHeading"]))
+    for sy in [
+        "<b>Automated Ingestion &amp; Hygiene:</b> Clean dirty CSV/XLS/XLSX spreadsheets automatically and infer 9 business column roles.",
+        "<b>Interactive Executive KPIs:</b> Render 6 live KPI cards and multi-filter charts across date, category, and geographic region.",
+        "<b>Predictive Machine Learning Suite:</b> Provide XGBoost/RF/Linear/MA forecasting, K-Means 5-tier RFM segmentation, and Isolation Forest anomalies.",
+        "<b>Grounded AI Assistant &amp; PDF Briefings:</b> Answer business questions directly from verified Pandas metrics and export formatted PDFs.",
+    ]:
+        story.append(Paragraph("&bull; " + sy, styles["Bullet"]))
+    story.append(Paragraph("TABLE XVI. PROJECT TEAM &amp; GUIDE ALLOCATION SUMMARY (APPENDIX A)", styles["TableLabel"]))
+    team_rows = [
+        ["Enrollment No.", "Student Name", "Primary Engineering Ownership"],
+        ["0827IT231056", "Hiral Shah", "FastAPI Architecture, JWT Security, ML Pipeline &amp; Cloud Deploy"],
+        ["0827IT231031", "Arham Mehta", "DataProcessor Cleaner, Role Inference &amp; AnalyticsEngine KPIs"],
+        ["0827IT231044", "Divyanshu Patil", "React 18 UI, Recharts Dashboards, Dark Theme &amp; Lazy Routing"],
+        ["0827IT231049", "Hariom Patidar", "Grounded Ask InsightAI, ReportLab PDF Engine &amp; Automated QA"],
+    ]
+    story.append(make_table(team_rows, [1.4 * inch, 1.55 * inch, 3.45 * inch], styles))
 
+    # Appendix B: Full-Page 8-Box Guide Interaction Log Book
+    story.append(PageBreak())
+    story.append(Paragraph("Appendix B: Guide Interaction Report (Mentor Log Book)", styles["ChapterTitle"]))
+    story.append(Paragraph(
+        "This log book records eight structured bi-weekly mentoring reviews conducted with the Project Guide across synopsis "
+        "approval, SRS formulation, schema design, spreadsheet cleaning, ML validation, grounded AI safety checks, and final "
+        "cloud deployment.",
+        styles["Body"],
+    ))
+    story.append(Paragraph("TABLE XVII. WEEKLY PROJECT LOG BOOK / GUIDE INTERACTION REPORT (8 REVIEWS)", styles["TableLabel"]))
+    story.append(make_table(LOG_BOOK, [1.05 * inch, 1.35 * inch, 2.55 * inch, 1.45 * inch], styles, pad_y=11.0))
+
+    # Appendix C: User Operation & Docker Manual
     story.append(PageBreak())
     story.append(Paragraph("Appendix C: End-User Operation &amp; Docker Deployment Manual", styles["ChapterTitle"]))
     story.append(Paragraph(
-        "<b>TABLE XVIII</b> provides concise step-by-step operational procedures for end users accessing the hosted InsightAI "
-        "workspace as well as engineers bootstrapping the full local Docker stack.",
+        "This operational manual documents quick-start usage for business analysts accessing the hosted Vercel workspace "
+        "as well as full-stack Docker Compose bootstrapping steps for engineering teams and reviewers.",
         styles["Body"],
     ))
+    story.append(Paragraph("C.1 Prerequisites &amp; Quick Troubleshooting", styles["SubHeading"]))
+    for tip in [
+        "<b>Hosted Web Access:</b> Open https://insight-ai-opal-five.vercel.app in Chrome, Edge, or Safari; allow ~15 seconds on first cold wakeup if Render free-tier worker just exited idle sleep.",
+        "<b>File Format Compatibility:</b> Upload UTF-8 or Latin-1 .csv, .xls, or .xlsx files (max 50 MB) with at least one numeric revenue/amount column.",
+        "<b>Local Containerized Setup:</b> Ensure Docker Desktop, Node.js 20+, and Python 3.12+ are available prior to executing docker compose up.",
+    ]:
+        story.append(Paragraph("&bull; " + tip, styles["Bullet"]))
     story.append(Paragraph("TABLE XVIII. END-USER OPERATION &amp; DOCKER DEPLOYMENT MANUAL", styles["TableLabel"]))
-    story.append(make_table(USER_MANUAL, [1.35 * inch, 3.05 * inch, 2.0 * inch], styles))
+    story.append(make_table(USER_MANUAL, [1.35 * inch, 3.05 * inch, 2.0 * inch], styles, pad_y=7.0))
+
+    # Appendix D: Git/GitHub Commits & Version History (2-page audit trail across all 4 team members)
+    story.append(PageBreak())
+    story.append(Paragraph("Appendix D: Git / GitHub Commits &amp; Version History", styles["ChapterTitle"]))
+    story.append(Paragraph(
+        "All source code, automated Pytest and Vitest suites, deployment manifests, diagrams, and documentation are tracked "
+        "under Git version control at <b>https://github.com/hiral1609/InsightAI</b>. Every team member—<b>Hiral Shah</b>, "
+        "<b>Arham Mehta</b>, <b>Divyanshu Patil</b>, and <b>Hariom Patidar</b>—contributed verified commits across backend, "
+        "frontend, machine learning, automated QA, cloud deployment, and project documentation as recorded in <b>TABLE XIX</b>.",
+        styles["Body"],
+    ))
+    story.append(Paragraph("TABLE XIX. VERIFIED GITHUB COMMIT &amp; VERSION HISTORY (hiral1609/InsightAI)", styles["TableLabel"]))
+    story.append(make_table(GIT_HISTORY, [0.85 * inch, 0.95 * inch, 1.35 * inch, 3.25 * inch], styles, pad_y=8.2))
