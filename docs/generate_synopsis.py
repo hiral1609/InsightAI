@@ -94,8 +94,8 @@ def build_synopsis():
     story.append(Paragraph("InsightAI – AI-Powered Business Intelligence Platform", styles["ProjTitle"]))
 
     # ==================== 1. INTRODUCTION ====================
-    story.append(Paragraph("INTRODUCTION", styles["MainHead"]))
-    story.append(Paragraph("Problem Context", styles["SubHead"]))
+    story.append(Paragraph("1. INTRODUCTION", styles["MainHead"]))
+    story.append(Paragraph("1.1 Problem Context", styles["SubHead"]))
     story.append(Paragraph(
         "Small and mid-sized enterprises (SMEs), direct-to-consumer e-commerce retailers, SaaS subscription companies, "
         "and regional distribution businesses generate dense daily transactional records across point-of-sale tools, "
@@ -107,7 +107,7 @@ def build_synopsis():
         "revenue trends, profit margins, regional performance, or high-value buyer retention.",
         styles["Body"],
     ))
-    story.append(Paragraph("Motivation &amp; Need", styles["SubHead"]))
+    story.append(Paragraph("1.2 Motivation &amp; Need", styles["SubHead"]))
     story.append(Paragraph(
         "Current analytical alternatives fall short for agile growing businesses. Desktop spreadsheet formulas break "
         "across recurring uploads and offer no native gradient-boosted time-series forecasting, unsupervised customer "
@@ -123,14 +123,14 @@ def build_synopsis():
     ))
 
     # ==================== 2. LITERATURE SURVEY ====================
-    story.append(Paragraph("LITERATURE SURVEY", styles["MainHead"]))
+    story.append(Paragraph("2. LITERATURE SURVEY", styles["MainHead"]))
     story.append(Paragraph(
         "A focused survey across foundational machine learning research, statistical customer analytics, modern "
         "high-performance web architectures, and existing commercial BI tools informed the architectural choices behind "
         "InsightAI.",
         styles["Body"],
     ))
-    story.append(Paragraph("Research Papers &amp; Algorithmic Foundations", styles["SubHead"]))
+    story.append(Paragraph("2.1 Research Papers &amp; Algorithmic Foundations", styles["SubHead"]))
     for lit in [
         "<b>Gradient Boosted Decision Trees for Demand Forecasting:</b> Chen and Guestrin (2016) introduced XGBoost, a "
         "sparsity-aware, regularized tree-boosting algorithm capable of capturing non-linear interactions and seasonal "
@@ -146,7 +146,7 @@ def build_synopsis():
     ]:
         story.append(Paragraph("&bull; " + lit, styles["Bullet"]))
 
-    story.append(Paragraph("Existing Products &amp; Current Technologies", styles["SubHead"]))
+    story.append(Paragraph("2.2 Existing Products &amp; Current Technologies", styles["SubHead"]))
     story.append(Paragraph(
         "Existing market solutions reveal clear capability gaps summarized in <b>TABLE 1</b>. Manual spreadsheet pipelines "
         "lack automation; PowerBI and Tableau require paid licensing and separate Python/R bridges for predictive ML; "
@@ -168,7 +168,7 @@ def build_synopsis():
     story.append(make_synopsis_table(lit_rows, [1.25 * inch, 1.05 * inch, 1.15 * inch, 1.08 * inch, 1.24 * inch], styles))
 
     # ==================== 3. PROBLEM STATEMENT ====================
-    story.append(Paragraph("PROBLEM STATEMENT", styles["MainHead"]))
+    story.append(Paragraph("3. PROBLEM STATEMENT", styles["MainHead"]))
     story.append(Paragraph(
         "Small and mid-sized enterprises struggle to convert raw, inconsistently formatted sales spreadsheets (.csv, .xls, "
         ".xlsx up to 50 MB) into reliable forward-looking decisions without dedicated data teams or costly enterprise BI "
@@ -183,7 +183,7 @@ def build_synopsis():
     ))
 
     # ==================== 4. PROPOSED SOLUTION OVERVIEW ====================
-    story.append(Paragraph("PROPOSED SOLUTION OVERVIEW", styles["MainHead"]))
+    story.append(Paragraph("4. PROPOSED SOLUTION OVERVIEW", styles["MainHead"]))
     story.append(Paragraph(
         "<b>InsightAI</b> implements an integrated, five-stage browser-accessible Business Intelligence architecture "
         "combining a React 18 TypeScript SPA frontend with a containerized FastAPI, PostgreSQL, Pandas, Scikit-learn, "
@@ -212,7 +212,7 @@ def build_synopsis():
     add_figure(story, ASSETS / "fig_ml_pipeline.png", "Fig.1. Proposed Multi-Track Machine Learning Feature Engineering & Inference Pipeline.", styles)
 
     # ==================== 5. OBJECTIVES ====================
-    story.append(Paragraph("OBJECTIVES", styles["MainHead"]))
+    story.append(Paragraph("5. OBJECTIVES", styles["MainHead"]))
     story.append(Paragraph(
         "The design and engineering implementation of InsightAI target five measurable objectives:",
         styles["Body"],
@@ -232,7 +232,7 @@ def build_synopsis():
         story.append(Paragraph("&bull; " + obj, styles["Bullet"]))
 
     # ==================== 6. CONTRIBUTIONS ====================
-    story.append(Paragraph("CONTRIBUTIONS", styles["MainHead"]))
+    story.append(Paragraph("6. CONTRIBUTIONS", styles["MainHead"]))
     story.append(Paragraph(
         "This project introduces five practical engineering contributions that distinguish InsightAI from conventional BI "
         "tools and thin AI wrappers:",
@@ -253,8 +253,8 @@ def build_synopsis():
         story.append(Paragraph("&bull; " + con, styles["Bullet"]))
 
     # ==================== 6. THEORETICAL ANALYSIS ====================
-    story.append(Paragraph("6. THEORETICAL ANALYSIS", styles["MainHead"]))
-    story.append(Paragraph("6.1 Block Diagram", styles["SubHead"]))
+    story.append(Paragraph("7. THEORETICAL ANALYSIS", styles["MainHead"]))
+    story.append(Paragraph("7.1 Block Diagram", styles["SubHead"]))
     story.append(Paragraph(
         "The end-to-end operational flow of InsightAI is modeled in <b>Fig.2</b>. Raw CSV/XLS/XLSX files enter through "
         "authenticated multipart ingestion, pass through deterministic DataProcessor cleaning and 9-role heuristic mapping, "
@@ -264,7 +264,7 @@ def build_synopsis():
     ))
     add_figure(story, ASSETS / "fig1_block_diagram.png", "Fig.2. End-to-End System Flow Block Diagram of InsightAI.", styles)
 
-    story.append(Paragraph("6.2 Hardware/Software Designing", styles["SubHead"]))
+    story.append(Paragraph("7.2 Hardware/Software Designing", styles["SubHead"]))
     story.append(Paragraph(
         "System architecture separates browser rendering, API gateway routing, Python analytics/ML inference, and relational "
         "persistence across four decoupled layers illustrated in <b>Fig.3</b>. The relational entity model storing users, "
@@ -303,7 +303,7 @@ def build_synopsis():
     story.append(make_synopsis_table(sw_rows, [1.65 * inch, 4.12 * inch], styles))
 
     # ==================== 7. APPLICATIONS ====================
-    story.append(Paragraph("APPLICATIONS", styles["MainHead"]))
+    story.append(Paragraph("8. APPLICATIONS", styles["MainHead"]))
     story.append(Paragraph(
         "The modular role-inference engine and zero-setup analytics workspace enable direct deployment across multiple business sectors:",
         styles["Body"],
@@ -321,7 +321,7 @@ def build_synopsis():
         story.append(Paragraph("&bull; " + app, styles["Bullet"]))
 
     # ==================== 8. REFERENCES (ALPHABETICAL, SINGLE SPACING, LEFT JUSTIFIED) ====================
-    story.append(Paragraph("REFERENCES", styles["MainHead"]))
+    story.append(Paragraph("9. REFERENCES", styles["MainHead"]))
     refs = [
         "[1] T. Chen and C. Guestrin, \"XGBoost: A Scalable Tree Boosting System,\" in Proc. 22nd ACM SIGKDD Int. Conf. Knowledge Discovery and Data Mining, San Francisco, CA, USA, 2016, pp. 785–794.",
         "[2] A. M. Hughes, Strategic Database Marketing: The Masterplan for Starting and Managing a Profitable, Customer-Based Marketing Program, 1st ed. New York, NY: McGraw-Hill, 1994.",
