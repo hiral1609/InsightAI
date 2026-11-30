@@ -6,7 +6,7 @@
 
 ## Live Deployment
 
-- **Web Application (Vercel)**: https://insight-1cy72v6n2-hiral1609s-projects.vercel.app
+- **Web Application (Vercel)**: https://insight-ai-opal-five.vercel.app
 - **Backend API & Swagger Docs (Render)**: https://insightai-backend-xcbq.onrender.com/docs
 - **Health Endpoint**: https://insightai-backend-xcbq.onrender.com/health
 
@@ -125,3 +125,14 @@ npm run build
 ## AWS Production Deployment
 
 See [deploy/aws-ec2-setup.md](deploy/aws-ec2-setup.md) for step-by-step instructions covering S3 bucket setup, EC2 provisioning, Docker Compose deployment, Nginx reverse proxy, and Certbot HTTPS configuration.
+
+---
+
+## Project Team
+
+| Name | Enrollment No. |
+| --- | --- |
+| **Hiral Shah** | `0827IT231056` |
+| **Arham Mehta** | `0827IT231031` |
+| **Divyanshu Patil** | `0827IT231044` |
+| **Hariom Patidar** | `0827IT231049` |
