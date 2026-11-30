@@ -93,7 +93,7 @@ def build_styles():
     }
 
 
-def make_table(rows, col_widths, styles):
+def make_table(rows, col_widths, styles, pad_y=5.5):
     formatted = []
     for r_idx, row in enumerate(rows):
         st = styles["CellBold"] if r_idx == 0 else styles["Cell"]
@@ -107,8 +107,8 @@ def make_table(rows, col_widths, styles):
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
         ("LEFTPADDING", (0, 0), (-1, -1), 6),
         ("RIGHTPADDING", (0, 0), (-1, -1), 6),
-        ("TOPPADDING", (0, 0), (-1, -1), 5.5),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 5.5),
+        ("TOPPADDING", (0, 0), (-1, -1), pad_y),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), pad_y),
     ]))
     return tbl
 
@@ -357,10 +357,11 @@ def build_report():
             "TABLE XIV. Multi-Model Forecasting Accuracy Comparison (180-Day Demo Series)",
             "TABLE XV. Observed Execution Latency Benchmark Across Pipeline Stages",
         ]),
-        ("7. Appendix Tables", [
-            "TABLE XVI. Weekly Project Development Log Book (Guide Interaction Report)",
-            "TABLE XVII. Verified GitHub Repository Commit History (hiral1609/InsightAI)",
-            "TABLE XVIII. End-User Operation &amp; Docker Deployment Manual",
+        ("7. Appendix Tables (Appendices A – D)", [
+            "TABLE XVI. Project Team &amp; Guide Allocation Summary (Appendix A)",
+            "TABLE XVII. Weekly Project Log Book / Guide Interaction Report (Appendix B)",
+            "TABLE XVIII. End-User Operation &amp; Docker Deployment Manual (Appendix C)",
+            "TABLE XIX. Verified GitHub Commit &amp; Version History (Appendix D)",
         ]),
     ]
     _add_grouped_index(story, table_groups, styles)
