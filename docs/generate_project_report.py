@@ -243,8 +243,8 @@ def build_report():
     story.append(Spacer(1, 0.9 * inch))
     exam_tbl = Table(
         [[
-            Paragraph("<b>Internal Examiner</b><br/><br/>Name: ..........................<br/>Date: ..../..../202...", styles["LeftBlock"]),
-            Paragraph("<b>External Examiner</b><br/><br/>Name: ..........................<br/>Date: ..../..../202...", styles["LeftBlock"]),
+            Paragraph("<b>Internal Examiner</b><br/><br/>Name: Prof. Ankita Agrawal<br/>Date: ..../..../202...", styles["LeftBlock"]),
+            Paragraph("<b>External Examiner</b><br/><br/>Name: Mr. Naman Jagtap<br/>Date: ..../..../202...", styles["LeftBlock"]),
         ]],
         colWidths=[3.2 * inch, 3.2 * inch],
     )
