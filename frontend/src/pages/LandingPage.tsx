@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
 import { useDatasets } from "../hooks/useDataset";
+import { useBackendWarmup } from "../hooks/useBackendWarmup";
 
 const FAQS = [
   {
@@ -27,6 +28,7 @@ const FAQS = [
 ];
 
 export default function LandingPage() {
+  useBackendWarmup();
   const { user } = useAuth();
   const { loadDemoDataset } = useDatasets();
   const navigate = useNavigate();

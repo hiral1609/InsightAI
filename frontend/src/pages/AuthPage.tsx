@@ -7,9 +7,11 @@ import {
 import { useAuth } from "../context/AuthContext";
 import { useToast } from "../context/ToastContext";
 import { useDatasets } from "../hooks/useDataset";
+import { useBackendWarmup } from "../hooks/useBackendWarmup";
 import { api, getErrorMessage } from "../services/api";
 
 export default function AuthPage({ mode }: { mode: "login" | "register" | "forgot" }) {
+  useBackendWarmup();
   const { login, register } = useAuth();
   const { loadDemoDataset } = useDatasets();
   const { addToast } = useToast();
@@ -22,11 +24,14 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [wakingServer, setWakingServer] = useState(false);
   const [forgotSent, setForgotSent] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitting(true);
+    setWakingServer(false);
+    const wakeTimer = setTimeout(() => setWakingServer(true), 3000);
     try {
       if (mode === "login") {
         await login(email, password);
@@ -47,12 +52,16 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
     } catch (err) {
       addToast(getErrorMessage(err), "error");
     } finally {
+      clearTimeout(wakeTimer);
+      setWakingServer(false);
       setSubmitting(false);
     }
   };
 
   const handleInstantDemoSignIn = async () => {
     setSubmitting(true);
+    setWakingServer(false);
+    const wakeTimer = setTimeout(() => setWakingServer(true), 3000);
     try {
       try {
         await login("demo_chrome@insightai.dev", "Password123");
@@ -65,6 +74,8 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
     } catch (err) {
       addToast(getErrorMessage(err), "error");
     } finally {
+      clearTimeout(wakeTimer);
+      setWakingServer(false);
       setSubmitting(false);
     }
   };
@@ -309,7 +320,7 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
                 >
                   <span>
                     {submitting
-                      ? "Authenticating..."
+                      ? (wakingServer ? "Waking up server (~20s)..." : "Authenticating...")
                       : mode === "login"
                       ? "Sign In to Workspace"
                       : mode === "register"
