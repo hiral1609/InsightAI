@@ -578,32 +578,102 @@ def append_part2(story, styles, make_table):
         story.append(Paragraph(r, styles["Bullet"]))
 
     # ==================== APPENDICES ====================
-    # Appendix A: Project Synopsis
+    # Appendix A: Project Synopsis (Expanded 2-3 Page Formal Synopsis)
     story.append(PageBreak())
     story.append(Paragraph("APPENDICES", styles["FrontHeading"]))
     story.append(Paragraph("Appendix A: Project Synopsis", styles["ChapterTitle"]))
     story.append(Paragraph(
-        "This appendix reproduces the formal project synopsis submitted to the Department of Information Technology, "
-        "Acropolis Institute of Technology &amp; Research, Indore, outlining the initial problem statement, core objectives, "
-        "methodology, and technical blueprint for <b>InsightAI – AI-Powered Business Intelligence Platform</b>.",
+        "This appendix reproduces the formal major project synopsis submitted to the <b>Department of Information Technology, "
+        "Acropolis Institute of Technology &amp; Research, Indore</b>, detailing the initial problem statement, research "
+        "objectives, proposed multi-tier architecture, iterative methodology, technology stack, feasibility assessment, and "
+        "team ownership for <b>InsightAI – AI-Powered Business Intelligence Platform</b>.",
         styles["Body"],
     ))
-    story.append(Paragraph("A.1 Overview &amp; Problem Statement", styles["SubHeading"]))
     story.append(Paragraph(
-        "Small and mid-sized organizations accumulate valuable sales, revenue, customer, and inventory CSV/Excel exports but "
-        "lack affordable software that unifies messy spreadsheet cleaning, interactive KPI tracking, sales forecasting, RFM "
-        "segmentation, anomaly detection, grounded Q&amp;A, and executive PDF synthesis. Manual formulas fail under scale, "
-        "enterprise BI suites require costly seat licenses, and generic AI chatbots risk hallucinating financial numbers.",
+        "<b>ACROPOLIS INSTITUTE OF TECHNOLOGY &amp; RESEARCH, INDORE</b><br/>"
+        "<b>Department of Information Technology</b><br/>"
+        "<b>Synopsis On:</b> <i>InsightAI – AI-Powered Business Intelligence Platform</i><br/>"
+        "<b>Project Guide / Supervisor:</b> Prof. Ankita Agrawal &nbsp;|&nbsp; "
+        "<b>Project Coordinator:</b> Prof. Deepak Singh Chouhan",
+        styles["CoverSub"],
+    ))
+
+    story.append(Paragraph("A.1 Introduction &amp; Background Overview", styles["SubHeading"]))
+    story.append(Paragraph(
+        "Modern small and mid-sized enterprises (SMEs), direct-to-consumer e-commerce retailers, SaaS startups, and regional "
+        "distributors continuously record rich transactional histories covering line-item sales, cost-derived profits, unit "
+        "quantities, customer accounts, product catalogs, and sales territories. However, in the absence of dedicated data "
+        "engineering teams, actionable insights frequently remain trapped inside disorganized CSV and Microsoft Excel files. "
+        "Teams waste hours reconciling currency punctuation, duplicate order rows, inconsistent date strings, and sparse null "
+        "values before producing static retrospective charts. <b>InsightAI</b> bridges this accessibility gap by combining "
+        "automated spreadsheet preprocessing, dynamic multi-dimensional KPI dashboards, machine learning forecasting, RFM "
+        "customer segmentation, anomaly detection, grounded conversational Q&amp;A, and downloadable PDF executive reports in one web app.",
         styles["Body"],
     ))
-    story.append(Paragraph("A.2 Synopsis Objectives &amp; Proposed Five-Stage Architecture", styles["SubHeading"]))
+
+    story.append(Paragraph("A.2 Problem Statement &amp; Research Motivation", styles["SubHeading"]))
+    story.append(Paragraph(
+        "Existing analytics workflows impose steep operational trade-offs on growing businesses. Desktop spreadsheets break "
+        "under recurring dirty imports and lack native XGBoost forecasting or Isolation Forest anomaly detection. Legacy BI "
+        "suites (PowerBI, Tableau) demand paid per-seat licenses, proprietary ETL setup, and manual schema authoring. Meanwhile, "
+        "uploading confidential sales ledgers into generic external chatbots risks both corporate privacy leaks and arithmetic "
+        "hallucination whenever language models estimate figures without running verified statistical aggregations. Therefore, "
+        "the core problem addressed by this project is to engineer a secure, multi-tenant, browser-accessible intelligence platform "
+        "that sanitizes arbitrary sales spreadsheets deterministically, computes live filterable KPIs, runs multi-model ML "
+        "predictions, and answers executive questions strictly from verified in-memory computations.",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("A.3 Synopsis Objectives", styles["SubHeading"]))
     for sy in [
-        "<b>Automated Ingestion &amp; Hygiene:</b> Clean dirty CSV/XLS/XLSX spreadsheets automatically and infer 9 business column roles.",
-        "<b>Interactive Executive KPIs:</b> Render 6 live KPI cards and multi-filter charts across date, category, and geographic region.",
-        "<b>Predictive Machine Learning Suite:</b> Provide XGBoost/RF/Linear/MA forecasting, K-Means 5-tier RFM segmentation, and Isolation Forest anomalies.",
-        "<b>Grounded AI Assistant &amp; PDF Briefings:</b> Answer business questions directly from verified Pandas metrics and export formatted PDFs.",
+        "<b>Objective 1 – Automated Ingestion &amp; Dirty-Data Remediation:</b> Build a validation and Pandas cleaning pipeline "
+        "supporting .csv, .xls, and .xlsx files (up to 50 MB) that strips currency symbols, deduplicates records, imputes missing "
+        "values, computes quality scores, and infers 9 semantic column roles automatically.",
+        "<b>Objective 2 – Multi-Dimensional Executive Dashboard:</b> Compute six live KPIs (Total Revenue, Units Sold, Total Profit, "
+        "Order Count, Average Order Value, Active Customers) with period deltas and filters over date, category, and region.",
+        "<b>Objective 3 – Predictive ML Forecasting:</b> Implement 7-, 30-, and 90-day forward revenue forecasting across four "
+        "selectable estimators (XGBoost, Random Forest, Linear Regression, Moving Average) with 90% empirical confidence bounds.",
+        "<b>Objective 4 – Customer RFM Clustering &amp; Anomaly Surveillance:</b> Partition customer accounts into five RFM tiers "
+        "(VIP, Loyal, Potential, At-Risk, Lost) via StandardScaler + K-Means and detect daily outliers via Isolation Forest + Z-score.",
+        "<b>Objective 5 – Zero-Hallucination Ask InsightAI &amp; PDF Export:</b> Ground conversational Q&amp;A strictly in computed "
+        "Pandas metrics with inline charts and automate formatted executive PDF generation using ReportLab and Matplotlib.",
+        "<b>Objective 6 – Cloud-Native Containerization &amp; Demo Workspace:</b> Provide instant evaluation via a 1,503-row demo "
+        "workspace, verify code quality via Pytest/Vitest, and deploy cleanly via Docker Compose, Vercel, and Render.",
     ]:
         story.append(Paragraph("&bull; " + sy, styles["Bullet"]))
+
+    story.append(Paragraph("A.4 Proposed Five-Stage System Architecture", styles["SubHeading"]))
+    story.append(Paragraph(
+        "The proposed architecture structures analytical workflows into five cohesive stages exposed over a decoupled React 18 "
+        "SPA and FastAPI ASGI backend backed by PostgreSQL 16 and Redis 7. Stage 1 enforces HS256 JWT tenant authentication "
+        "and multipart upload checks. Stage 2 invokes <i>DataProcessor</i> for duplicate pruning, type coercion, and role mapping "
+        "(with user override endpoints). Stage 3 feeds clean tabular storage into <i>AnalyticsEngine</i> for real-time KPI "
+        "slicing. Stage 4 executes parallel ML pipelines for time-series forecasting, K-Means RFM clustering, and Isolation "
+        "Forest anomaly detection. Stage 5 powers grounded <i>Ask InsightAI</i> dialogs and renders high-DPI Matplotlib graphics "
+        "inside downloadable ReportLab executive briefings.",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("A.5 Methodology &amp; Feasibility Overview", styles["SubHeading"]))
+    story.append(Paragraph(
+        "Engineering proceeded using an <b>Iterative and Incremental Phased Methodology</b> organized across seven bi-weekly "
+        "development cycles: (1) Domain Modeling &amp; JWT Auth, (2) File Ingestion &amp; Cleaning, (3) Dashboard Engine, (4) ML "
+        "Suite, (5) Grounded Chat &amp; PDF Service, (6) UI Optimization &amp; Cold-Start Warmup, and (7) Automated QA &amp; Cloud "
+        "Deployment. Technically, open-source Python and TypeScript frameworks offer full maturity; economically, zero licensing "
+        "costs and free-tier cloud deployment maximize accessibility; operationally, instant demo provisioning guarantees zero-setup onboarding.",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("A.6 Technical Stack &amp; Expected Outcomes", styles["SubHeading"]))
+    for st_b in [
+        "<b>Frontend Stack:</b> React 18, TypeScript, Vite 6, Tailwind CSS, Recharts, Axios (route code-splitting + warmup ping).",
+        "<b>Backend &amp; Persistence:</b> Python 3.12+, FastAPI 0.115, Pydantic v2, SQLAlchemy 2.0, PostgreSQL 16 (SQLite dev fallback), Celery 5.4, Redis 7.",
+        "<b>Data Science, ML &amp; Reporting:</b> Pandas 2.2, NumPy 2.2, Scikit-learn 1.6, XGBoost 2.1, SciPy, Matplotlib 3.10, ReportLab 4.2.",
+        "<b>Expected Deliverables:</b> A live, encrypted multi-tenant SaaS BI workspace pre-loaded with a $2.35M / 1,503-row retail demo, "
+        "verifiable automated test suites (Pytest &amp; Vitest), and containerized cloud deployment across Vercel and Render.",
+    ]:
+        story.append(Paragraph("&bull; " + st_b, styles["Bullet"]))
+
     story.append(Paragraph("TABLE XVI. PROJECT TEAM &amp; GUIDE ALLOCATION SUMMARY (APPENDIX A)", styles["TableLabel"]))
     team_rows = [
         ["Enrollment No.", "Student Name", "Primary Engineering Ownership"],
