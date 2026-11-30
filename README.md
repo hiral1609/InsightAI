@@ -1,6 +1,16 @@
-# InsightAI ? AI-Powered Business Intelligence Platform
+# InsightAI – AI-Powered Business Intelligence Platform
 
 **InsightAI** is a full-stack, production-style Business Intelligence (BI) and predictive analytics platform. Upload CSV or Excel sales datasets to automatically clean data, compute live KPIs, forecast future sales, segment customers via RFM clustering, detect anomalies, chat with **Ask InsightAI**, and export executive PDF reports.
+
+---
+
+## Live Deployment
+
+- **Web Application (Vercel)**: https://insight-1cy72v6n2-hiral1609s-projects.vercel.app
+- **Backend API & Swagger Docs (Render)**: https://insightai-backend-xcbq.onrender.com/docs
+- **Health Endpoint**: https://insightai-backend-xcbq.onrender.com/health
+
+> **Quick Try**: Open the web app and click **Sign In → 1-Click Demo Workspace (No Setup Needed)** or **Explore Demo** to explore the 1,503-row retail & SaaS dataset. *(Render's free backend sleeps after 15 minutes of inactivity, so the initial request may take ~20–40 seconds to wake up.)*
 
 ---
 
