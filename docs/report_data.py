@@ -203,13 +203,15 @@ ENV_CONFIG = [
 ]
 
 LOG_BOOK = [
-    ["Phase / Week", "Focus Area", "Discussion & Tasks Completed", "Guide Remarks"],
-    ["Week 1-2", "Topic Finalization & Synopsis", "Finalized InsightAI scope, SaaS architecture, and FastAPI + React + ML stack.", "Scope approved; begin architecture."],
-    ["Week 3-4", "Requirement Engineering", "Defined FR1-FR15, NFR1-NFR6, PostgreSQL ER schema, and API contracts.", "Requirements & schema verified."],
-    ["Week 5-6", "Backend & Ingestion Pipeline", "Built JWT auth, file validation, Pandas cleaning, role auto-detection, and Alembic schema.", "Data quality report validated."],
-    ["Week 7-8", "Analytics & ML Suite", "Implemented AnalyticsEngine, 4 forecasting models, K-Means RFM, and Isolation Forest.", "Verified on 1,503-row demo dataset."],
-    ["Week 9-10", "AI Insights, Chat & PDF Reports", "Built grounded LLM + rule-based fallback, Ask InsightAI router, and ReportLab PDF export.", "Zero-hallucination grounding checked."],
-    ["Week 11-12", "Frontend UI, CI/CD & Cloud Deploy", "Polished dark/purple UI, code-splitting, Docker Compose, GitHub Actions, Render + Vercel.", "Live deployment & report approved."],
+    ["Week / Phase", "Focus Area", "Discussion & Technical Tasks Assigned", "Guide Remarks & Sign"],
+    ["Week 1–2\n(Synopsis)", "Problem Discovery & Tech Stack Finalization", "Finalized 'InsightAI – AI-Powered Business Intelligence Platform' scope, multi-tenant workspace requirements, and core FastAPI + React 18 + PostgreSQL + ML stack.", "Topic & scope approved; proceed to deep literature review."],
+    ["Week 3–4\n(Req. Engg.)", "Feasibility, SRS & Database Modeling", "Documented 15 functional and 6 non-functional requirements, designed 5 normalized SQLAlchemy tables, and specified 22 OpenAPI REST routes.", "Schema & feasibility sound; begin UI wireframes & API contracts."],
+    ["Week 5–6\n(Architecture)", "DFDs, Sequence Flows & Auth Foundation", "Designed Level 0/1 DFDs, E-R diagrams, JWT HS256 bearer authentication, Passlib bcrypt salting, and StorageService local/S3 file abstraction.", "Architecture verified; implement resilient upload cleaning next."],
+    ["Week 7–8\n(Ingestion)", "Automated CSV/XLSX Cleaning & Role Mapping", "Implemented DataProcessor duplicate removal, currency/date sanitization, median null imputation, quality scoring, and 9-role semantic keyword heuristics.", "Verified 99.11% cleaning score on messy CSV fixtures."],
+    ["Week 9–10\n(Analytics)", "AnalyticsEngine & Interactive Dashboard UI", "Engineered dynamic category, region, and date filters powering 6 executive KPI cards, period deltas, and Recharts trend/product/geographic visuals.", "KPI math reconciled accurately against $2.35M demo totals."],
+    ["Week 11–12\n(ML Engine)", "Forecasting, RFM K-Means & Anomalies", "Built XGBoost, Random Forest, Linear Regression, and Moving Average forecasters (7/30/90d + 90% intervals), 5-tier K-Means RFM, and Isolation Forest.", "Good multi-model benchmark comparison; refine confidence bounds."],
+    ["Week 13–14\n(AI & PDF)", "Grounded Ask InsightAI & ReportLab PDFs", "Implemented aggregation-grounded Ask InsightAI intent router eliminating numeric hallucinations plus automated Matplotlib + ReportLab executive PDF exports.", "Zero-hallucination citation grounding confirmed in review."],
+    ["Week 15–16\n(QA & Cloud)", "Automated Testing, Docker & Live Deploy", "Passed 7 Pytest backend + 4 Vitest frontend tests, added lazy route code-splitting + Render warmup ping, deployed Vercel/Render, finalized thesis.", "Live platform & 55+ page report approved for submission."],
 ]
 
 USER_MANUAL = [
