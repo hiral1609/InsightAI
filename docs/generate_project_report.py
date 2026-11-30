@@ -160,13 +160,13 @@ def build_report():
 
     meta_tbl = Table(
         [[
-            Paragraph("<b>Guided By</b><br/>Prof./Dr. [Supervisor Name]<br/>Department of Information Technology", styles["LeftBlock"]),
+            Paragraph("<b>Guided By</b><br/>Prof. Ankita Agrawal<br/>Department of Information Technology", styles["LeftBlock"]),
             Paragraph(
                 "<b>Submitted By</b><br/>"
-                "Hiral Shah (0827IT231056)<br/>"
                 "Arham Mehta (0827IT231031)<br/>"
                 "Divyanshu Patil (0827IT231044)<br/>"
-                "Hariom Patidar (0827IT231049)",
+                "Hariom Patidar (0827IT231049)<br/>"
+                "Hiral Shah (0827IT231056)",
                 styles["RightBlock"],
             ),
         ]],
@@ -193,36 +193,49 @@ def build_report():
         "requirement for the award of the degree of <b>Bachelor of Technology</b>, submitted in the "
         "Department of Information Technology at <b>Acropolis Institute of Technology &amp; Research, Indore</b>, "
         "is an authentic record of our own work carried out under the supervision of "
-        "<b>Prof./Dr. [Supervisor Name]</b>. We have not submitted the matter embodied in this report for "
+        "<b>Prof. Ankita Agrawal</b>. We have not submitted the matter embodied in this report for "
         "the award of any other degree.",
         styles["Body"],
     ))
     story.append(Spacer(1, 0.45 * inch))
-    story.append(Paragraph("Hiral Shah (0827IT231056)<br/>Arham Mehta (0827IT231031)<br/>Divyanshu Patil (0827IT231044)<br/>Hariom Patidar (0827IT231049)", styles["RightBlock"]))
+    story.append(Paragraph("Arham Mehta (0827IT231031)<br/>Divyanshu Patil (0827IT231044)<br/>Hariom Patidar (0827IT231049)<br/>Hiral Shah (0827IT231056)", styles["RightBlock"]))
     story.append(Spacer(1, 0.8 * inch))
-    story.append(Paragraph("Prof./Dr. [Supervisor Name]<br/><b>Supervisor</b>", styles["RightBlock"]))
+    story.append(Paragraph("Prof. Ankita Agrawal<br/><b>Supervisor</b>", styles["RightBlock"]))
 
     # ==================== PAGE III: PROJECT APPROVAL FORM ====================
     story.append(PageBreak())
     story.append(Paragraph("Project Approval Form", styles["FrontHeading"]))
     story.append(Paragraph(
         "I hereby recommend that the project <b>InsightAI – AI-Powered Business Intelligence Platform</b> "
-        "prepared under my supervision by <b>Hiral Shah (0827IT231056), Arham Mehta (0827IT231031), "
-        "Divyanshu Patil (0827IT231044), and Hariom Patidar (0827IT231049)</b> be accepted in partial "
+        "prepared under my supervision by <b>Arham Mehta (0827IT231031), Divyanshu Patil (0827IT231044), "
+        "Hariom Patidar (0827IT231049), and Hiral Shah (0827IT231056)</b> be accepted in partial "
         "fulfillment of the requirement for the degree of Bachelor of Technology in Information Technology.",
         styles["Body"],
     ))
     story.append(Spacer(1, 0.6 * inch))
-    story.append(Paragraph("Prof./Dr. [Supervisor Name]<br/><b>Supervisor</b>", styles["RightBlock"]))
-    story.append(Spacer(1, 0.7 * inch))
+    story.append(Paragraph("Prof. Ankita Agrawal<br/><b>Supervisor</b>", styles["RightBlock"]))
+    story.append(Spacer(1, 0.38 * inch))
+    story.append(Paragraph("<i>Recommendation concurred in 2026-2027</i>", styles["CoverSub"]))
+    story.append(Spacer(1, 0.35 * inch))
     sig_tbl = Table(
         [[
-            Paragraph("Prof. [Project Incharge Name]<br/><b>Project Incharge</b>", styles["LeftBlock"]),
-            Paragraph("Prof. (Dr.) Prashant Lakkadwala<br/><b>Head of Department</b>", styles["RightBlock"]),
+            Paragraph("<br/>____________________________<br/><b>Project Incharge</b>", styles["LeftBlock"]),
+            Paragraph("<br/>Prof. Deepak Singh Chouhan<br/><b>Project Coordinator</b>", styles["RightBlock"]),
         ]],
         colWidths=[3.2 * inch, 3.2 * inch],
     )
+    sig_tbl.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "BOTTOM")]))
     story.append(sig_tbl)
+    story.append(Spacer(1, 0.55 * inch))
+    guide_tbl = Table(
+        [[
+            Paragraph("Prof. Ankita Agrawal<br/><b>Internal Guide</b>", styles["LeftBlock"]),
+            Paragraph("Mr. Naman Jagtap<br/><b>External Guide</b>", styles["RightBlock"]),
+        ]],
+        colWidths=[3.2 * inch, 3.2 * inch],
+    )
+    guide_tbl.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP")]))
+    story.append(guide_tbl)
 
     # ==================== PAGE IV: CERTIFICATE WITH ACROPOLIS LOGO ====================
     story.append(PageBreak())
@@ -237,8 +250,8 @@ def build_report():
     story.append(Paragraph("Certificate", styles["FrontHeading"]))
     story.append(Paragraph(
         "The project work entitled <b>InsightAI – AI-Powered Business Intelligence Platform</b> submitted by "
-        "<b>Hiral Shah (0827IT231056), Arham Mehta (0827IT231031), Divyanshu Patil (0827IT231044), and "
-        "Hariom Patidar (0827IT231049)</b> is approved as partial fulfillment for the award of the degree of "
+        "<b>Arham Mehta (0827IT231031), Divyanshu Patil (0827IT231044), Hariom Patidar (0827IT231049), and "
+        "Hiral Shah (0827IT231056)</b> is approved as partial fulfillment for the award of the degree of "
         "<b>Bachelor of Technology in Information Technology</b> by <b>Rajiv Gandhi Proudyogiki Vishwavidyalaya, "
         "Bhopal (M.P.)</b>.",
         styles["Body"],
@@ -258,13 +271,13 @@ def build_report():
     story.append(Paragraph("Acknowledgement", styles["FrontHeading"]))
     for ack in [
         "We take this opportunity to thank everyone who provided valuable guidance, encouragement, and support throughout the successful development of our major project, <b>InsightAI – AI-Powered Business Intelligence Platform</b>.",
-        "First and foremost, we express our heartfelt gratitude to our project guide, <b>Prof./Dr. [Supervisor Name]</b>, Department of Information Technology, whose patient mentorship, technical insights, and continuous reviews shaped both our system architecture and machine learning implementation.",
-        "We are grateful to <b>Prof. Deepak Singh Chouhan</b>, Major Project Coordinator, <b>Prof. (Dr.) Prashant Lakkadwala</b>, Head of Department, Information Technology, and <b>Dr. S.C. Sharma</b>, Director, Acropolis Institute of Technology &amp; Research, Indore, for providing the computing infrastructure and research environment.",
+        "First and foremost, we express our heartfelt gratitude to our Supervisor and Internal Guide, <b>Prof. Ankita Agrawal</b>, Department of Information Technology, and our External Guide, <b>Mr. Naman Jagtap</b>, whose patient mentorship, technical insights, and continuous reviews shaped both our system architecture and machine learning implementation.",
+        "We are deeply grateful to <b>Prof. Deepak Singh Chouhan</b>, Project Coordinator, <b>Prof. (Dr.) Prashant Lakkadwala</b>, Head of Department, Information Technology, and <b>Dr. S.C. Sharma</b>, Director, Acropolis Institute of Technology &amp; Research, Indore, for providing the computing infrastructure and academic environment.",
         "Finally, we extend our sincere thanks to the faculty members, laboratory staff, and our families whose unwavering encouragement made the completion and live cloud deployment of this platform possible.",
     ]:
         story.append(Paragraph(ack, styles["Body"]))
     story.append(Spacer(1, 0.3 * inch))
-    story.append(Paragraph("Hiral Shah (0827IT231056)<br/>Arham Mehta (0827IT231031)<br/>Divyanshu Patil (0827IT231044)<br/>Hariom Patidar (0827IT231049)", styles["RightBlock"]))
+    story.append(Paragraph("Arham Mehta (0827IT231031)<br/>Divyanshu Patil (0827IT231044)<br/>Hariom Patidar (0827IT231049)<br/>Hiral Shah (0827IT231056)", styles["RightBlock"]))
 
     # ==================== PAGE VI: FULL-PAGE ABSTRACT ====================
     story.append(PageBreak())

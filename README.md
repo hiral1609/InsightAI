@@ -132,7 +132,7 @@ See [deploy/aws-ec2-setup.md](deploy/aws-ec2-setup.md) for step-by-step instruct
 
 | Name | Enrollment No. |
 | --- | --- |
-| **Hiral Shah** | `0827IT231056` |
 | **Arham Mehta** | `0827IT231031` |
 | **Divyanshu Patil** | `0827IT231044` |
 | **Hariom Patidar** | `0827IT231049` |
+| **Hiral Shah** | `0827IT231056` |

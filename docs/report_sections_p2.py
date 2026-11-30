@@ -607,10 +607,10 @@ def append_part2(story, styles, make_table):
     story.append(Paragraph("TABLE XVI. PROJECT TEAM &amp; GUIDE ALLOCATION SUMMARY (APPENDIX A)", styles["TableLabel"]))
     team_rows = [
         ["Enrollment No.", "Student Name", "Primary Engineering Ownership"],
-        ["0827IT231056", "Hiral Shah", "FastAPI Architecture, JWT Security, ML Pipeline &amp; Cloud Deploy"],
-        ["0827IT231031", "Arham Mehta", "DataProcessor Cleaner, Role Inference &amp; AnalyticsEngine KPIs"],
-        ["0827IT231044", "Divyanshu Patil", "React 18 UI, Recharts Dashboards, Dark Theme &amp; Lazy Routing"],
-        ["0827IT231049", "Hariom Patidar", "Grounded Ask InsightAI, ReportLab PDF Engine &amp; Automated QA"],
+        ["0827IT231031", "Arham Mehta", "DataProcessor Cleaner, Role Inference & AnalyticsEngine KPIs"],
+        ["0827IT231044", "Divyanshu Patil", "React 18 UI, Recharts Dashboards, Dark Theme & Lazy Routing"],
+        ["0827IT231049", "Hariom Patidar", "Grounded Ask InsightAI, ReportLab PDF Engine & Automated QA"],
+        ["0827IT231056", "Hiral Shah", "FastAPI Architecture, JWT Security, ML Pipeline & Cloud Deploy"],
     ]
     story.append(make_table(team_rows, [1.4 * inch, 1.55 * inch, 3.45 * inch], styles))
 
@@ -649,8 +649,8 @@ def append_part2(story, styles, make_table):
     story.append(Paragraph("Appendix D: Git / GitHub Commits &amp; Version History", styles["ChapterTitle"]))
     story.append(Paragraph(
         "All source code, automated Pytest and Vitest suites, deployment manifests, diagrams, and documentation are tracked "
-        "under Git version control at <b>https://github.com/hiral1609/InsightAI</b>. Every team member—<b>Hiral Shah</b>, "
-        "<b>Arham Mehta</b>, <b>Divyanshu Patil</b>, and <b>Hariom Patidar</b>—contributed verified commits across backend, "
+        "under Git version control at <b>https://github.com/hiral1609/InsightAI</b>. Every team member—<b>Arham Mehta</b>, "
+        "<b>Divyanshu Patil</b>, <b>Hariom Patidar</b>, and <b>Hiral Shah</b>—contributed verified commits across backend, "
         "frontend, machine learning, automated QA, cloud deployment, and project documentation as recorded in <b>TABLE XIX</b>.",
         styles["Body"],
     ))
