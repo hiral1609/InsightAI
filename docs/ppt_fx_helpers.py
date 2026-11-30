@@ -13,95 +13,111 @@ PPT_ASSETS = ROOT / "ppt_assets"
 SHOTS = ROOT / "screenshots"
 PUB_IMAGES = ROOT.parent / "frontend" / "public" / "images"
 
-BG_HERO_PHOTO = PPT_ASSETS / "showcase_photo_hero.jpg"
-BG_TECH_PHOTO = PPT_ASSETS / "showcase_photo_tech.jpg"
-BG_DASH_PHOTO = PPT_ASSETS / "showcase_photo_dash.jpg"
-BG_LIGHT_PRISM = PPT_ASSETS / "showcase_photo_light.jpg"
+BG_HERO_COBALT = PPT_ASSETS / "cobalt_bg_hero.jpg"
+BG_TECH_COBALT = PPT_ASSETS / "cobalt_bg_tech.jpg"
+BG_DASH_COBALT = PPT_ASSETS / "cobalt_bg_dash.jpg"
+GRAD_BANNER_IMG = PPT_ASSETS / "cobalt_grad_banner.png"
 
 ACROPOLIS_LOGO = PPT_ASSETS / "acropolis_logo_transparent.png"
 IT_LOGO = PPT_ASSETS / "raw_2.png"
 
-C_DARK_CARD = RGBColor(16, 13, 42)
-C_LIGHT_CARD = RGBColor(255, 255, 255)
+# Signature PnL-Global / Cobalt-Blue SaaS Palette
+C_MIDNIGHT = RGBColor(5, 8, 26)
+C_DARK_CARD = RGBColor(10, 16, 44)
+C_COBALT_CARD = RGBColor(17, 29, 76)
 C_WHITE = RGBColor(255, 255, 255)
-C_INK = RGBColor(15, 23, 42)
-C_MUTED_LIGHT = RGBColor(219, 228, 240)
-C_MUTED_DARK = RGBColor(51, 65, 85)
+C_MUTED = RGBColor(191, 212, 242)
 
-C_VIOLET = RGBColor(139, 92, 246)
-C_PURPLE = RGBColor(124, 58, 237)
-C_INDIGO = RGBColor(79, 70, 229)
-C_CYAN = RGBColor(6, 182, 212)
+C_BLUE = RGBColor(37, 99, 235)
+C_BLUE_BRIGHT = RGBColor(59, 130, 246)
 C_SKY = RGBColor(56, 189, 248)
+C_CYAN = RGBColor(6, 182, 212)
+C_INDIGO = RGBColor(99, 102, 241)
 C_EMERALD = RGBColor(16, 185, 129)
 C_AMBER = RGBColor(245, 158, 11)
 C_ROSE = RGBColor(244, 63, 94)
-C_CORAL = RGBColor(251, 146, 120)
 
 
-def _load_fit_16_9(path: Path, W=1600, H=900) -> np.ndarray:
-    im = Image.open(path).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
-    return np.array(im).astype(np.float32)
+def _load_16_9(path: Path, W=1600, H=900) -> np.ndarray:
+    return np.array(Image.open(path).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)).astype(np.float32)
 
 
-def _add_tech_grid_and_nodes(pil_im: Image.Image, line_rgba, node_rgba, light_mode=False) -> Image.Image:
-    W, H = pil_im.size
-    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    dr = ImageDraw.Draw(overlay)
-    for x in range(0, W, 90):
-        dr.line([(x, 0), (x, H)], fill=line_rgba, width=1)
-    for y in range(0, H, 90):
-        dr.line([(0, y), (W, y)], fill=line_rgba, width=1)
-    pts = [(120, 140), (260, 80), (1440, 130), (1510, 310), (1380, 760), (190, 780), (920, 820)]
-    for i in range(0, len(pts) - 1, 2):
-        dr.line([pts[i], pts[i + 1]], fill=node_rgba, width=2)
-    r = 5 if light_mode else 6
+def _draw_candlestick_and_rings(im: Image.Image) -> Image.Image:
+    W, H = im.size
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(ov)
+    # Subtle grid
+    for x in range(0, W, 100):
+        dr.line([(x, 0), (x, H)], fill=(59, 130, 246, 16), width=1)
+    for y in range(0, H, 100):
+        dr.line([(0, y), (W, y)], fill=(59, 130, 246, 16), width=1)
+    # Floating holographic pie/donut ring right-bottom subtle
+    dr.arc([1360, 590, 1480, 710], start=20, end=270, fill=(56, 189, 248, 42), width=16)
+    dr.arc([1360, 590, 1480, 710], start=285, end=10, fill=(37, 99, 235, 38), width=16)
+    # Faint upward chart line bottom right
+    pts = [(980, 820), (1100, 760), (1200, 785), (1320, 680), (1440, 710), (1560, 580)]
+    dr.line(pts, fill=(34, 211, 238, 48), width=3)
     for px, py in pts:
-        dr.ellipse([px - r, py - r, px + r, py + r], fill=node_rgba)
-    return Image.alpha_composite(pil_im.convert("RGBA"), overlay).convert("RGB")
+        dr.ellipse([px - 4, py - 4, px + 4, py + 4], fill=(147, 197, 253, 80))
+    return Image.alpha_composite(im.convert("RGBA"), ov).convert("RGB")
 
 
-def make_photo_backgrounds():
+def make_cobalt_backgrounds():
     W, H = 1600, 900
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     nx, ny = xx / W, yy / H
 
-    hero_src = _load_fit_16_9(PUB_IMAGES / "hero-analytics.jpg", W, H)
-    bg1 = hero_src * 0.56
-    bg1[:, :, 0] += 18 * (1 - nx) + 45 * np.exp(-(((nx - 0.18) ** 2) / 0.14 + ((ny - 0.25) ** 2) / 0.18))
-    bg1[:, :, 2] += 36 + 65 * np.exp(-(((nx - 0.18) ** 2) / 0.14 + ((ny - 0.25) ** 2) / 0.18))
-    _add_tech_grid_and_nodes(Image.fromarray(np.clip(bg1, 0, 255).astype(np.uint8)),
-                             (139, 92, 246, 22), (56, 189, 248, 85)).save(BG_HERO_PHOTO, quality=92)
+    # 1. Midnight Cobalt Hero Photo (vibrant royal/cobalt blue blooms + hero holograms)
+    h_src = _load_16_9(PUB_IMAGES / "hero-analytics.jpg", W, H)
+    bg1 = np.zeros((H, W, 3), dtype=np.float32)
+    bg1[:, :, 0] = 4 + 8 * nx
+    bg1[:, :, 1] = 8 + 18 * nx
+    bg1[:, :, 2] = 24 + 42 * (1 - ny * 0.4)
+    # Blend hero holograms deeply tinted toward electric cobalt/cyan
+    bg1 = bg1 * 0.42 + h_src * 0.58
+    orb_c = np.exp(-(((nx - 0.72) ** 2) / 0.14 + ((ny - 0.35) ** 2) / 0.20))
+    orb_l = np.exp(-(((nx - 0.16) ** 2) / 0.14 + ((ny - 0.55) ** 2) / 0.22))
+    bg1[:, :, 0] += 12 * orb_c + 10 * orb_l
+    bg1[:, :, 1] += 55 * orb_c + 34 * orb_l
+    bg1[:, :, 2] += 135 * orb_c + 105 * orb_l
+    _draw_candlestick_and_rings(Image.fromarray(np.clip(bg1, 0, 255).astype(np.uint8))).save(BG_HERO_COBALT, quality=92)
 
-    tech_src = _load_fit_16_9(PUB_IMAGES / "tech-banner.jpg", W, H)
-    bg2 = tech_src * 0.50
-    bg2[:, :, 0] += 16 + 48 * np.exp(-(((nx - 0.85) ** 2) / 0.16 + ((ny - 0.82) ** 2) / 0.18))
-    bg2[:, :, 2] += 34 + 78 * np.exp(-(((nx - 0.50) ** 2) / 0.30 + ((ny - 0.20) ** 2) / 0.25))
-    _add_tech_grid_and_nodes(Image.fromarray(np.clip(bg2, 0, 255).astype(np.uint8)),
-                             (56, 189, 248, 22), (167, 139, 250, 90)).save(BG_TECH_PHOTO, quality=92)
+    # 2. Tech Banner Cobalt Photo (rich cobalt-indigo + cyan radial energy)
+    t_src = _load_16_9(PUB_IMAGES / "tech-banner.jpg", W, H)
+    bg2 = t_src * 0.50
+    bg2[:, :, 0] += 8
+    bg2[:, :, 1] += 24 + 55 * np.exp(-(((nx - 0.85) ** 2) / 0.18 + ((ny - 0.30) ** 2) / 0.24))
+    bg2[:, :, 2] += 52 + 115 * np.exp(-(((nx - 0.85) ** 2) / 0.18 + ((ny - 0.30) ** 2) / 0.24))
+    _draw_candlestick_and_rings(Image.fromarray(np.clip(bg2, 0, 255).astype(np.uint8))).save(BG_TECH_COBALT, quality=92)
 
-    dash_im = Image.open(SHOTS / "executive-dashboard.jpg").convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
-    dash_blur = np.array(dash_im.filter(ImageFilter.GaussianBlur(radius=6))).astype(np.float32)
-    bg3 = dash_blur * 0.52
-    bg3[:, :, 0] += 20 + 55 * np.exp(-(((nx - 0.80) ** 2) / 0.18 + ((ny - 0.15) ** 2) / 0.18))
-    bg3[:, :, 2] += 35 + 85 * np.exp(-(((nx - 0.20) ** 2) / 0.22 + ((ny - 0.85) ** 2) / 0.20))
-    _add_tech_grid_and_nodes(Image.fromarray(np.clip(bg3, 0, 255).astype(np.uint8)),
-                             (16, 185, 129, 22), (16, 185, 129, 85)).save(BG_DASH_PHOTO, quality=92)
+    # 3. Dashboard Cobalt Blur Backdrop
+    d_im = Image.open(SHOTS / "executive-dashboard.jpg").convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
+    d_blur = np.array(d_im.filter(ImageFilter.GaussianBlur(radius=6))).astype(np.float32)
+    bg3 = d_blur * 0.46
+    bg3[:, :, 0] += 6
+    bg3[:, :, 1] += 22 + 52 * np.exp(-(((nx - 0.78) ** 2) / 0.16 + ((ny - 0.72) ** 2) / 0.20))
+    bg3[:, :, 2] += 48 + 118 * np.exp(-(((nx - 0.20) ** 2) / 0.18 + ((ny - 0.25) ** 2) / 0.20))
+    _draw_candlestick_and_rings(Image.fromarray(np.clip(bg3, 0, 255).astype(np.uint8))).save(BG_DASH_COBALT, quality=92)
 
-    tech_soft = np.array(
-        Image.open(PUB_IMAGES / "tech-banner.jpg").convert("RGB").resize((W, H), Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(radius=4))
-    ).astype(np.float32)
-    pastel = np.zeros((H, W, 3), dtype=np.float32)
-    pastel[:, :, 0] = 242 - 18 * nx
-    pastel[:, :, 1] = 240 + 6 * (1 - ny)
-    pastel[:, :, 2] = 255
-    bg4 = pastel * 0.84 + tech_soft * 0.16
-    orb1 = np.exp(-(((nx - 0.88) ** 2) / 0.08 + ((ny - 0.14) ** 2) / 0.10))
-    orb2 = np.exp(-(((nx - 0.12) ** 2) / 0.09 + ((ny - 0.86) ** 2) / 0.11))
-    bg4[:, :, 0] -= 28 * orb1 + 10 * orb2
-    bg4[:, :, 1] -= 10 * orb1 - 6 * orb2
-    _add_tech_grid_and_nodes(Image.fromarray(np.clip(bg4, 0, 255).astype(np.uint8)),
-                             (99, 102, 241, 20), (124, 58, 237, 55), light_mode=True).save(BG_LIGHT_PRISM, quality=92)
+    # 4. Signature PnL-Global Purple-Indigo -> Bright Electric Blue -> Cyan Gradient Card Banner!
+    gw, gh = 1400, 420
+    gy, gx = np.mgrid[0:gh, 0:gw].astype(np.float32)
+    gnx, gny = gx / gw, gy / gh
+    t = np.clip(0.75 * gnx + 0.25 * gny, 0, 1)
+    # Stop 0: #2E1F7A (46, 31, 122) -> Stop 0.5: #2563EB (37, 99, 235) -> Stop 1.0: #06B6D4 / #38BDF8 (40, 185, 248)
+    card = np.zeros((gh, gw, 3), dtype=np.float32)
+    card[:, :, 0] = 46 * (1 - t) + 32 * t
+    card[:, :, 1] = 31 * (1 - t) + 178 * t
+    card[:, :, 2] = 126 * (1 - t) + 248 * t
+    # Faint tech-banner glass watermark on left half
+    ts = np.array(Image.open(PUB_IMAGES / "tech-banner.jpg").convert("RGB").resize((gw, gh), Image.Resampling.LANCZOS)).astype(np.float32)
+    card = card * 0.80 + ts * 0.20
+    card_im = Image.fromarray(np.clip(card, 0, 255).astype(np.uint8)).convert("RGBA")
+    mask = Image.new("L", (gw, gh), 0)
+    mdr = ImageDraw.Draw(mask)
+    mdr.rounded_rectangle([0, 0, gw - 1, gh - 1], radius=34, fill=240)
+    card_im.putalpha(mask)
+    card_im.save(GRAD_BANNER_IMG)
 
 
 def _set_shape_alpha(shape, alpha_pct: int):
@@ -116,7 +132,7 @@ def _set_shape_alpha(shape, alpha_pct: int):
             el.set("val", str(alpha_pct * 1000))
 
 
-def add_glass_card(slide, x, y, w, h, fill_rgb, border_rgb=None, border_pt=1.5, radius=0.06, alpha_pct=84):
+def add_glass_card(slide, x, y, w, h, fill_rgb, border_rgb=None, border_pt=1.4, radius=0.08, alpha_pct=80):
     sh = slide.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
     sh.adjustments[0] = radius
     sh.fill.solid()
@@ -131,12 +147,16 @@ def add_glass_card(slide, x, y, w, h, fill_rgb, border_rgb=None, border_pt=1.5, 
     return sh
 
 
-def add_pill(slide, x, y, w, h, text, fill_rgb, text_rgb=C_WHITE, font_pt=10.5, bold=True):
+def add_pill(slide, x, y, w, h, text, fill_rgb, text_rgb=C_WHITE, font_pt=10.5, bold=True, border_rgb=None):
     sh = slide.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
     sh.adjustments[0] = 0.5
     sh.fill.solid()
     sh.fill.fore_color.rgb = fill_rgb
-    sh.line.fill.background()
+    if border_rgb:
+        sh.line.color.rgb = border_rgb
+        sh.line.width = Pt(1.2)
+    else:
+        sh.line.fill.background()
     tf = sh.text_frame
     tf.word_wrap = False
     tf.vertical_anchor = MSO_ANCHOR.MIDDLE
@@ -179,6 +199,27 @@ def add_text(slide, x, y, w, h, text, size=14, color=C_WHITE, bold=False, italic
     r.font.italic = italic
     r.font.size = Pt(size)
     r.font.color.rgb = color
+    return tb
+
+
+def add_split_heading(slide, x, y, w, h, white_part: str, glow_part: str, size=31, align=PP_ALIGN.CENTER):
+    tb = slide.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
+    tf = tb.text_frame
+    tf.word_wrap = True
+    p = tf.paragraphs[0]
+    p.alignment = align
+    r1 = p.add_run()
+    r1.text = white_part
+    r1.font.name = "Segoe UI"
+    r1.font.bold = True
+    r1.font.size = Pt(size)
+    r1.font.color.rgb = C_WHITE
+    r2 = p.add_run()
+    r2.text = glow_part
+    r2.font.name = "Segoe UI"
+    r2.font.bold = True
+    r2.font.size = Pt(size)
+    r2.font.color.rgb = C_SKY
     return tb
 
 
@@ -252,7 +293,7 @@ def apply_slide_fx(slide, transition_type: str, anim_shape_ids: list[int]):
             id=next_id(), presetID="10", presetClass="entr", presetSubtype="0",
             fill="hold", nodeType="withEffect"
         )
-        etree.SubElement(etree.SubElement(eff_ctn, qn("p:stCondLst")), qn("p:cond"), delay=str(idx * 100))
+        etree.SubElement(etree.SubElement(eff_ctn, qn("p:stCondLst")), qn("p:cond"), delay=str(idx * 95))
         eff_child = etree.SubElement(eff_ctn, qn("p:childTnLst"))
 
         p_set = etree.SubElement(eff_child, qn("p:set"))
@@ -266,7 +307,7 @@ def apply_slide_fx(slide, transition_type: str, anim_shape_ids: list[int]):
 
         anim_eff = etree.SubElement(eff_child, qn("p:animEffect"), transition="in", filter="fade")
         cb2 = etree.SubElement(anim_eff, qn("p:cBhvr"))
-        etree.SubElement(cb2, qn("p:cTn"), id=next_id(), dur="400")
+        etree.SubElement(cb2, qn("p:cTn"), id=next_id(), dur="380")
         etree.SubElement(etree.SubElement(cb2, qn("p:tgtEl")), qn("p:spTgt"), spid=str(spid))
 
     bldLst = etree.SubElement(timing, qn("p:bldLst"))
