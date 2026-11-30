@@ -214,28 +214,12 @@ def build_report():
     ))
     story.append(Spacer(1, 0.6 * inch))
     story.append(Paragraph("Prof. Ankita Agrawal<br/><b>Supervisor</b>", styles["RightBlock"]))
-    story.append(Spacer(1, 0.38 * inch))
-    story.append(Paragraph("<i>Recommendation concurred in 2026-2027</i>", styles["CoverSub"]))
-    story.append(Spacer(1, 0.35 * inch))
-    sig_tbl = Table(
-        [[
-            Paragraph("<br/>____________________________<br/><b>Project Incharge</b>", styles["LeftBlock"]),
-            Paragraph("<br/>Prof. Deepak Singh Chouhan<br/><b>Project Coordinator</b>", styles["RightBlock"]),
-        ]],
-        colWidths=[3.2 * inch, 3.2 * inch],
-    )
-    sig_tbl.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "BOTTOM")]))
-    story.append(sig_tbl)
+    story.append(Spacer(1, 0.45 * inch))
+    story.append(Paragraph("Recommendation concurred in 2026-2027", styles["LeftBlock"]))
     story.append(Spacer(1, 0.55 * inch))
-    guide_tbl = Table(
-        [[
-            Paragraph("Prof. Ankita Agrawal<br/><b>Internal Guide</b>", styles["LeftBlock"]),
-            Paragraph("Mr. Naman Jagtap<br/><b>External Guide</b>", styles["RightBlock"]),
-        ]],
-        colWidths=[3.2 * inch, 3.2 * inch],
-    )
-    guide_tbl.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP")]))
-    story.append(guide_tbl)
+    story.append(Paragraph("____________________________<br/><b>Project Incharge</b>", styles["LeftBlock"]))
+    story.append(Spacer(1, 0.55 * inch))
+    story.append(Paragraph("Prof. Deepak Singh Chouhan<br/><b>Project Coordinator</b>", styles["LeftBlock"]))
 
     # ==================== PAGE IV: CERTIFICATE WITH ACROPOLIS LOGO ====================
     story.append(PageBreak())
