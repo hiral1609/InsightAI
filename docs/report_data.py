@@ -1,26 +1,31 @@
 ABBREVIATIONS = [
     ["Abbreviation", "Description"],
     ["AI", "Artificial Intelligence"],
-    ["BI", "Business Intelligence"],
     ["API", "Application Programming Interface"],
-    ["REST", "Representational State Transfer"],
-    ["JWT", "JSON Web Token"],
-    ["RBAC", "Role-Based Access Control"],
-    ["ORM", "Object-Relational Mapping"],
-    ["SQL", "Structured Query Language"],
-    ["ML", "Machine Learning"],
-    ["RFM", "Recency, Frequency, Monetary Value"],
-    ["XGBoost", "Extreme Gradient Boosting"],
-    ["KPI", "Key Performance Indicator"],
     ["AOV", "Average Order Value"],
-    ["MAE", "Mean Absolute Error"],
-    ["RMSE", "Root Mean Squared Error"],
-    ["MAPE", "Mean Absolute Percentage Error"],
-    ["CSV / XLSX", "Comma-Separated Values / Office Open XML Spreadsheet"],
-    ["CORS", "Cross-Origin Resource Sharing"],
-    ["DFD / ER", "Data Flow Diagram / Entity-Relationship Diagram"],
+    ["ASGI", "Asynchronous Server Gateway Interface"],
+    ["BI", "Business Intelligence"],
     ["CI/CD", "Continuous Integration / Continuous Deployment"],
-    ["AWS S3 / EC2", "Amazon Web Services Simple Storage Service / Elastic Compute Cloud"],
+    ["CORS", "Cross-Origin Resource Sharing"],
+    ["CSV / XLSX", "Comma-Separated Values / Office Open XML Spreadsheet"],
+    ["DFD / E-R", "Data Flow Diagram / Entity-Relationship Diagram"],
+    ["HTTP / HTTPS", "Hypertext Transfer Protocol / Secure"],
+    ["IQR", "Interquartile Range (Statistical Outlier Envelope)"],
+    ["JSON", "JavaScript Object Notation"],
+    ["JWT", "JSON Web Token (RFC 7519 Stateless Authentication)"],
+    ["KPI", "Key Performance Indicator"],
+    ["LLM", "Large Language Model"],
+    ["MAE / RMSE", "Mean Absolute Error / Root Mean Squared Error"],
+    ["MAPE", "Mean Absolute Percentage Error"],
+    ["ML", "Machine Learning"],
+    ["ORM", "Object-Relational Mapping (SQLAlchemy 2.0)"],
+    ["PDF", "Portable Document Format"],
+    ["RBAC", "Role-Based Access Control"],
+    ["REST", "Representational State Transfer"],
+    ["RFM", "Recency, Frequency, Monetary Value"],
+    ["SPA", "Single-Page Application (React + Vite)"],
+    ["SQL", "Structured Query Language"],
+    ["XGBoost", "Extreme Gradient Boosting Regressor"],
 ]
 
 COMPARISON_TABLE = [
@@ -233,8 +238,29 @@ GIT_HISTORY = [
     ["4550e4f", "2026-11-30", "hiral1609", "docs: add project team members and clean production URL to README"],
     ["99a957f", "2026-11-30", "hiral1609", "perf(frontend): add route code-splitting and automatic backend warmup ping"],
     ["fa67ffb", "2026-11-30", "hiral1609", "docs: add complete 30-page B.Tech project report PDF with diagrams and tables"],
+    ["b9c1d69", "2026-11-30", "hiral1609", "docs: expand InsightAI B.Tech project report PDF to 52 pages with ML plots, API spec, and RFM tables"],
 ]
 
 API_ENDPOINTS = [['Method & Endpoint', 'Auth', 'Description'], ['POST /api/auth/register', 'Public', 'Register new user account and issue signed JWT token'], ['POST /api/auth/login', 'Public', 'Authenticate email/password and return JWT access token'], ['GET / PATCH /api/auth/me', 'JWT', 'Retrieve or update authenticated user profile'], ['POST /api/auth/forgot-password', 'Public', 'Dispatch password reset acknowledgement'], ['POST /api/datasets/upload', 'JWT', 'Upload CSV/XLS/XLSX, clean records, detect roles & store metadata'], ['POST /api/datasets/demo', 'JWT', 'Provision 1,503-row retail & SaaS demo dataset for instant exploration'], ['GET /api/datasets & /{id}', 'JWT', 'List user datasets or retrieve schema and quality report'], ['GET /api/datasets/{id}/preview', 'JWT', 'Preview cleaned rows, column statistics, and quality score'], ['PATCH / DELETE /api/datasets/{id}', 'JWT', 'Rename dataset, override column mappings, or delete dataset'], ['POST /api/datasets/{id}/reanalyze', 'JWT', 'Trigger full background/sync re-analysis of dataset'], ['GET /api/analytics/{id}/overview', 'JWT', 'Compute 6 KPIs + all charts with date/category/region filters'], ['GET /api/analytics/{id}/revenue', 'JWT', 'Return daily, monthly, or yearly revenue, profit & order series'], ['GET /api/analytics/{id}/products', 'JWT', 'Top & bottom products plus category breakdown'], ['GET /api/analytics/{id}/customers', 'JWT', 'Top customers, purchase frequency & monthly customer growth'], ['GET /api/analytics/{id}/regions', 'JWT', 'Geographic sales & revenue share breakdown'], ['POST /api/forecast/{id}', 'JWT', 'Run 7/30/90-day forecast (XGBoost, RF, Linear, Moving Avg)'], ['POST /api/segmentation/{id}', 'JWT', 'Execute K-Means RFM customer clustering'], ['POST /api/anomalies/{id}', 'JWT', 'Detect revenue anomalies via Isolation Forest / Z-score'], ['POST /api/insights/{id}', 'JWT', 'Generate grounded AI executive summary & recommendations'], ['POST /api/chat/{id}', 'JWT', 'Ask InsightAI safe natural-language analytics query'], ['POST /api/reports/{id}', 'JWT', 'Generate multi-section ReportLab + Matplotlib PDF report'], ['GET /api/reports & /{id}/download', 'JWT', 'List generated reports and stream downloadable PDF binary']]
 
 RFM_DEMO_TABLE = [['Segment', 'Customers', 'Share (%)', 'Avg Order Value', 'Avg Frequency', 'Total Revenue'], ['VIP Customers', '10', '15.38%', '$2,179.87', '47.0', '$1,027,884.95'], ['Loyal Customers', '18', '27.69%', '$1,240.47', '27.7', '$610,802.98'], ['Potential Customers', '8', '12.31%', '$1,291.95', '27.9', '$290,350.01'], ['At-Risk Customers', '18', '27.69%', '$1,367.27', '8.6', '$211,079.97'], ['Lost Customers', '11', '16.92%', '$1,339.14', '14.3', '$207,851.32']]
+
+
+FORECAST_MODEL_TABLE = [
+    ["Model Type", "MAE ($)", "RMSE ($)", "MAPE (%)", "30-Day Projection", "Runtime (ms)"],
+    ["XGBoost Regressor", "$5,839.18", "$7,187.09", "49.47%", "$507,520.56 (-1.38%)", "499.1 ms"],
+    ["Random Forest Regressor", "$5,315.46", "$6,584.56", "41.24%", "$530,112.27 (+3.01%)", "416.3 ms"],
+    ["Linear Regression", "$6,179.47", "$7,685.41", "35.85%", "$494,947.29 (-3.82%)", "26.8 ms"],
+    ["Moving Average Baseline", "$5,529.81", "$6,553.00", "39.96%", "$468,624.29 (-8.93%)", "19.2 ms"],
+]
+
+BENCHMARK_TABLE = [
+    ["Pipeline Stage", "Test Dataset / Workload", "Execution Time", "Observed Output / Quality"],
+    ["Data Cleaning & Role Mapping", "retail_sales_demo.csv (1,503 rows)", "23.8 ms", "100.0% completeness, 9 roles"],
+    ["Dirty Spreadsheet Remediation", "ecommerce_orders_messy.csv (225 rows)", "11.7 ms", "5 dupes dropped, 16 nulls fixed (99.11%)"],
+    ["KPI & Chart Aggregation", "AnalyticsEngine.compute_overview()", "65.0 ms", "6 KPIs ($2.35M rev, 52.09% margin)"],
+    ["K-Means RFM Segmentation", "65 unique customer accounts (k=5)", "506.2 ms", "5 cohorts (VIP to Lost) + scatter"],
+    ["Anomaly Detection", "Isolation Forest + Z-score (5% contam.)", "286.0 ms", "9 anomalous days flagged & ranked"],
+    ["Executive Narrative Insights", "generate_business_insights()", "1,057.8 ms", "5 cited strategic recommendations"],
+    ["Ask InsightAI Query", "Natural-language revenue lookup", "494.6 ms", "Grounded product + $608,065.18 total"],
+]

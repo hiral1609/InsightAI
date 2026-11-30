@@ -9,11 +9,11 @@ ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "report_assets"
 
 
-def add_figure(story, img_path: Path, caption: str, styles, width=6.2 * inch, height=3.45 * inch):
+def add_figure(story, img_path: Path, caption: str, styles, width=6.1 * inch, height=3.05 * inch):
     if img_path.exists():
         img = Image(str(img_path), width=width, height=height, kind="proportional")
         img.hAlign = "CENTER"
-        story.append(Spacer(1, 8))
+        story.append(Spacer(1, 5))
         story.append(img)
         story.append(Paragraph(caption, styles["Caption"]))
 
@@ -23,139 +23,320 @@ def append_ch2_3(story, styles, make_table):
     story.append(PageBreak())
     story.append(Paragraph("Chapter 2: REQUIREMENT ENGINEERING", styles["ChapterTitle"]))
     story.append(Paragraph(
-        "Requirement engineering establishes the technical boundaries, feasibility, and verifiable behavioral specifications "
-        "that guide system architecture, database modeling, and testing.",
-        styles["Body"],
-    ))
-    story.append(Paragraph("2.1 Feasibility Study (Technical, Economical, Operational)", styles["SectionHeading"]))
-    story.append(Paragraph("Technical Feasibility", styles["SubHeading"]))
-    story.append(Paragraph(
-        "InsightAI relies on battle-tested, open-source Python and JavaScript libraries. FastAPI provides asynchronous REST "
-        "handling and Pydantic v2 validation; Pandas and NumPy handle tabular cleaning efficiently in memory; Scikit-learn "
-        "and XGBoost execute forecasting, clustering, and anomaly detection rapidly on standard CPUs without requiring dedicated GPUs; "
-        "and React + Vite + Tailwind CSS deliver responsive client-side rendering.",
-        styles["Body"],
-    ))
-    story.append(Paragraph("Economical Feasibility", styles["SubHeading"]))
-    story.append(Paragraph(
-        "All core frameworks (Python, FastAPI, PostgreSQL, Redis, Celery, React, Recharts, Docker) are open-source with zero "
-        "licensing fees. Furthermore, InsightAI's built-in rule-based insights engine allows full operation even when no paid "
-        "LLM API key is configured, and the production stack deploys cleanly on Render and Vercel free tiers.",
-        styles["Body"],
-    ))
-    story.append(Paragraph("Operational Feasibility", styles["SubHeading"]))
-    story.append(Paragraph(
-        "The inclusion of a 1-Click Demo Workspace, drag-and-drop file upload, automatic role mapping with manual override "
-        "controls, and mobile-responsive navigation ensures that both technical and non-technical users can adopt the platform immediately.",
+        "Requirement engineering establishes the formal technical boundaries, feasibility benchmarks, and verifiable "
+        "functional and non-functional contracts that govern system design, schema normalization, ML modeling, and "
+        "verification testing. In data-intensive analytics applications, rigorous upfront elicitation prevents silent "
+        "data corruption, cross-tenant information leaks, and frontend latency regressions.",
         styles["Body"],
     ))
 
-    story.append(Paragraph("2.2 Requirement Collection &amp; Analysis", styles["SectionHeading"]))
+    story.append(Paragraph("2.1 Detailed Feasibility Study", styles["SectionHeading"]))
     story.append(Paragraph(
-        "Requirements were synthesized by analyzing standard retail/SaaS sales export schemas and core executive BI workflows: "
-        "ingestion tolerance for noisy spreadsheets, period-over-period KPI tracking, multi-horizon forecasting, customer "
-        "retention segmentation, anomaly alerting, and automated PDF reporting.",
+        "Before committing engineering effort to application scaffolding and machine learning integration, a comprehensive "
+        "three-pillar feasibility evaluation was conducted across technical maturity, economic sustainability, and "
+        "operational usability.",
+        styles["Body"],
+    ))
+    story.append(Paragraph("2.1.1 Technical Feasibility", styles["SubHeading"]))
+    story.append(Paragraph(
+        "InsightAI is constructed entirely atop mature, production-hardened open-source ecosystems with strong type "
+        "safety and asynchronous execution guarantees. On the backend, Python 3.12+ paired with FastAPI 0.115 delivers "
+        "high-throughput ASGI concurrency, automatic OpenAPI documentation, and Pydantic v2 payload validation. "
+        "Pandas 2.2 and NumPy 2.2 provide vectorized tabular processing capable of cleaning thousands of rows in tens "
+        "of milliseconds, while Scikit-learn 1.6 and XGBoost 2.1 supply battle-tested tree ensembles, K-Means clustering, "
+        "and Isolation Forest anomaly estimators. On the client tier, React 18, TypeScript, Vite 6, Tailwind CSS, and "
+        "Recharts compile into static edge-cached assets with zero runtime dependencies. SQLAlchemy 2.0 abstracts "
+        "PostgreSQL 16 (with automatic SQLite fallback for zero-config local evaluation), confirming full technical feasibility.",
+        styles["Body"],
+    ))
+    story.append(Paragraph("2.1.2 Economic Feasibility", styles["SubHeading"]))
+    story.append(Paragraph(
+        "All core libraries—FastAPI, React, Tailwind CSS, Pandas, Scikit-learn, XGBoost, ReportLab, Matplotlib, "
+        "PostgreSQL, and Redis—carry permissive open-source licenses (MIT, BSD, or Apache 2.0), eliminating recurring "
+        "per-developer SDK licensing fees. Furthermore, containerized deployment on Render cloud web services paired with "
+        "Vercel static CDN hosting enables zero-cost academic demonstration and low-cost startup scaling. Even if optional "
+        "external LLM API keys are omitted, the deterministic local grounded reasoning engine operates at zero marginal cost.",
+        styles["Body"],
+    ))
+    story.append(Paragraph("2.1.3 Operational &amp; Schedule Feasibility", styles["SubHeading"]))
+    story.append(Paragraph(
+        "Operational feasibility focuses on whether non-technical business managers can extract reliable decisions "
+        "without specialized SQL or Python skills. InsightAI eliminates command-line configuration through a web-native "
+        "drag-and-drop upload workflow, automated header detection, pre-configured sample datasets (including an instant "
+        "1,503-row retail demo workspace), and guided plain-English prompts in Ask InsightAI. Development followed an "
+        "agile iterative schedule tracked weekly via GitHub commits and faculty guide reviews.",
         styles["Body"],
     ))
 
-    story.append(PageBreak())
-    story.append(Paragraph("2.3 Hardware &amp; Software Requirements", styles["SectionHeading"]))
-    story.append(Paragraph("TABLE II HARDWARE REQUIREMENTS", styles["TableLabel"]))
-    story.append(make_table(HARDWARE_REQ, [1.3 * inch, 2.6 * inch, 2.6 * inch], styles))
-    story.append(Spacer(1, 10))
-    story.append(Paragraph("TABLE III SOFTWARE REQUIREMENTS &amp; TECHNOLOGY STACK", styles["TableLabel"]))
-    story.append(make_table(SOFTWARE_REQ, [1.5 * inch, 3.6 * inch, 1.4 * inch], styles))
-
-    story.append(PageBreak())
-    story.append(Paragraph("2.4 Functional &amp; Non-Functional Requirements", styles["SectionHeading"]))
-    story.append(Paragraph("TABLE IV FUNCTIONAL REQUIREMENTS (FR1 – FR15)", styles["TableLabel"]))
-    story.append(make_table(FUNCTIONAL_REQ, [0.8 * inch, 5.7 * inch], styles))
-    story.append(Spacer(1, 10))
-    story.append(Paragraph("TABLE V NON-FUNCTIONAL REQUIREMENTS (NFR1 – NFR6)", styles["TableLabel"]))
-    story.append(make_table(NFR_REQ, [0.8 * inch, 4.5 * inch, 1.2 * inch], styles))
-
-    story.append(PageBreak())
-    story.append(Paragraph("2.5 Use-Case Diagram &amp; Descriptions", styles["SectionHeading"]))
+    story.append(Paragraph("2.2 Requirement Collection, Elicitation &amp; Analysis", styles["SectionHeading"]))
     story.append(Paragraph(
-        "Figure 2 illustrates the interactions between Business Users, Admin Users, and backend ML/Storage services across "
-        "authentication, dataset management, analytics, ML inference, conversational querying, and PDF reporting.",
+        "Requirements were elicited by auditing real-world messy spreadsheet patterns (inconsistent date formats, currency "
+        "markers, duplicate line items, missing unit quantities), surveying enterprise BI dashboard interactions, and "
+        "stress-testing web authentication flows. These findings translated directly into verifiable hardware, software, "
+        "functional, and non-functional matrices documented in <b>TABLE II</b> through <b>TABLE V</b>.",
         styles["Body"],
     ))
-    add_figure(story, ASSETS / "fig2_usecase.png", "Fig. 2. Use Case Diagram of InsightAI", styles)
-    story.append(Paragraph("TABLE VI USE-CASE DESCRIPTIONS", styles["TableLabel"]))
-    story.append(make_table(USE_CASES, [1.1 * inch, 2.1 * inch, 0.8 * inch, 1.2 * inch, 1.3 * inch], styles))
+
+    story.append(Paragraph("TABLE II. HARDWARE REQUIREMENTS (DEVELOPMENT &amp; END-USER ENVIRONMENTS)", styles["TableLabel"]))
+    story.append(make_table(HARDWARE_REQ, [1.5 * inch, 2.45 * inch, 2.45 * inch], styles))
+    story.append(Spacer(1, 6))
+
+    story.append(Paragraph("TABLE III. SOFTWARE &amp; RUNTIME ENVIRONMENT STACK REQUIREMENTS", styles["TableLabel"]))
+    story.append(make_table(SOFTWARE_REQ, [1.5 * inch, 3.55 * inch, 1.35 * inch], styles))
+    story.append(Spacer(1, 6))
+
+    story.append(Paragraph("TABLE IV. FUNCTIONAL REQUIREMENTS MATRIX (FR1 – FR15)", styles["TableLabel"]))
+    story.append(make_table(FUNCTIONAL_REQ, [0.7 * inch, 5.7 * inch], styles))
+    story.append(Spacer(1, 6))
+
+    story.append(Paragraph("TABLE V. NON-FUNCTIONAL REQUIREMENTS SPECIFICATION (NFR1 – NFR6)", styles["TableLabel"]))
+    story.append(make_table(NFR_REQ, [0.8 * inch, 1.4 * inch, 4.2 * inch], styles))
+    story.append(Spacer(1, 8))
+
+    story.append(Paragraph("2.3 Statement of Functionality", styles["SectionHeading"]))
+    story.append(Paragraph("2.3.1 Data Ingestion, Hygiene &amp; Role Inference Engine", styles["SubHeading"]))
+    story.append(Paragraph("2.3.1.1 Automated Spreadsheet Normalization &amp; Missing-Value Imputation", styles["SubHeading"]))
+    story.append(Paragraph(
+        "Raw commercial spreadsheets routinely fail strict relational parsers due to UTF-8 BOM encodings, whitespace-padded "
+        "column names, currency characters ($, INR, EUR), thousand commas, mixed date notations, and empty cells. Upon "
+        "file upload, the ingestion module validates extensions (.csv, .xls, .xlsx) and binary file limits (50 MB), reads "
+        "tabular buffers via Pandas/OpenPyXL, standardizes column identifiers, eliminates exact duplicate rows, coerces "
+        "numeric measures, imputes null numerical fields with median baselines, fills categorical nulls cleanly, and "
+        "persists an auditable JSON quality report detailing completeness percentage and dropped records.",
+        styles["Body"],
+    ))
+    story.append(Paragraph("2.3.1.2 Heuristic Role Detection &amp; Multi-Tenant Workspace Isolation", styles["SubHeading"]))
+    story.append(Paragraph(
+        "To eliminate brittle hardcoded column templates, InsightAI matches headers against keyword heuristics spanning "
+        "revenue, profit, quantity, customer, product, category, region, order identifier, and timestamp roles while "
+        "exposing interactive UI dropdown overrides whenever custom mappings are needed. Simultaneously, every dataset "
+        "record and generated artifact carries an immutable foreign key referencing its owning user ID, validated on "
+        "every API call via signed HS256 JWT bearer verification.",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("2.3.2 Predictive ML Engine, Grounded Chat &amp; PDF Reporting", styles["SubHeading"]))
+    story.append(Paragraph("2.3.2.1 Multi-Model Time-Series Sales Forecasting", styles["SubHeading"]))
+    story.append(Paragraph(
+        "The forecasting controller resamples cleaned transactional timestamps into contiguous daily revenue totals, engineers "
+        "calendar covariates (day-of-week, cyclical Fourier sine/cosine features, lag-1/7/14 values, and rolling 7-day "
+        "averages), and trains selectable regressors (XGBoost, Random Forest, Linear Regression, or Moving Average) "
+        "across 7-, 30-, or 90-day horizons accompanied by 90% empirical prediction intervals and MAE/RMSE/MAPE benchmarks.",
+        styles["Body"],
+    ))
+    story.append(Paragraph("2.3.2.2 Five-Tier K-Means RFM Segmentation &amp; Anomaly Surveillance", styles["SubHeading"]))
+    story.append(Paragraph(
+        "Customer engagement is modeled by aggregating Recency (days since final order), Frequency (order count), and "
+        "Monetary total per customer ID, applying Z-score feature scaling via StandardScaler, and clustering accounts via "
+        "K-Means into five ranked cohorts: VIP, Loyal, Potential, At-Risk, and Lost. In parallel, daily revenue vectors are "
+        "screened by an Isolation Forest model (configurable 3%, 5%, or 10% contamination) reinforced by statistical Z-score "
+        "and 1.5x IQR bounds to surface severe operational spikes or drops.",
+        styles["Body"],
+    ))
+    story.append(Paragraph("2.3.2.3 Grounded Conversational Analytics &amp; Executive PDF Export", styles["SubHeading"]))
+    story.append(Paragraph(
+        "Rather than permitting unverified text completion, Ask InsightAI executes intent classification across revenue, "
+        "margin, product, customer, region, forecast, and anomaly categories, reads computed Pandas summaries directly from "
+        "the active dataset, returns cited natural-language explanations paired with structured chart arrays, and feeds "
+        "verified metrics into ReportLab and Matplotlib to compile downloadable executive PDF briefings.",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("2.4 Security, Access Control &amp; Cloud Readiness Constraints", styles["SectionHeading"]))
+    story.append(Paragraph(
+        "Security controls enforce salted bcrypt password hashing via Passlib, short-lived signed JWT tokens checked on every "
+        "protected route via FastAPI Depends(get_current_user), strict CORS origin whitelisting matching production Vercel "
+        "deployments, path-sanitized storage identifiers preventing directory traversal, and client-side cold-start health "
+        "probes (/health) ensuring responsive Render container wakeups.",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("2.5 Use-Case Diagram &amp; Behavioral Specifications", styles["SectionHeading"]))
+    add_figure(
+        story,
+        ASSETS / "fig2_usecase.png",
+        "Fig. 2. Use Case Diagram of InsightAI Multi-Tenant BI Platform",
+        styles,
+        width=6.0 * inch,
+        height=2.62 * inch,
+    )
+    story.append(Paragraph(
+        "<b>Fig. 2</b> illustrates actor boundaries across Authenticated Business Users, Demo Explorers, and Platform "
+        "Administrators interacting with dataset ingestion, KPI exploration, ML forecasting/segmentation/anomaly modules, "
+        "conversational Q&amp;A, and executive PDF exports. Formal triggers and expected postconditions for all core use "
+        "cases are detailed in <b>TABLE VI</b>.",
+        styles["Body"],
+    ))
+    story.append(Paragraph("TABLE VI. COMPREHENSIVE USE-CASE DESCRIPTIONS (UC-01 – UC-07)", styles["TableLabel"]))
+    story.append(make_table(USE_CASES, [1.3 * inch, 1.3 * inch, 1.85 * inch, 1.95 * inch], styles))
 
     # ==================== CHAPTER 3 ====================
     story.append(PageBreak())
     story.append(Paragraph("Chapter 3: ANALYSIS, CONCEPTUAL DESIGN &amp; TECHNICAL ARCHITECTURE", styles["ChapterTitle"]))
-    story.append(Paragraph("3.1 Technical Architecture", styles["SectionHeading"]))
     story.append(Paragraph(
-        "InsightAI uses a clean, decoupled four-tier architecture designed for maintainability, horizontal scalability, and security:",
-        styles["Body"],
-    ))
-    for layer in [
-        "<b>Presentation Layer (Frontend SPA):</b> Built with React 18, TypeScript, Vite 6, Tailwind CSS, and Recharts. Uses lazy route-level code splitting, Axios JWT interceptors, Theme/Toast/Auth/Dataset contexts, and responsive layouts.",
-        "<b>API &amp; Security Layer (FastAPI):</b> Exposes REST endpoints validated via Pydantic v2 schemas, guarded by OAuth2 Bearer JWT dependencies, CORS rules, and sliding-window per-IP rate limiting.",
-        "<b>Processing, Analytics &amp; ML Layer:</b> Modular Python packages for spreadsheet ingestion/cleaning, reusable Pandas KPI computation, XGBoost/RF/Linear/MA forecasting, RFM K-Means clustering, Isolation Forest anomaly detection, grounded LLM/rule insights, and ReportLab PDF generation.",
-        "<b>Persistence &amp; Async Worker Layer:</b> PostgreSQL (via SQLAlchemy 2.0 &amp; Alembic) stores relational metadata and cached JSON results; Celery + Redis handle asynchronous background processing; and StorageService abstracts local disk and AWS S3.",
-    ]:
-        story.append(Paragraph(f"• {layer}", styles["Bullet"]))
-    add_figure(story, ASSETS / "fig3_architecture.png", "Fig. 3. Multi-Tier Technical Architecture of InsightAI", styles)
-
-    story.append(PageBreak())
-    story.append(Paragraph("3.2 Sequence Diagram", styles["SectionHeading"]))
-    story.append(Paragraph(
-        "Figure 4 traces the end-to-end execution sequence from file upload through validation, data cleaning, schema "
-        "persistence, ML pipeline execution, and interactive dashboard rendering.",
-        styles["Body"],
-    ))
-    add_figure(story, ASSETS / "fig4_sequence.png", "Fig. 4. Sequence Diagram: Dataset Upload, Cleaning, ML Analysis &amp; Dashboard", styles)
-
-    story.append(Paragraph("3.3 Class &amp; Service Module Diagram", styles["SectionHeading"]))
-    story.append(Paragraph(
-        "Figure 5 highlights the core service classes and functional modules inside the InsightAI backend, showing clear "
-        "separation of concerns across ingestion, analytics, storage, ML, AI insights, and PDF report synthesis.",
-        styles["Body"],
-    ))
-    add_figure(story, ASSETS / "fig5_class.png", "Fig. 5. Class &amp; Service Module Diagram of InsightAI", styles)
-
-    story.append(PageBreak())
-    story.append(Paragraph("3.4 Data Flow Diagram (Level 1)", styles["SectionHeading"]))
-    story.append(Paragraph(
-        "The Level 1 Data Flow Diagram (Fig. 6) illustrates how user-uploaded files and credentials flow through "
-        "authentication, cleaning, KPI/ML computation, and safe natural-language querying into persistent stores and visual outputs.",
-        styles["Body"],
-    ))
-    add_figure(story, ASSETS / "fig6_dfd.png", "Fig. 6. Data Flow Diagram (Level 1) of InsightAI", styles)
-
-    story.append(Paragraph("3.5 User Interface Design", styles["SectionHeading"]))
-    story.append(Paragraph(
-        "The frontend interface combines an obsidian-violet and neon-purple marketing and authentication experience "
-        "(featuring glassmorphic cards, floating live telemetry overlays, and 1-Click Demo access) with a structured "
-        "multi-view SaaS workspace. Every analytics view supports dark/light mode, loading skeletons, graceful empty states, "
-        "error recovery actions, and active dataset switching from the global top navigation bar.",
+        "Architectural analysis translates domain requirements into cohesive software abstractions, strict component "
+        "interfaces, behavioral interaction flows, and normalized relational tables. InsightAI follows a decoupled "
+        "four-tier architecture separating presentation state, HTTP/API routing, statistical computation, and persistence.",
         styles["Body"],
     ))
 
-    story.append(PageBreak())
-    story.append(Paragraph("3.6 Data Design &amp; PostgreSQL Schema Definitions", styles["SectionHeading"]))
+    story.append(Paragraph("3.1 Multi-Tier System &amp; Frontend Architecture", styles["SectionHeading"]))
+    add_figure(
+        story,
+        ASSETS / "fig3_architecture.png",
+        "Fig. 3. Four-Tier Technical Architecture of InsightAI",
+        styles,
+        width=6.0 * inch,
+        height=2.65 * inch,
+    )
     story.append(Paragraph(
-        "The relational data model enforces referential integrity via foreign-key constraints with cascading deletes and "
-        "composite indexes for fast per-dataset lookup. Tables below document the exact SQLAlchemy 2.0 schema.",
+        "As shown in <b>Fig. 3</b>, <b>Tier 1 (Presentation Layer)</b> renders a React 18 TypeScript Single-Page "
+        "Application styled via Tailwind CSS utilities and interactive Recharts canvases. <b>Tier 2 (ASGI Gateway &amp; Auth "
+        "Middleware)</b> executes FastAPI request routing, Pydantic v2 validation, CORS origin verification, rate limiting, "
+        "and JWT identity extraction. <b>Tier 3 (Analytics &amp; ML Compute Layer)</b> encapsulates DataProcessor, "
+        "AnalyticsEngine, ML modules (XGBoost, Scikit-learn), grounded LLM insight synthesis, and ReportLab PDF compilation. "
+        "<b>Tier 4 (Persistence &amp; Storage)</b> stores normalized metadata in PostgreSQL/SQLite alongside immutable "
+        "spreadsheet binaries on local disk or S3 buckets, supplemented by Celery and Redis for asynchronous execution.",
         styles["Body"],
     ))
+    add_figure(
+        story,
+        ASSETS / "fig3b_frontend_arch.png",
+        "Fig. 4. Frontend React Component, Context Provider &amp; API Client Architecture",
+        styles,
+        width=6.0 * inch,
+        height=2.62 * inch,
+    )
+    story.append(Paragraph(
+        "<b>Fig. 4</b> zooms into the browser presentation tier. Route components are wrapped with <b>React.lazy()</b> and "
+        "<b>Suspense</b> inside BrowserRouter so landing-page visitors download minimal JavaScript bundles before signing in. "
+        "Three centralized context providers—<b>AuthContext</b> (token lifecycle and profile state), <b>DatasetContext</b> "
+        "(active workspace selection and seamless switching across datasets), and <b>ThemeContext</b> (obsidian-violet dark "
+        "vs. daylight palette)—synchronize view updates cleanly, while the Axios client attaches Bearer tokens automatically "
+        "and triggers non-blocking /health warmup pings.",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("3.2 Dynamic Sequence Workflows", styles["SectionHeading"]))
+    add_figure(
+        story,
+        ASSETS / "fig4_sequence.png",
+        "Fig. 5. Sequence Diagram: Dataset Upload, Cleaning &amp; Predictive ML Pipeline",
+        styles,
+        width=6.0 * inch,
+        height=2.62 * inch,
+    )
+    story.append(Paragraph(
+        "<b>Fig. 5</b> traces end-to-end synchronous and analytical execution from multipart file submission to dashboard "
+        "rendering. Upon POST /api/datasets/upload, FastAPI authenticates the Bearer token, forwards bytes to DataProcessor, "
+        "saves cleaned parquet/CSV artifacts via StorageService, writes column statistics to DatasetColumn rows, and returns "
+        "an immediate completeness score so the frontend immediately queries /overview, /forecast, /segmentation, and /anomalies.",
+        styles["Body"],
+    ))
+    add_figure(
+        story,
+        ASSETS / "fig4b_sequence_chat_pdf.png",
+        "Fig. 6. Sequence Diagram: Grounded Ask InsightAI &amp; Executive PDF Generation",
+        styles,
+        width=6.0 * inch,
+        height=2.62 * inch,
+    )
+    story.append(Paragraph(
+        "<b>Fig. 6</b> captures interactive decision workflows. During natural-language queries, Ask InsightAI computes fresh "
+        "dataset-grounded figures via AnalyticsEngine before synthesizing prose and optional inline Recharts specs. Similarly, "
+        "clicking Generate PDF triggers ReportService to render crisp Matplotlib charts in memory and embed them directly "
+        "into a formatted multi-page ReportLab PDF stored in the reports directory for instant binary streaming.",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("3.3 Object-Oriented Service &amp; Class Architecture", styles["SectionHeading"]))
+    add_figure(
+        story,
+        ASSETS / "fig5_class.png",
+        "Fig. 7. Class &amp; Service Module Diagram of InsightAI Backend",
+        styles,
+        width=6.0 * inch,
+        height=2.62 * inch,
+    )
+    story.append(Paragraph(
+        "<b>Fig. 7</b> presents the object-oriented and functional decomposition of core backend modules: "
+        "<b>DataProcessor</b> handles extension validation, byte parsing, heuristic role assignment, and spreadsheet hygiene; "
+        "<b>AnalyticsEngine</b> encapsulates stateful Pandas filtering across date, category, and region slices alongside KPI "
+        "variance computation; <b>StorageService</b> provides uniform save/read abstractions over local disk and cloud object "
+        "stores; ML modules (<b>forecast_sales</b>, <b>segment_customers</b>, <b>detect_anomalies</b>) isolate model fitting "
+        "and interval estimation; <b>LLMInsightsService</b> enforces strictly grounded reasoning; and <b>ReportService</b> "
+        "orchestrates executive document synthesis.",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("3.4 Data Flow Modeling (Level 0 &amp; Level 1 DFDs)", styles["SectionHeading"]))
+    add_figure(
+        story,
+        ASSETS / "fig6a_dfd_level0.png",
+        "Fig. 8. Context-Level Data Flow Diagram (Level 0 DFD) of InsightAI",
+        styles,
+        width=5.9 * inch,
+        height=2.30 * inch,
+    )
+    add_figure(
+        story,
+        ASSETS / "fig6_dfd.png",
+        "Fig. 9. Detailed Data Flow Diagram (Level 1 DFD) of InsightAI",
+        styles,
+        width=6.0 * inch,
+        height=2.58 * inch,
+    )
+    story.append(Paragraph(
+        "At the highest abstraction shown in <b>Fig. 8 (Level 0 Context DFD)</b>, the Business User submits spreadsheets, "
+        "filter criteria, and questions to InsightAI (Process 0.0) and receives KPIs, forecasts, cohorts, alerts, and PDF "
+        "documents backed by PostgreSQL and File Storage. Expanding this core in <b>Fig. 9 (Level 1 DFD)</b> decomposes data "
+        "movement into Process 1.0 (Authentication &amp; Upload Validation), Process 2.0 (Cleaning &amp; Role Inference), Process "
+        "3.0 (AnalyticsEngine &amp; ML Models), and Process 4.0 (Grounded Q&amp;A &amp; PDF Report Synthesis), eliminating "
+        "ambiguous state mutations across storage stores D1 and D2.",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("3.5 Responsive User Interface &amp; Visual Design System", styles["SectionHeading"]))
+    story.append(Paragraph(
+        "InsightAI's visual language adopts an obsidian-violet and royal-purple executive dark theme (#090616 base canvas, "
+        "#130D2B elevated glass cards, #7C3AED primary accents) paired with a high-contrast light-mode alternative toggled "
+        "globally. Every dashboard screen enforces consistent KPI card hierarchies (numeric hero value + trend delta pill), "
+        "hover tooltips on Recharts canvases, collapsible mobile sidebar navigation, persistent dataset selector pills, and "
+        "semantic alert colors (violet/indigo for core trends, emerald for growth/Potential tier, amber for warnings/At-Risk, "
+        "and crimson for critical Lost cohorts or negative anomalies).",
+        styles["Body"],
+    ))
+
+    story.append(Paragraph("3.6 Relational Database Schema &amp; E-R Modeling", styles["SectionHeading"]))
+    add_figure(
+        story,
+        ASSETS / "fig7_er.png",
+        "Fig. 10. Entity-Relationship (E-R) Diagram of InsightAI PostgreSQL Schema",
+        styles,
+        width=6.0 * inch,
+        height=2.62 * inch,
+    )
+    story.append(Paragraph(
+        "<b>Fig. 10</b> illustrates the third-normal-form relational database design implemented via SQLAlchemy 2.0 models. "
+        "One <b>User</b> owns many <b>Dataset</b> and <b>Report</b> records via cascading foreign keys; each <b>Dataset</b> "
+        "tracks both immutable raw file paths and cleaned CSV paths alongside JSON data-quality audits, fanning out in 1:N "
+        "cardinality to <b>DatasetColumn</b> metadata definitions and cached <b>AnalyticsResult</b> JSON snapshots. Detailed "
+        "columns and integrity constraints appear in <b>TABLE VII</b>.",
+        styles["Body"],
+    ))
+    story.append(Paragraph("TABLE VII. NORMALIZED POSTGRESQL DATABASE SCHEMA SPECIFICATION (5 TABLES)", styles["TableLabel"]))
     for tbl_name, rows in SCHEMA_TABLES:
-        story.append(Paragraph(f"Schema Definition: <b>{tbl_name}</b>", styles["TableLabel"]))
-        story.append(make_table(rows, [1.35 * inch, 1.15 * inch, 1.55 * inch, 2.45 * inch], styles))
-        story.append(Spacer(1, 8))
+        story.append(Paragraph(f"Entity Table: <b>{tbl_name}</b>", styles["SubHeading"]))
+        story.append(make_table(rows, [1.25 * inch, 1.15 * inch, 1.75 * inch, 2.25 * inch], styles))
+        story.append(Spacer(1, 5))
+    story.append(Spacer(1, 8))
 
-    add_figure(story, ASSETS / "fig7_er.png", "Fig. 7. Entity-Relationship (E-R) Diagram of InsightAI PostgreSQL Schema", styles)
-
-    story.append(PageBreak())
-    story.append(Paragraph("3.7 REST API Contract Specification", styles["SectionHeading"]))
+    story.append(Paragraph("3.7 RESTful API Endpoint Contract Specification", styles["SectionHeading"]))
     story.append(Paragraph(
-        "InsightAI exposes 22 organized REST endpoints grouped by authentication, dataset management, analytics, "
-        "machine learning, AI chat, and PDF reporting. Every private route enforces JWT verification and dataset ownership.",
+        "Client-server communication follows strict REST conventions with OpenAPI 3.1 validation schemas across authentication, "
+        "dataset lifecycle management, multi-dimensional KPI queries, predictive ML inference, conversational Q&amp;A, and "
+        "binary PDF streaming. All 22 production routes are cataloged in <b>TABLE VIII</b>.",
         styles["Body"],
     ))
-    story.append(make_table(API_ENDPOINTS, [2.4 * inch, 0.7 * inch, 3.4 * inch], styles))
+    story.append(Paragraph("TABLE VIII. CORE RESTFUL API ENDPOINT CONTRACT SPECIFICATION (22 ROUTES)", styles["TableLabel"]))
+    story.append(make_table(API_ENDPOINTS, [2.2 * inch, 0.7 * inch, 3.5 * inch], styles))

@@ -221,12 +221,186 @@ def make_fig7_er():
     plt.close(fig)
 
 
+
+
+def make_fig3b_frontend_arch():
+    fig, ax = plt.subplots(figsize=(8.2, 4.3), dpi=200)
+    ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
+
+    _box(ax, 0.04, 0.72, 0.92, 0.19,
+         "React 18 SPA Shell + BrowserRouter + React.lazy() Route Code-Splitting\n"
+         "AuthGuard | Sidebar Navigation | DatasetContext Selector | Theme Toggle (Obsidian Dark / Daylight)",
+         fc="#F5F3FF", ec="#6D28D9", fs=8.5)
+
+    _box(ax, 0.04, 0.44, 0.28, 0.21,
+         "Global Context Providers\n- AuthContext (JWT, Profile)\n- DatasetProvider (Active ID)\n- Theme & Toast Contexts",
+         fc="#EEF2FF", ec="#4338CA", fs=7.8)
+    _box(ax, 0.36, 0.44, 0.28, 0.21,
+         "Feature Pages (9 Modules)\nLanding | Auth | Dashboard | Upload\nForecasting | Segmentation | Anomalies\nAsk InsightAI | Reports | History",
+         fc="#EFF6FF", ec="#1D4ED8", fs=7.8)
+    _box(ax, 0.68, 0.44, 0.28, 0.21,
+         "Visualization & UX Layer\n- Recharts (Line, Bar, Scatter, Pie)\n- KPI Cards & Period Deltas\n- Filter Bar & Cold-Start Warmup",
+         fc="#ECFEFF", ec="#0284C7", fs=7.8)
+
+    _box(ax, 0.14, 0.12, 0.72, 0.22,
+         "Centralized Axios API Client (src/api/client.ts)\n"
+         "Bearer JWT Request Interceptor | 401 Session Redirect | Cold-Start Ping (/health)\n"
+         "Endpoints: /api/auth/* | /api/datasets/* | /api/analytics/* | /api/forecast/* | /api/chat/* | /api/reports/*",
+         fc="#ECFDF5", ec="#059669", fs=8.0)
+
+    _arrow(ax, 0.18, 0.72, 0.18, 0.65)
+    _arrow(ax, 0.50, 0.72, 0.50, 0.65)
+    _arrow(ax, 0.82, 0.72, 0.82, 0.65)
+    _arrow(ax, 0.50, 0.44, 0.50, 0.34, "Typed JSON Promises")
+    _arrow(ax, 0.24, 0.44, 0.32, 0.34, "JWT Header")
+
+    ax.set_title("Frontend React Component, Context & API Client Architecture", fontsize=11, fontweight="bold", color="#0F172A", pad=6)
+    plt.tight_layout()
+    fig.savefig(OUT / "fig3b_frontend_arch.png")
+    plt.close(fig)
+
+
+def make_fig4b_sequence_chat_pdf():
+    fig, ax = plt.subplots(figsize=(8.2, 4.4), dpi=200)
+    ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
+
+    actors = [("Business User", 0.10), ("React UI", 0.30), ("FastAPI Router", 0.52), ("Analytics / LLM", 0.73), ("ReportLab / FS", 0.91)]
+    for name, x in actors:
+        _box(ax, x - 0.08, 0.84, 0.16, 0.10, name, fc="#EEF2FF", ec="#4338CA", fs=8)
+        ax.plot([x, x], [0.10, 0.84], linestyle="--", color="#94A3B8", lw=1.1)
+
+    steps = [
+        (0.75, 0.10, 0.30, "1. Submit natural-language query", "#6D28D9"),
+        (0.67, 0.30, 0.52, "2. POST /api/chat/{id} + JWT", "#4338CA"),
+        (0.59, 0.52, 0.73, "3. Compute grounded Pandas summary", "#0284C7"),
+        (0.51, 0.73, 0.52, "4. Return cited metrics & chart payload", "#059669"),
+        (0.43, 0.52, 0.30, "5. JSON answer + inline visualization", "#4338CA"),
+        (0.32, 0.10, 0.30, "6. Click Generate Executive PDF", "#6D28D9"),
+        (0.24, 0.30, 0.52, "7. POST /api/reports/{id}", "#4338CA"),
+        (0.16, 0.52, 0.91, "8. Render charts + build PDF binary", "#C2410C"),
+    ]
+    for y, x1, x2, label, col in steps:
+        _arrow(ax, x1, y, x2, y, label, color=col, fs=7.3)
+
+    ax.set_title("Sequence Diagram: Grounded Ask InsightAI & Executive PDF Generation", fontsize=11, fontweight="bold", color="#0F172A", pad=6)
+    plt.tight_layout()
+    fig.savefig(OUT / "fig4b_sequence_chat_pdf.png")
+    plt.close(fig)
+
+
+def make_fig6a_dfd_level0():
+    fig, ax = plt.subplots(figsize=(8.2, 3.6), dpi=200)
+    ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
+
+    _box(ax, 0.04, 0.36, 0.20, 0.28, "Business Analyst /\nExecutive User\n(External Entity)", fc="#F5F3FF", ec="#6D28D9", fs=8.5)
+    _box(ax, 0.38, 0.30, 0.24, 0.40, "0.0\nInsightAI\nBusiness Intelligence\n& ML Platform", fc="#EEF2FF", ec="#4338CA", fs=9.5)
+    _box(ax, 0.76, 0.58, 0.20, 0.22, "PostgreSQL\nMetadata & Results", fc="#EFF6FF", ec="#1D4ED8", fs=8)
+    _box(ax, 0.76, 0.20, 0.20, 0.22, "Local / S3 Storage\n& Optional LLM API", fc="#ECFDF5", ec="#059669", fs=8)
+
+    _arrow(ax, 0.24, 0.56, 0.38, 0.56, "CSV/XLSX + Queries", fs=7.5)
+    _arrow(ax, 0.38, 0.42, 0.24, 0.42, "KPIs, ML & PDF", fs=7.5)
+    _arrow(ax, 0.62, 0.56, 0.76, 0.68, "SQL CRUD", fs=7.5)
+    _arrow(ax, 0.62, 0.42, 0.76, 0.31, "Artifacts / Prompts", fs=7.5)
+
+    ax.set_title("Context-Level Data Flow Diagram (Level 0 DFD) of InsightAI", fontsize=11, fontweight="bold", color="#0F172A", pad=6)
+    plt.tight_layout()
+    fig.savefig(OUT / "fig6a_dfd_level0.png")
+    plt.close(fig)
+
+
+def make_fig_ml_pipeline():
+    fig, ax = plt.subplots(figsize=(8.2, 4.4), dpi=200)
+    ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
+
+    _box(ax, 0.03, 0.35, 0.17, 0.30, "Cleaned\nTransactional\nDataFrame", fc="#F5F3FF", ec="#6D28D9", fs=8.5)
+    _box(ax, 0.24, 0.66, 0.24, 0.24, "Track A: Time-Series Prep\nDaily Resample, Lag-1/7/14,\nRolling Mean & Fourier Sin/Cos", fc="#EEF2FF", ec="#4338CA", fs=7.8)
+    _box(ax, 0.24, 0.38, 0.24, 0.22, "Track B: RFM Aggregation\nCustomer Recency, Frequency,\nMonetary + StandardScaler", fc="#EFF6FF", ec="#1D4ED8", fs=7.8)
+    _box(ax, 0.24, 0.10, 0.24, 0.22, "Track C: Outlier Matrix\nDaily Revenue & Order Count\nFeature Vectors", fc="#ECFEFF", ec="#0284C7", fs=7.8)
+
+    _box(ax, 0.53, 0.66, 0.23, 0.24, "XGBoost / Random Forest\nLinear Reg / Moving Avg\n+ 90% Residual Intervals", fc="#EEF2FF", ec="#4338CA", fs=7.8)
+    _box(ax, 0.53, 0.38, 0.23, 0.22, "K-Means Clustering (k=5)\nWeighted Centroid Ranking:\nVIP, Loyal, Potential, At-Risk, Lost", fc="#EFF6FF", ec="#1D4ED8", fs=7.8)
+    _box(ax, 0.53, 0.10, 0.23, 0.22, "Isolation Forest + Z-Score\n+ 1.5x IQR Verification\nSeverity Scoring & Flags", fc="#ECFEFF", ec="#0284C7", fs=7.8)
+
+    _box(ax, 0.80, 0.35, 0.17, 0.30, "AnalyticsResult\nJSON Cache &\nInteractive UI", fc="#ECFDF5", ec="#059669", fs=8.5)
+
+    for y in [0.78, 0.49, 0.21]:
+        _arrow(ax, 0.20, 0.50, 0.24, y)
+        _arrow(ax, 0.48, y, 0.53, y)
+        _arrow(ax, 0.76, y, 0.80, 0.50)
+
+    ax.set_title("Machine Learning Feature Engineering & Inference Pipeline", fontsize=11, fontweight="bold", color="#0F172A", pad=6)
+    plt.tight_layout()
+    fig.savefig(OUT / "fig_ml_pipeline.png")
+    plt.close(fig)
+
+
+def make_fig_ci_deploy():
+    fig, ax = plt.subplots(figsize=(8.2, 4.1), dpi=200)
+    ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
+
+    _box(ax, 0.04, 0.55, 0.22, 0.28, "GitHub Repository\nhiral1609/InsightAI\nBranch: main", fc="#F5F3FF", ec="#6D28D9", fs=8.2)
+    _box(ax, 0.04, 0.16, 0.22, 0.28, "GitHub Actions CI\n- Backend Pytest + Ruff\n- Frontend Vitest + TSC", fc="#EEF2FF", ec="#4338CA", fs=8.0)
+
+    _box(ax, 0.37, 0.58, 0.26, 0.26, "Vercel Global Edge CDN\ninsight-ai-opal-five.vercel.app\nVite React SPA + vercel.json", fc="#EFF6FF", ec="#1D4ED8", fs=8.0)
+    _box(ax, 0.37, 0.16, 0.26, 0.26, "Render Cloud Container\ninsightai-backend-xcbq.onrender.com\nDocker + Uvicorn + FastAPI", fc="#ECFEFF", ec="#0284C7", fs=8.0)
+
+    _box(ax, 0.73, 0.58, 0.23, 0.26, "Cloud / Managed DB\nPostgreSQL 16 (SSL)\nSQLite Fallback (Dev)", fc="#ECFDF5", ec="#059669", fs=8.0)
+    _box(ax, 0.73, 0.16, 0.23, 0.26, "Storage & Background\nLocal / AWS S3 Artifacts\nRedis + Celery Worker", fc="#FFF7ED", ec="#C2410C", fs=8.0)
+
+    _arrow(ax, 0.15, 0.55, 0.15, 0.44, "Trigger")
+    _arrow(ax, 0.26, 0.70, 0.37, 0.70, "Auto Deploy")
+    _arrow(ax, 0.26, 0.29, 0.37, 0.29, "Docker Build")
+    _arrow(ax, 0.50, 0.58, 0.50, 0.42, "HTTPS / CORS")
+    _arrow(ax, 0.63, 0.34, 0.73, 0.68, "ORM")
+    _arrow(ax, 0.63, 0.26, 0.73, 0.26, "I/O")
+
+    ax.set_title("DevOps CI/CD & Production Cloud Deployment Topology", fontsize=11, fontweight="bold", color="#0F172A", pad=6)
+    plt.tight_layout()
+    fig.savefig(OUT / "fig_ci_deploy.png")
+    plt.close(fig)
+
+
+def make_fig_rfm_results():
+    segments = ["VIP\nCustomers", "Loyal\nCustomers", "Potential\nCustomers", "At-Risk\nCustomers", "Lost\nCustomers"]
+    revenues_k = [1027.88, 610.80, 290.35, 211.08, 207.85]
+    counts = [10, 18, 8, 18, 11]
+    palette = ["#6D28D9", "#2563EB", "#10B981", "#F59E0B", "#EF4444"]
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(8.4, 3.6), dpi=200)
+    bars1 = ax1.bar(segments, revenues_k, color=palette, width=0.58, edgecolor="#1E293B", linewidth=0.6)
+    ax1.set_title("Revenue Contribution by RFM Cohort", fontsize=10, fontweight="bold", color="#0F172A")
+    ax1.set_ylabel("Total Revenue ($ Thousands)", fontsize=8.5)
+    ax1.tick_params(axis="x", labelsize=7.5)
+    ax1.grid(axis="y", linestyle="--", alpha=0.4)
+    for b, val in zip(bars1, revenues_k):
+        ax1.text(b.get_x() + b.get_width() / 2, val + 22, f"${val:,.0f}K", ha="center", va="bottom", fontsize=7.5, fontweight="bold")
+    ax1.set_ylim(0, 1180)
+
+    bars2 = ax2.bar(segments, counts, color=palette, width=0.58, edgecolor="#1E293B", linewidth=0.6)
+    ax2.set_title("Customer Count Distribution (N = 65)", fontsize=10, fontweight="bold", color="#0F172A")
+    ax2.set_ylabel("Number of Customers", fontsize=8.5)
+    ax2.tick_params(axis="x", labelsize=7.5)
+    ax2.grid(axis="y", linestyle="--", alpha=0.4)
+    for b, val in zip(bars2, counts):
+        ax2.text(b.get_x() + b.get_width() / 2, val + 0.4, f"{val}", ha="center", va="bottom", fontsize=7.5, fontweight="bold")
+    ax2.set_ylim(0, 22)
+
+    plt.tight_layout()
+    fig.savefig(OUT / "fig_rfm_results.png")
+    plt.close(fig)
+
 if __name__ == "__main__":
     make_fig1_block()
     make_fig2_usecase()
     make_fig3_architecture()
+    make_fig3b_frontend_arch()
     make_fig4_sequence()
+    make_fig4b_sequence_chat_pdf()
     make_fig5_class()
+    make_fig6a_dfd_level0()
     make_fig6_dfd()
     make_fig7_er()
-    print("Generated all 7 diagrams in", OUT)
+    make_fig_ml_pipeline()
+    make_fig_ci_deploy()
+    make_fig_rfm_results()
+    print("Generated all 13 architecture/ML diagrams in", OUT)
