@@ -654,5 +654,5 @@ def append_part2(story, styles, make_table):
         "frontend, machine learning, automated QA, cloud deployment, and project documentation as recorded in <b>TABLE XIX</b>.",
         styles["Body"],
     ))
-    story.append(Paragraph("TABLE XIX. VERIFIED GITHUB COMMIT &amp; VERSION HISTORY (hiral1609/InsightAI)", styles["TableLabel"]))
+    story.append(Paragraph("TABLE XIX. VERIFIED GITHUB COMMIT &amp; VERSION HISTORY (TEAM COMMIT TRAIL)", styles["TableLabel"]))
     story.append(make_table(GIT_HISTORY, [0.85 * inch, 0.95 * inch, 1.35 * inch, 3.25 * inch], styles, pad_y=8.2))
