@@ -10,7 +10,9 @@ from reportlab.platypus import (
 from reportlab.platypus.tableofcontents import TableOfContents
 
 from report_data import ABBREVIATIONS
-from report_sections import append_body_chapters
+from report_ch1 import append_ch1
+from report_ch2_3 import append_ch2_3
+from report_sections_p2 import append_part2
 
 ROOT = Path(__file__).resolve().parent
 OUT_PDF = ROOT / "InsightAI_Project_Report.pdf"
@@ -48,8 +50,8 @@ def _draw_cover(canvas, doc):
 
 def _draw_front_page(canvas, doc):
     canvas.saveState()
-    canvas.setFont("Times-Roman", 10)
-    canvas.drawRightString(A4[0] - 0.85 * inch, 0.55 * inch, to_roman(doc.page))
+    canvas.setFont("Times-Roman", 10.5)
+    canvas.drawRightString(A4[0] - 0.9 * inch, 0.55 * inch, to_roman(doc.page))
     canvas.restoreState()
 
 
@@ -57,32 +59,32 @@ def _draw_body_page(canvas, doc):
     canvas.saveState()
     canvas.setFont("Times-Roman", 9.5)
     canvas.setFillColor(colors.HexColor("#475569"))
-    canvas.drawString(0.85 * inch, A4[1] - 0.55 * inch, "InsightAI – AI-Powered Business Intelligence Platform")
-    canvas.line(0.85 * inch, A4[1] - 0.62 * inch, A4[0] - 0.85 * inch, A4[1] - 0.62 * inch)
+    canvas.drawString(0.9 * inch, A4[1] - 0.55 * inch, "InsightAI – AI-Powered Business Intelligence Platform")
+    canvas.line(0.9 * inch, A4[1] - 0.62 * inch, A4[0] - 0.9 * inch, A4[1] - 0.62 * inch)
     canvas.setFillColor(colors.black)
-    canvas.setFont("Times-Roman", 10)
-    canvas.drawRightString(A4[0] - 0.85 * inch, 0.55 * inch, f"Page {doc.page}")
+    canvas.setFont("Times-Roman", 10.5)
+    canvas.drawRightString(A4[0] - 0.9 * inch, 0.55 * inch, f"Page {doc.page}")
     canvas.restoreState()
 
 
 def build_styles():
     base = getSampleStyleSheet()
     return {
-        "CoverTitle": ParagraphStyle("CoverTitle", parent=base["Normal"], fontName="Times-Bold", fontSize=20, leading=26, alignment=TA_CENTER, spaceAfter=10),
-        "CoverSub": ParagraphStyle("CoverSub", parent=base["Normal"], fontName="Times-Roman", fontSize=12, leading=18, alignment=TA_CENTER, spaceAfter=6),
-        "CoverBold": ParagraphStyle("CoverBold", parent=base["Normal"], fontName="Times-Bold", fontSize=12, leading=17, alignment=TA_CENTER, spaceAfter=6),
-        "FrontHeading": ParagraphStyle("FrontHeading", parent=base["Heading1"], fontName="Times-Bold", fontSize=16, leading=22, alignment=TA_CENTER, spaceBefore=6, spaceAfter=14),
-        "ChapterTitle": ParagraphStyle("ChapterTitle", parent=base["Heading1"], fontName="Times-Bold", fontSize=15.5, leading=21, alignment=TA_LEFT, spaceBefore=4, spaceAfter=12, textColor=colors.HexColor("#1E1B4B")),
-        "SectionHeading": ParagraphStyle("SectionHeading", parent=base["Heading2"], fontName="Times-Bold", fontSize=12.5, leading=17, spaceBefore=10, spaceAfter=6, textColor=colors.HexColor("#1E293B")),
-        "SubHeading": ParagraphStyle("SubHeading", parent=base["Heading3"], fontName="Times-Bold", fontSize=11, leading=15, spaceBefore=8, spaceAfter=4),
-        "Body": ParagraphStyle("Body", parent=base["Normal"], fontName="Times-Roman", fontSize=11, leading=16.5, alignment=TA_JUSTIFY, spaceAfter=7),
-        "Bullet": ParagraphStyle("Bullet", parent=base["Normal"], fontName="Times-Roman", fontSize=10.8, leading=15.5, leftIndent=18, firstLineIndent=-10, spaceAfter=5, alignment=TA_JUSTIFY),
-        "Caption": ParagraphStyle("Caption", parent=base["Normal"], fontName="Times-Bold", fontSize=10, leading=14, alignment=TA_CENTER, spaceBefore=4, spaceAfter=10),
-        "TableLabel": ParagraphStyle("TableLabel", parent=base["Normal"], fontName="Times-Bold", fontSize=10.5, leading=14, alignment=TA_LEFT, spaceBefore=8, spaceAfter=5),
-        "RightBlock": ParagraphStyle("RightBlock", parent=base["Normal"], fontName="Times-Roman", fontSize=11, leading=16, alignment=TA_RIGHT),
-        "LeftBlock": ParagraphStyle("LeftBlock", parent=base["Normal"], fontName="Times-Roman", fontSize=11, leading=16, alignment=TA_LEFT),
-        "Cell": ParagraphStyle("Cell", parent=base["Normal"], fontName="Times-Roman", fontSize=9.2, leading=12.5, alignment=TA_LEFT),
-        "CellBold": ParagraphStyle("CellBold", parent=base["Normal"], fontName="Times-Bold", fontSize=9.3, leading=12.5, alignment=TA_LEFT, textColor=colors.white),
+        "CoverTitle": ParagraphStyle("CoverTitle", parent=base["Normal"], fontName="Times-Bold", fontSize=21, leading=28, alignment=TA_CENTER, spaceAfter=12),
+        "CoverSub": ParagraphStyle("CoverSub", parent=base["Normal"], fontName="Times-Roman", fontSize=12.5, leading=19, alignment=TA_CENTER, spaceAfter=8),
+        "CoverBold": ParagraphStyle("CoverBold", parent=base["Normal"], fontName="Times-Bold", fontSize=13, leading=18, alignment=TA_CENTER, spaceAfter=8),
+        "FrontHeading": ParagraphStyle("FrontHeading", parent=base["Heading1"], fontName="Times-Bold", fontSize=17, leading=24, alignment=TA_CENTER, spaceBefore=8, spaceAfter=18),
+        "ChapterTitle": ParagraphStyle("ChapterTitle", parent=base["Heading1"], fontName="Times-Bold", fontSize=16.5, leading=23, alignment=TA_LEFT, spaceBefore=6, spaceAfter=14, textColor=colors.HexColor("#1E1B4B")),
+        "SectionHeading": ParagraphStyle("SectionHeading", parent=base["Heading2"], fontName="Times-Bold", fontSize=13.5, leading=19, spaceBefore=14, spaceAfter=8, textColor=colors.HexColor("#1E293B")),
+        "SubHeading": ParagraphStyle("SubHeading", parent=base["Heading3"], fontName="Times-Bold", fontSize=12, leading=17, spaceBefore=10, spaceAfter=5),
+        "Body": ParagraphStyle("Body", parent=base["Normal"], fontName="Times-Roman", fontSize=12, leading=19, alignment=TA_JUSTIFY, spaceAfter=10),
+        "Bullet": ParagraphStyle("Bullet", parent=base["Normal"], fontName="Times-Roman", fontSize=11.8, leading=18.5, leftIndent=20, firstLineIndent=-10, spaceAfter=7, alignment=TA_JUSTIFY),
+        "Caption": ParagraphStyle("Caption", parent=base["Normal"], fontName="Times-Bold", fontSize=10.5, leading=15, alignment=TA_CENTER, spaceBefore=5, spaceAfter=14),
+        "TableLabel": ParagraphStyle("TableLabel", parent=base["Normal"], fontName="Times-Bold", fontSize=11, leading=15, alignment=TA_LEFT, spaceBefore=10, spaceAfter=6),
+        "RightBlock": ParagraphStyle("RightBlock", parent=base["Normal"], fontName="Times-Roman", fontSize=12, leading=18, alignment=TA_RIGHT),
+        "LeftBlock": ParagraphStyle("LeftBlock", parent=base["Normal"], fontName="Times-Roman", fontSize=12, leading=18, alignment=TA_LEFT),
+        "Cell": ParagraphStyle("Cell", parent=base["Normal"], fontName="Times-Roman", fontSize=9.8, leading=13.5, alignment=TA_LEFT),
+        "CellBold": ParagraphStyle("CellBold", parent=base["Normal"], fontName="Times-Bold", fontSize=10, leading=13.5, alignment=TA_LEFT, textColor=colors.white),
     }
 
 
@@ -98,10 +100,10 @@ def make_table(rows, col_widths, styles):
         ("GRID", (0, 0), (-1, -1), 0.7, colors.HexColor("#475569")),
         ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#F8FAFC")]),
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("LEFTPADDING", (0, 0), (-1, -1), 6),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 6),
-        ("TOPPADDING", (0, 0), (-1, -1), 5),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
+        ("LEFTPADDING", (0, 0), (-1, -1), 7),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 7),
+        ("TOPPADDING", (0, 0), (-1, -1), 7),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 7),
     ]))
     return tbl
 
@@ -111,10 +113,10 @@ def build_report():
     doc = InsightReportDoc(
         str(OUT_PDF),
         pagesize=A4,
-        leftMargin=0.85 * inch,
-        rightMargin=0.85 * inch,
-        topMargin=0.85 * inch,
-        bottomMargin=0.80 * inch,
+        leftMargin=0.9 * inch,
+        rightMargin=0.9 * inch,
+        topMargin=0.9 * inch,
+        bottomMargin=0.85 * inch,
     )
     frame = Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id="main")
     doc.addPageTemplates([
@@ -149,11 +151,11 @@ def build_report():
                 styles["RightBlock"],
             ),
         ]],
-        colWidths=[3.1 * inch, 3.4 * inch],
+        colWidths=[3.1 * inch, 3.3 * inch],
     )
     meta_tbl.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP")]))
     story.append(meta_tbl)
-    story.append(Spacer(1, 0.75 * inch))
+    story.append(Spacer(1, 0.7 * inch))
     story.append(Paragraph(
         "<b>DEPARTMENT OF INFORMATION TECHNOLOGY</b><br/>"
         "<b>ACROPOLIS INSTITUTE OF TECHNOLOGY &amp; RESEARCH,</b><br/>"
@@ -175,7 +177,7 @@ def build_report():
         "the award of any other degree.",
         styles["Body"],
     ))
-    story.append(Spacer(1, 0.4 * inch))
+    story.append(Spacer(1, 0.45 * inch))
     story.append(Paragraph("Hiral Shah (0827IT231056)<br/>Arham Mehta (0827IT231031)<br/>Divyanshu Patil (0827IT231044)<br/>Hariom Patidar (0827IT231049)", styles["RightBlock"]))
     story.append(Spacer(1, 0.8 * inch))
     story.append(Paragraph("Prof./Dr. [Supervisor Name]<br/><b>Supervisor</b>", styles["RightBlock"]))
@@ -216,7 +218,7 @@ def build_report():
             Paragraph("<b>Internal Examiner</b><br/><br/>Name: ............................<br/>Date: ..../..../........", styles["LeftBlock"]),
             Paragraph("<b>External Examiner</b><br/><br/>Name: ............................<br/>Date: ..../..../........", styles["LeftBlock"]),
         ]],
-        colWidths=[3.2 * inch, 3.2 * inch],
+        colWidths=[3.1 * inch, 3.1 * inch],
     ))
 
     story.append(PageBreak())
@@ -244,8 +246,8 @@ def build_report():
     story.append(Paragraph("Table of Contents", styles["FrontHeading"]))
     toc = TableOfContents()
     toc.levelStyles = [
-        ParagraphStyle(fontName="Times-Bold", fontSize=10.5, name="TOCHeading1", leftIndent=0, firstLineIndent=0, spaceBefore=4, leading=14),
-        ParagraphStyle(fontName="Times-Roman", fontSize=10, name="TOCHeading2", leftIndent=18, firstLineIndent=0, spaceBefore=2, leading=13),
+        ParagraphStyle(fontName="Times-Bold", fontSize=11, name="TOCHeading1", leftIndent=0, firstLineIndent=0, spaceBefore=5, leading=15),
+        ParagraphStyle(fontName="Times-Roman", fontSize=10.5, name="TOCHeading2", leftIndent=18, firstLineIndent=0, spaceBefore=2, leading=14),
     ]
     story.append(toc)
 
@@ -263,29 +265,37 @@ def build_report():
         "Fig. 9. UI Snapshot: Executive Analytics Dashboard (Chapter 5)",
         "Fig. 10. UI Snapshot: RFM Customer Segmentation View (Chapter 5)",
         "Fig. 11. UI Snapshot: Split-Screen Authentication &amp; Demo Workspace (Chapter 5)",
+        "Fig. 12. 30-Day XGBoost Sales Forecast with 90% Prediction Interval (Chapter 5)",
+        "Fig. 13. Isolation Forest Revenue Anomaly Timeline on Demo Dataset (Chapter 5)",
     ]:
         story.append(Paragraph(f, styles["Body"]))
 
     story.append(PageBreak())
     story.append(Paragraph("List of Tables", styles["FrontHeading"]))
     for t in [
-        "TABLE I. Hardware Requirements (Developer &amp; End User)",
-        "TABLE II. Software Requirements &amp; Technology Stack",
-        "TABLE III. Functional Requirements (FR1 – FR15)",
-        "TABLE IV. Unit Test Cases (UTC-001 – UTC-006)",
-        "TABLE V. Integration Test Cases (ITC-001 – ITC-006)",
-        "TABLE VI. PostgreSQL Database Tables &amp; REST API Summary",
-        "TABLE VII. Project Log Book (Guide Interaction Report)",
-        "TABLE VIII. User Manual &amp; Operational Commands",
-        "TABLE IX. GitHub Commit &amp; Version History",
+        "TABLE I. Comparison of Existing BI Approaches vs. InsightAI",
+        "TABLE II. Hardware Requirements (Developer &amp; End User)",
+        "TABLE III. Software Requirements &amp; Technology Stack",
+        "TABLE IV. Functional Requirements (FR1 – FR15)",
+        "TABLE V. Non-Functional Requirements (NFR1 – NFR6)",
+        "TABLE VI. Use-Case Descriptions",
+        "TABLE VII. Technology Stack &amp; Justification",
+        "TABLE VIII. Unit Test Cases (UTC-001 – UTC-008)",
+        "TABLE IX. Integration Test Cases (ITC-001 – ITC-008)",
+        "TABLE X. Environment &amp; System Configuration Variables",
+        "TABLE XI. Project Log Book (Guide Interaction Report)",
+        "TABLE XII. User Manual Operations",
+        "TABLE XIII. GitHub Commit &amp; Version History",
     ]:
         story.append(Paragraph(t, styles["Body"]))
 
     story.append(PageBreak())
     story.append(Paragraph("Abbreviations", styles["FrontHeading"]))
-    story.append(make_table(ABBREVIATIONS, [1.8 * inch, 4.7 * inch], styles))
+    story.append(make_table(ABBREVIATIONS, [1.8 * inch, 4.6 * inch], styles))
 
-    append_body_chapters(story, styles, make_table, NextPageTemplate)
+    append_ch1(story, styles, make_table, NextPageTemplate)
+    append_ch2_3(story, styles, make_table)
+    append_part2(story, styles, make_table)
     doc.multiBuild(story)
     print("Generated", OUT_PDF)
 

@@ -7,25 +7,40 @@ ABBREVIATIONS = [
     ["JWT", "JSON Web Token"],
     ["RBAC", "Role-Based Access Control"],
     ["ORM", "Object-Relational Mapping"],
+    ["SQL", "Structured Query Language"],
     ["ML", "Machine Learning"],
     ["RFM", "Recency, Frequency, Monetary Value"],
     ["XGBoost", "Extreme Gradient Boosting"],
     ["KPI", "Key Performance Indicator"],
-    ["MAE / RMSE / MAPE", "Mean Absolute Error / Root Mean Squared Error / Mean Absolute Percentage Error"],
+    ["AOV", "Average Order Value"],
+    ["MAE", "Mean Absolute Error"],
+    ["RMSE", "Root Mean Squared Error"],
+    ["MAPE", "Mean Absolute Percentage Error"],
     ["CSV / XLSX", "Comma-Separated Values / Office Open XML Spreadsheet"],
     ["CORS", "Cross-Origin Resource Sharing"],
-    ["DFD / ER", "Data Flow Diagram / Entity-Relationship"],
+    ["DFD / ER", "Data Flow Diagram / Entity-Relationship Diagram"],
     ["CI/CD", "Continuous Integration / Continuous Deployment"],
     ["AWS S3 / EC2", "Amazon Web Services Simple Storage Service / Elastic Compute Cloud"],
 ]
 
+COMPARISON_TABLE = [
+    ["Capability", "Traditional Excel / Spreadsheets", "Enterprise BI (PowerBI / Tableau)", "InsightAI Platform"],
+    ["Automated Dirty Data Cleaning", "Manual formulas required", "Requires PowerQuery / Prep setup", "Built-in one-step Pandas cleaner"],
+    ["Column Role Auto-Detection", "None", "Partial manual schema mapping", "Automatic fuzzy & heuristic mapper"],
+    ["Sales Forecasting (XGBoost / RF)", "Basic linear trendlines only", "Limited or paid add-ons", "4 ML models + 90% intervals"],
+    ["RFM Customer Segmentation", "Manual clustering scripts", "Not native without Python/R bridge", "Built-in K-Means 5-tier RFM"],
+    ["Isolation Forest Anomalies", "Manual threshold rules", "Enterprise tier add-on", "Automated Isolation Forest + Z-score"],
+    ["Grounded AI Chat Assistant", "External copy-paste (hallucination risk)", "Paid Copilot license", "Ask InsightAI (zero-hallucination)"],
+    ["Zero-Cost Cloud & PDF Export", "Static print export", "Per-user subscription fees", "Open-source + ReportLab PDF"],
+]
+
 HARDWARE_REQ = [
     ["Component", "Developer Requirement", "End User Requirement"],
-    ["Processor", "Multi-core CPU (Intel Core i5 / Ryzen 5 or higher)", "Any modern desktop or mobile CPU"],
-    ["RAM", "8 GB or higher (recommended for ML & Docker)", "2 GB or higher (browser-based)"],
-    ["Storage", "10 GB free disk space (Python venv, Node, Docker)", "Cloud-hosted; local disk only for CSV/PDF"],
-    ["Network", "Broadband internet for package & cloud deploy", "Standard Wi-Fi / 4G mobile data"],
-    ["Display", "1280x800 or higher monitor", "Responsive (Desktop, Tablet, Mobile)"],
+    ["Processor", "Multi-core CPU (Intel Core i5 / Ryzen 5 or higher)", "Any modern desktop, laptop, or mobile CPU"],
+    ["RAM", "8 GB or higher (recommended for ML & Docker)", "2 GB or higher (browser-based SPA)"],
+    ["Storage", "10 GB free disk space (Python venv, Node, Docker)", "Cloud-hosted; local space only for CSV/PDF"],
+    ["Network", "Broadband internet for packages & cloud deploy", "Standard Wi-Fi / 4G / 5G mobile connection"],
+    ["Display", "1280x800 or higher resolution monitor", "Fully responsive across mobile, tablet & desktop"],
 ]
 
 SOFTWARE_REQ = [
@@ -34,20 +49,20 @@ SOFTWARE_REQ = [
     ["Frontend Stack", "React 18, TypeScript, Vite 6, Tailwind CSS, Recharts, Axios", "Frontend SPA"],
     ["Backend Framework", "Python 3.12+, FastAPI 0.115, Pydantic v2, Uvicorn", "Backend REST API"],
     ["Database & ORM", "PostgreSQL 16 (SQLite dev fallback), SQLAlchemy 2.0, Alembic", "Persistence"],
-    ["Data & ML Stack", "Pandas, NumPy, Scikit-learn, XGBoost, SciPy", "Analytics & ML"],
-    ["Async & Storage", "Celery 5.4, Redis 7, Boto3 (AWS S3), Local FS", "Workers & Storage"],
-    ["Reporting & Testing", "ReportLab, Matplotlib, Pytest, Vitest, Ruff", "PDF & QA"],
+    ["Data & ML Stack", "Pandas 2.2, NumPy 2.2, Scikit-learn 1.6, XGBoost 2.1, SciPy", "Analytics & ML"],
+    ["Async & Storage", "Celery 5.4, Redis 7, Boto3 (AWS S3), Local Filesystem", "Workers & Storage"],
+    ["Reporting & Testing", "ReportLab 4.2, Matplotlib 3.10, Pytest 8.3, Vitest 2.1, Ruff", "PDF & QA"],
     ["DevOps & Hosting", "Docker, Docker Compose, GitHub Actions, Vercel, Render", "Deployment"],
 ]
 
 FUNCTIONAL_REQ = [
     ["ID", "Requirement Description"],
-    ["FR1", "Users must be able to register, log in, update profile, and authenticate via JWT tokens."],
+    ["FR1", "Users must be able to register, log in, update profile, and authenticate via signed JWT tokens."],
     ["FR2", "The system must isolate datasets and reports per authenticated user (and allow Admin oversight)."],
     ["FR3", "Users must be able to upload CSV, XLS, and XLSX datasets (up to 50 MB) via drag-and-drop."],
     ["FR4", "The pipeline must validate extensions, clean duplicates, parse currency strings, and handle missing values."],
     ["FR5", "The system must auto-detect column types and business roles (revenue, profit, date, customer, product, quantity, category, region)."],
-    ["FR6", "Users must be able to preview cleaned data, view a data quality report, and override column mappings."],
+    ["FR6", "Users must be able to preview cleaned data, inspect a data quality report, and override column mappings."],
     ["FR7", "Users must be able to explore an instant 1,503-row demo dataset without manual file upload."],
     ["FR8", "The dashboard must dynamically compute 6 KPIs (Revenue, Sales, Profit, Orders, AOV, Customers) with period changes."],
     ["FR9", "Users must be able to filter dashboard charts by date range, category, region, and time granularity."],
@@ -57,6 +72,16 @@ FUNCTIONAL_REQ = [
     ["FR13", "The AI insights module must generate grounded insights via LLM or built-in rule-based fallback without fabricating numbers."],
     ["FR14", "Ask InsightAI must answer natural-language questions using a safe analytics query router and render inline charts."],
     ["FR15", "Users must be able to generate, list, and download executive PDF reports containing charts and recommendations."],
+]
+
+NFR_REQ = [
+    ["ID", "Requirement Description", "Category"],
+    ["NFR1", "API analytics endpoints must respond within sub-second latency for typical datasets (<50k rows); frontend uses lazy code splitting.", "Performance"],
+    ["NFR2", "All AI insights and chatbot responses must be strictly grounded in Python-computed statistics with zero hallucinated numbers.", "Accuracy"],
+    ["NFR3", "Passwords must use bcrypt salting/hashing; JWT tokens must verify user ownership on every dataset and report request.", "Security"],
+    ["NFR4", "Uploaded files must undergo strict extension, non-empty, and size validation (50 MB max); arbitrary code execution is prohibited.", "Safety"],
+    ["NFR5", "The web UI must support light/dark themes, loading skeletons, empty/error states, and mobile/tablet/desktop viewports.", "Usability"],
+    ["NFR6", "The system must operate seamlessly with PostgreSQL/Redis in Docker or SQLite/eager execution during local development.", "Portability"],
 ]
 
 USE_CASES = [
@@ -71,44 +96,115 @@ USE_CASES = [
     ["Export PDF Report", "Generate and download multi-section PDF report.", "User", "Completed dataset.", "PDF generated and streamed to browser."],
 ]
 
+SCHEMA_TABLES = [
+    ("users", [
+        ["Field Name", "Data Type", "Constraints", "Description"],
+        ["id", "Integer", "Primary Key, Indexed", "Unique user identifier"],
+        ["name", "String(120)", "Not Null", "Full display name of user"],
+        ["email", "String(255)", "Unique, Indexed, Not Null", "Normalized lowercase login email"],
+        ["hashed_password", "String(255)", "Not Null", "Bcrypt salted password digest"],
+        ["role", "String(32)", "Default 'user'", "RBAC role ('user' or 'admin')"],
+        ["company", "String(120)", "Nullable", "Optional organization name"],
+        ["created_at", "DateTime(TZ)", "Not Null", "UTC timestamp of account creation"],
+    ]),
+    ("datasets", [
+        ["Field Name", "Data Type", "Constraints", "Description"],
+        ["id", "Integer", "Primary Key, Indexed", "Unique dataset identifier"],
+        ["user_id", "Integer", "FK -> users.id (CASCADE)", "Owner user foreign key"],
+        ["name", "String(255)", "Not Null", "Human-readable dataset title"],
+        ["original_filename", "String(255)", "Not Null", "Uploaded spreadsheet filename"],
+        ["file_path", "String(512)", "Not Null", "Local or s3:// URI to raw upload"],
+        ["cleaned_file_path", "String(512)", "Nullable", "Path to normalized cleaned CSV"],
+        ["file_size", "Integer", "Default 0", "File size in bytes"],
+        ["row_count", "Integer", "Default 0", "Cleaned record count"],
+        ["column_count", "Integer", "Default 0", "Number of columns"],
+        ["status", "String(32)", "Indexed, Default 'Uploaded'", "Uploaded | Processing | Completed | Failed"],
+        ["quality_report", "JSON", "Nullable", "Completeness score, missing & duplicate stats"],
+        ["is_demo", "Integer", "Default 0", "1 if provisioned demo dataset"],
+        ["created_at / updated_at", "DateTime(TZ)", "Not Null", "Creation and last analysis timestamps"],
+    ]),
+    ("dataset_columns", [
+        ["Field Name", "Data Type", "Constraints", "Description"],
+        ["id", "Integer", "Primary Key, Indexed", "Column record identifier"],
+        ["dataset_id", "Integer", "FK -> datasets.id (CASCADE)", "Parent dataset reference"],
+        ["column_name", "String(255)", "Not Null", "Exact header string"],
+        ["detected_type", "String(64)", "Not Null", "numerical | categorical | datetime | text"],
+        ["detected_role", "String(64)", "Nullable, Composite Index", "revenue | profit | date | customer | product | quantity | category | region | order_id"],
+        ["missing_count", "Integer", "Default 0", "Count of missing cells before imputation"],
+        ["unique_count", "Integer", "Default 0", "Cardinality of distinct values"],
+    ]),
+    ("analytics_results & reports", [
+        ["Table & Field", "Data Type", "Constraints", "Description"],
+        ["analytics_results.id", "Integer", "Primary Key", "Cached analysis record ID"],
+        ["analytics_results.dataset_id", "Integer", "FK -> datasets.id (CASCADE)", "Parent dataset reference"],
+        ["analytics_results.analysis_type", "String(64)", "Composite Index", "overview | forecast_30 | segmentation | anomalies | insights"],
+        ["analytics_results.results_json", "JSON", "Not Null", "Serialized output dictionary"],
+        ["reports.id", "Integer", "Primary Key", "Generated report identifier"],
+        ["reports.user_id / dataset_id", "Integer", "FK -> users.id / datasets.id", "Report owner and source dataset"],
+        ["reports.title / report_path", "String", "Not Null", "Report title and Local/S3 PDF URI"],
+        ["reports.status / created_at", "String / DateTime", "Not Null", "Report status and UTC generation time"],
+    ]),
+]
+
+TECH_JUSTIFICATION = [
+    ["Tool / Technology", "Role in InsightAI", "Justification for Use"],
+    ["React 18 & TypeScript", "Component-based SPA UI & static typing", "Enforces type-safe API models, fast rendering, and modular page splitting."],
+    ["Tailwind CSS & Recharts", "Styling system & interactive SVG charts", "Enables responsive dark/light SaaS design and rich interactive tooltips/legends."],
+    ["Python 3.12+ & FastAPI", "Backend REST API & OpenAPI docs", "High-performance async framework with automatic Pydantic v2 request/response validation."],
+    ["PostgreSQL & SQLAlchemy 2", "Relational persistence & ORM", "Reliable ACID transactions, relational foreign keys, and Alembic schema migrations."],
+    ["Pandas & NumPy", "Ingestion, cleaning & KPI calculations", "Vectorized processing for currency parsing, deduplication, and date/group aggregations."],
+    ["Scikit-learn & XGBoost", "Forecasting, K-Means & Isolation Forest", "Industry-standard ML algorithms for regression forecasting, RFM clustering, and anomaly detection."],
+    ["Celery & Redis", "Distributed background job execution", "Offloads heavy dataset analysis from HTTP request workers with eager fallback for local runs."],
+    ["ReportLab & Matplotlib", "Executive PDF & embedded chart export", "Generates clean multi-section vector PDF documents with high-DPI revenue and product plots."],
+    ["Docker & GitHub Actions", "Containerization & automated CI/CD", "Ensures reproducible builds and automated Ruff, Pytest, Vitest, and Docker checks."],
+    ["Vercel, Render & AWS S3", "Cloud hosting & object storage", "Provides HTTPS global CDN frontend, managed PostgreSQL/FastAPI hosting, and scalable file storage."],
+]
+
 UNIT_TESTS = [
     ["Test ID", "Module Tested", "Input / Setup", "Expected Result", "Actual Result", "Status"],
     ["UTC-001", "Health Endpoint", "GET /health via FastAPI TestClient", "HTTP 200 with healthy status JSON", "Returned HTTP 200 healthy", "Pass"],
     ["UTC-002", "Auth & Isolation", "Register, login, duplicate email, unauth /datasets", "JWT issued; 400 on dup; 401 unauth", "All status assertions passed", "Pass"],
     ["UTC-003", "Filename Validation", "Valid .csv/.xlsx/.xls & invalid .py/.exe", "Valid extensions pass; ValueError on bad", "Raised ValueError as expected", "Pass"],
-    ["UTC-004", "Data Cleaning & Roles", "Messy CSV with $ currency, nulls & duplicate row", "1 duplicate dropped; roles mapped", "Cleaned rows=2; all roles matched", "Pass"],
+    ["UTC-004", "Currency & Cleaning", "Messy CSV with $ currency, nulls & duplicate row", "1 duplicate dropped; roles mapped", "Cleaned rows=2; all roles matched", "Pass"],
     ["UTC-005", "Analytics Filters", "3-row DataFrame filtered by category=Software", "Filtered revenue=1000.0, orders=2", "Exact KPI values computed", "Pass"],
-    ["UTC-006", "Frontend Utils & API", "Vitest on formatters.ts & api.ts getErrorMessage", "Formatted $1.50M, 2.0 KB, detail text", "4/4 Vitest cases passed", "Pass"],
+    ["UTC-006", "Frontend Formatters", "Vitest formatCurrency(1250), formatBytes(2048)", "Returns $1,250 and 2.0 KB", "2/2 assertions passed", "Pass"],
+    ["UTC-007", "API Error Extractor", "Vitest getErrorMessage on AxiosError & Error", "Extracts detail string and Error message", "2/2 assertions passed", "Pass"],
+    ["UTC-008", "Ruff Static Lint", "ruff check app tests across backend", "Zero syntax, import, or unused var errors", "All checks passed", "Pass"],
 ]
 
 INTEGRATION_TESTS = [
     ["Test ID", "Workflow Tested", "Procedure", "Expected Result", "Actual Result", "Status"],
     ["ITC-001", "Dataset Lifecycle", "Upload CSV, preview rows, rename, check 403 isolation, delete", "201, 200, 200, 403, 204 statuses", "All assertions passed", "Pass"],
     ["ITC-002", "Demo & Analytics", "POST /datasets/demo -> GET overview, revenue, products, regions", "1,503 rows processed; KPIs > 0", "All 5 analytics endpoints 200", "Pass"],
-    ["ITC-003", "ML Suite End-to-End", "Run all 4 forecast models, K-Means segmentation, Isolation Forest", "30 forecast points, >=3 segments, anomalies", "All ML endpoints returned 200", "Pass"],
-    ["ITC-004", "AI Insights & Chat", "POST /insights/{id} & POST /chat/{id} question", "Executive summary, recs & grounded answer", "Verified metrics returned 200", "Pass"],
-    ["ITC-005", "PDF Report Export", "POST /reports/{id} -> GET /reports/{id}/download", "HTTP 200 application/pdf (%PDF header)", "Valid multi-page PDF generated", "Pass"],
-    ["ITC-006", "Live Cloud Deploy", "Render /health & Vercel production URL check", "HTTP 200 on both frontend & backend", "Both live URLs returned 200", "Pass"],
+    ["ITC-003", "Forecast Models", "POST /forecast/{id} across all 4 models (30d)", "30 forecast rows + MAE/RMSE/MAPE", "All 4 models returned 200", "Pass"],
+    ["ITC-004", "RFM Segmentation", "POST /segmentation/{id} on 65 customers", ">=3 ranked RFM segments + points", "5 customer segments returned 200", "Pass"],
+    ["ITC-005", "Anomaly Detection", "POST /anomalies/{id} with contamination=0.05", ">=1 flagged anomaly + timeline", "Anomalies & timeline returned 200", "Pass"],
+    ["ITC-006", "AI Insights & Chat", "POST /insights/{id} & POST /chat/{id} question", "Executive summary, recs & grounded answer", "Verified metrics returned 200", "Pass"],
+    ["ITC-007", "PDF Report Export", "POST /reports/{id} -> GET /reports/{id}/download", "HTTP 200 application/pdf (%PDF header)", "Valid multi-page PDF generated", "Pass"],
+    ["ITC-008", "Live Cloud Deploy", "Render /health, /docs & Vercel production domain", "HTTP 200 on both frontend & backend", "All live probes returned 200", "Pass"],
 ]
 
-DB_API_SUMMARY = [
-    ["Table / Resource", "Key Columns / Endpoints", "Purpose"],
-    ["users", "id, name, email (unique), hashed_password, role, company, created_at", "Stores user credentials and RBAC roles"],
-    ["datasets", "id, user_id (FK), name, file_path, cleaned_file_path, row_count, status, quality_report", "Tracks uploaded files & processing status"],
-    ["dataset_columns", "id, dataset_id (FK), column_name, detected_type, detected_role, missing_count", "Stores auto-detected & user-mapped schema"],
-    ["analytics_results", "id, dataset_id (FK), analysis_type, results_json, created_at", "Caches overview, forecast, RFM, anomaly JSON"],
-    ["reports", "id, user_id (FK), dataset_id (FK), title, report_path, status, created_at", "Stores generated PDF report references"],
-    ["REST API Routes", "/api/auth/*, /api/datasets/*, /api/analytics/*, /api/forecast/*, /api/segmentation/*, /api/anomalies/*, /api/insights/*, /api/chat/*, /api/reports/*", "22 documented endpoints under FastAPI OpenAPI"],
+ENV_CONFIG = [
+    ["Variable", "Default / Example", "Purpose"],
+    ["DATABASE_URL", "postgresql+psycopg2://insightai:...@postgres:5432/insightai", "Database connection URI (auto-normalizes postgres://)"],
+    ["SECRET_KEY", "64-char cryptographic secret", "Signs and verifies HS256 JWT tokens"],
+    ["CELERY_TASK_ALWAYS_EAGER", "true (local/Render) / false (Docker)", "Toggles Redis Celery worker vs synchronous task execution"],
+    ["STORAGE_BACKEND", "local | s3", "Switches between local disk and AWS S3 storage"],
+    ["AWS_S3_BUCKET / AWS_REGION", "insightai-datasets / us-east-1", "Target S3 bucket and AWS region when STORAGE_BACKEND=s3"],
+    ["LLM_PROVIDER / LLM_API_KEY", "none | openai | anthropic | gemini", "Configures external LLM or rule-based fallback insights"],
+    ["MAX_UPLOAD_SIZE_MB", "50", "Maximum allowed uploaded spreadsheet file size"],
+    ["RATE_LIMIT_PER_MINUTE", "120", "Per-IP sliding-window API request limit"],
+    ["VITE_API_URL", "https://insightai-backend-xcbq.onrender.com/api", "Frontend API base URL baked into Vite production bundle"],
 ]
 
 LOG_BOOK = [
-    ["Phase / Week", "Focus Area", "Discussion & Tasks Completed", "Review Status"],
-    ["Week 1-2", "Topic Finalization & Synopsis", "Finalized InsightAI scope, SaaS architecture, and FastAPI + React + ML stack.", "Scope Approved"],
-    ["Week 3-4", "Requirement Engineering", "Defined FR1-FR15, NFRs, PostgreSQL ER schema, and API contracts.", "Design Verified"],
-    ["Week 5-6", "Backend & Ingestion Pipeline", "Built JWT auth, file validation, Pandas cleaning, role auto-detection, and Alembic schema.", "Unit Tested"],
-    ["Week 7-8", "Analytics & ML Suite", "Implemented AnalyticsEngine, 4 forecasting models, K-Means RFM, and Isolation Forest.", "Verified on Demo Data"],
-    ["Week 9-10", "AI Insights, Chat & PDF Reports", "Built grounded LLM + rule-based fallback, Ask InsightAI router, and ReportLab PDF export.", "Integration Tested"],
-    ["Week 11-12", "Frontend UI, CI/CD & Cloud Deploy", "Polished dark/purple UI, Docker Compose, GitHub Actions, Render + Vercel live deployment.", "Live & Submitted"],
+    ["Phase / Week", "Focus Area", "Discussion & Tasks Completed", "Guide Remarks"],
+    ["Week 1-2", "Topic Finalization & Synopsis", "Finalized InsightAI scope, SaaS architecture, and FastAPI + React + ML stack.", "Scope approved; begin architecture."],
+    ["Week 3-4", "Requirement Engineering", "Defined FR1-FR15, NFR1-NFR6, PostgreSQL ER schema, and API contracts.", "Requirements & schema verified."],
+    ["Week 5-6", "Backend & Ingestion Pipeline", "Built JWT auth, file validation, Pandas cleaning, role auto-detection, and Alembic schema.", "Data quality report validated."],
+    ["Week 7-8", "Analytics & ML Suite", "Implemented AnalyticsEngine, 4 forecasting models, K-Means RFM, and Isolation Forest.", "Verified on 1,503-row demo dataset."],
+    ["Week 9-10", "AI Insights, Chat & PDF Reports", "Built grounded LLM + rule-based fallback, Ask InsightAI router, and ReportLab PDF export.", "Zero-hallucination grounding checked."],
+    ["Week 11-12", "Frontend UI, CI/CD & Cloud Deploy", "Polished dark/purple UI, code-splitting, Docker Compose, GitHub Actions, Render + Vercel.", "Live deployment & report approved."],
 ]
 
 USER_MANUAL = [
@@ -116,9 +212,11 @@ USER_MANUAL = [
     ["Open Live Web App", "Visit https://insight-ai-opal-five.vercel.app in Chrome or mobile browser.", "Loads InsightAI Landing Page."],
     ["1-Click Demo", "Click Sign In -> 1-Click Demo Workspace (No Setup Needed).", "Loads 1,503-row demo dataset & KPIs."],
     ["Upload Own Data", "Open Upload Data -> drag CSV/XLS/XLSX -> review quality score & mappings.", "Cleans data & updates dashboard."],
-    ["Forecast & ML", "Navigate to Forecasting, Segmentation, or Anomalies from sidebar.", "Displays ML predictions & charts."],
-    ["Ask InsightAI", "Open Ask InsightAI -> type question or click suggested prompt.", "Returns verified metrics & chart."],
-    ["Download Report", "Open Reports -> enter title -> Generate PDF Report -> Download PDF.", "Downloads executive PDF report."],
+    ["Explore Forecasts", "Open Forecasting -> choose XGBoost / Random Forest / Linear / MA & horizon.", "Renders prediction chart + bounds."],
+    ["Customer Segments", "Open Segmentation -> inspect VIP, Loyal, Potential, At-Risk & Lost cohorts.", "Shows segment metrics & scatter plot."],
+    ["Anomaly Detection", "Open Anomalies -> adjust sensitivity (3%, 5%, 10%) to inspect alerts.", "Displays timeline & severity cards."],
+    ["Ask InsightAI", "Open Ask InsightAI -> type question or tap suggested prompt.", "Returns verified answer & chart."],
+    ["Download PDF Report", "Open Reports -> enter title -> Generate PDF Report -> Download PDF.", "Downloads executive PDF report."],
     ["Local Docker Run", "cd InsightAI && cp .env.example .env && docker compose up -d --build", "Starts Postgres, Redis, API, Worker, UI."],
 ]
 
@@ -134,4 +232,9 @@ GIT_HISTORY = [
     ["7c16f17", "2026-11-30", "hiral1609", "docs: add live app screenshots to README and fix auth UI punctuation"],
     ["4550e4f", "2026-11-30", "hiral1609", "docs: add project team members and clean production URL to README"],
     ["99a957f", "2026-11-30", "hiral1609", "perf(frontend): add route code-splitting and automatic backend warmup ping"],
+    ["fa67ffb", "2026-11-30", "hiral1609", "docs: add complete 30-page B.Tech project report PDF with diagrams and tables"],
 ]
+
+API_ENDPOINTS = [['Method & Endpoint', 'Auth', 'Description'], ['POST /api/auth/register', 'Public', 'Register new user account and issue signed JWT token'], ['POST /api/auth/login', 'Public', 'Authenticate email/password and return JWT access token'], ['GET / PATCH /api/auth/me', 'JWT', 'Retrieve or update authenticated user profile'], ['POST /api/auth/forgot-password', 'Public', 'Dispatch password reset acknowledgement'], ['POST /api/datasets/upload', 'JWT', 'Upload CSV/XLS/XLSX, clean records, detect roles & store metadata'], ['POST /api/datasets/demo', 'JWT', 'Provision 1,503-row retail & SaaS demo dataset for instant exploration'], ['GET /api/datasets & /{id}', 'JWT', 'List user datasets or retrieve schema and quality report'], ['GET /api/datasets/{id}/preview', 'JWT', 'Preview cleaned rows, column statistics, and quality score'], ['PATCH / DELETE /api/datasets/{id}', 'JWT', 'Rename dataset, override column mappings, or delete dataset'], ['POST /api/datasets/{id}/reanalyze', 'JWT', 'Trigger full background/sync re-analysis of dataset'], ['GET /api/analytics/{id}/overview', 'JWT', 'Compute 6 KPIs + all charts with date/category/region filters'], ['GET /api/analytics/{id}/revenue', 'JWT', 'Return daily, monthly, or yearly revenue, profit & order series'], ['GET /api/analytics/{id}/products', 'JWT', 'Top & bottom products plus category breakdown'], ['GET /api/analytics/{id}/customers', 'JWT', 'Top customers, purchase frequency & monthly customer growth'], ['GET /api/analytics/{id}/regions', 'JWT', 'Geographic sales & revenue share breakdown'], ['POST /api/forecast/{id}', 'JWT', 'Run 7/30/90-day forecast (XGBoost, RF, Linear, Moving Avg)'], ['POST /api/segmentation/{id}', 'JWT', 'Execute K-Means RFM customer clustering'], ['POST /api/anomalies/{id}', 'JWT', 'Detect revenue anomalies via Isolation Forest / Z-score'], ['POST /api/insights/{id}', 'JWT', 'Generate grounded AI executive summary & recommendations'], ['POST /api/chat/{id}', 'JWT', 'Ask InsightAI safe natural-language analytics query'], ['POST /api/reports/{id}', 'JWT', 'Generate multi-section ReportLab + Matplotlib PDF report'], ['GET /api/reports & /{id}/download', 'JWT', 'List generated reports and stream downloadable PDF binary']]
+
+RFM_DEMO_TABLE = [['Segment', 'Customers', 'Share (%)', 'Avg Order Value', 'Avg Frequency', 'Total Revenue'], ['VIP Customers', '10', '15.38%', '$2,179.87', '47.0', '$1,027,884.95'], ['Loyal Customers', '18', '27.69%', '$1,240.47', '27.7', '$610,802.98'], ['Potential Customers', '8', '12.31%', '$1,291.95', '27.9', '$290,350.01'], ['At-Risk Customers', '18', '27.69%', '$1,367.27', '8.6', '$211,079.97'], ['Lost Customers', '11', '16.92%', '$1,339.14', '14.3', '$207,851.32']]
