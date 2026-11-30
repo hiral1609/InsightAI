@@ -14,6 +14,16 @@
 
 ---
 
+## Screenshots
+
+### Landing Page
+![InsightAI Landing Page](docs/screenshots/landing-hero.jpg)
+
+### Executive Analytics Dashboard
+![InsightAI Executive Analytics Dashboard](docs/screenshots/executive-dashboard.jpg)
+
+---
+
 ## Key Features
 
 - **Automated Data Ingestion & Cleaning**: Drag-and-drop CSV, XLS, and XLSX upload (up to 50MB) with currency normalization, duplicate removal, missing-value handling, data quality scoring, intelligent column role detection, and manual schema mapping.

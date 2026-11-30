@@ -101,7 +101,7 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
 
           <p className="text-sm text-slate-300 leading-relaxed">
             Upload raw CSV or Excel spreadsheets, automatically detect anomalies, run XGBoost sales forecasts,
-            and ask questions in plain English?all inside an isolated, encrypted workspace.
+            and ask questions in plain English—all inside an isolated, encrypted workspace.
           </p>
 
           {/* Floating Visual Telemetry Card */}
@@ -287,7 +287,7 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
                         minLength={6}
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
-                        placeholder="????????"
+                        placeholder="••••••••"
                         className="w-full rounded-xl border border-white/10 bg-white/[0.05] text-white placeholder:text-slate-500 pl-10 pr-10 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-400/60 focus:border-cyan-400/60"
                       />
                       <button
