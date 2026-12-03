@@ -64,8 +64,8 @@ def append_part2(story, styles, make_table):
         ASSETS / "fig_ml_pipeline.png",
         "Fig. 11. End-to-End Machine Learning Feature Engineering &amp; Inference Pipeline",
         styles,
-        width=6.2 * inch,
-        height=3.05 * inch,
+        width=6.45 * inch,
+        height=3.55 * inch,
     )
     story.append(Paragraph(
         "<b>Fig. 11</b> illustrates how cleaned transactional records fork simultaneously into three specialized feature-engineering "
@@ -224,7 +224,7 @@ def append_part2(story, styles, make_table):
         ASSETS / "fig_ci_deploy.png",
         "Fig. 12. DevOps CI/CD &amp; Production Cloud Deployment Topology",
         styles,
-        width=6.2 * inch,
+        width=6.45 * inch,
         height=3.0 * inch,
     )
     story.append(Paragraph(
@@ -712,7 +712,7 @@ def append_part2(story, styles, make_table):
     ]:
         story.append(Paragraph("&bull; " + tip, styles["Bullet"]))
     story.append(Paragraph("TABLE XVIII. END-USER OPERATION &amp; DOCKER DEPLOYMENT MANUAL", styles["TableLabel"]))
-    story.append(make_table(USER_MANUAL, [1.35 * inch, 3.05 * inch, 2.0 * inch], styles, pad_y=4.5))
+    story.append(make_table(USER_MANUAL, [1.35 * inch, 3.55 * inch, 2.0 * inch], styles, pad_y=4.5))
 
     # Appendix D: Git/GitHub Commits & Version History (2-page audit trail across all 4 team members)
     story.append(PageBreak())

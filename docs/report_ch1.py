@@ -102,8 +102,8 @@ def append_ch1(story, styles, make_table, next_template):
         ASSETS / "fig1_block_diagram.png",
         "Fig. 1. End-to-End System Flow Block Diagram of InsightAI",
         styles,
-        width=6.2 * inch,
-        height=3.05 * inch,
+        width=6.45 * inch,
+        height=3.55 * inch,
     )
     story.append(Paragraph(
         "As depicted in <b>Fig. 1</b>, Stage 1 validates incoming uploads by extension whitelist and byte-size ceiling before "

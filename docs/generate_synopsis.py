@@ -56,7 +56,7 @@ def make_synopsis_table(rows, col_widths, styles):
     return tbl
 
 
-def add_figure(story, img_path: Path, caption: str, styles, width=5.55 * inch, height=2.68 * inch):
+def add_figure(story, img_path: Path, caption: str, styles, width=5.75 * inch, height=3.00 * inch):
     if img_path.exists():
         im = Image(str(img_path), width=width, height=height, kind="proportional")
         im.hAlign = "CENTER"

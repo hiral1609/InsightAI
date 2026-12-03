@@ -157,8 +157,8 @@ def append_ch2_3(story, styles, make_table):
         ASSETS / "fig2_usecase.png",
         "Fig. 2. Use Case Diagram of InsightAI Multi-Tenant BI Platform",
         styles,
-        width=6.0 * inch,
-        height=2.62 * inch,
+        width=6.45 * inch,
+        height=3.35 * inch,
     )
     story.append(Paragraph(
         "<b>Fig. 2</b> illustrates actor boundaries across Authenticated Business Users, Demo Explorers, and Platform "
@@ -186,8 +186,8 @@ def append_ch2_3(story, styles, make_table):
         ASSETS / "fig3_architecture.png",
         "Fig. 3. Four-Tier Technical Architecture of InsightAI",
         styles,
-        width=6.0 * inch,
-        height=2.65 * inch,
+        width=6.45 * inch,
+        height=3.40 * inch,
     )
     story.append(Paragraph(
         "As shown in <b>Fig. 3</b>, <b>Tier 1 (Presentation Layer)</b> renders a React 18 TypeScript Single-Page "
@@ -204,8 +204,8 @@ def append_ch2_3(story, styles, make_table):
         ASSETS / "fig3b_frontend_arch.png",
         "Fig. 4. Frontend React Component, Context Provider &amp; API Client Architecture",
         styles,
-        width=6.0 * inch,
-        height=2.62 * inch,
+        width=6.45 * inch,
+        height=3.35 * inch,
     )
     story.append(Paragraph(
         "<b>Fig. 4</b> zooms into the browser presentation tier. Route components are wrapped with <b>React.lazy()</b> and "
@@ -223,8 +223,8 @@ def append_ch2_3(story, styles, make_table):
         ASSETS / "fig4_sequence.png",
         "Fig. 5. Sequence Diagram: Dataset Upload, Cleaning &amp; Predictive ML Pipeline",
         styles,
-        width=6.0 * inch,
-        height=2.62 * inch,
+        width=6.45 * inch,
+        height=3.35 * inch,
     )
     story.append(Paragraph(
         "<b>Fig. 5</b> traces end-to-end synchronous and analytical execution from multipart file submission to dashboard "
@@ -238,8 +238,8 @@ def append_ch2_3(story, styles, make_table):
         ASSETS / "fig4b_sequence_chat_pdf.png",
         "Fig. 6. Sequence Diagram: Grounded Ask InsightAI &amp; Executive PDF Generation",
         styles,
-        width=6.0 * inch,
-        height=2.62 * inch,
+        width=6.45 * inch,
+        height=3.35 * inch,
     )
     story.append(Paragraph(
         "<b>Fig. 6</b> captures interactive decision workflows. During natural-language queries, Ask InsightAI computes fresh "
@@ -255,8 +255,8 @@ def append_ch2_3(story, styles, make_table):
         ASSETS / "fig5_class.png",
         "Fig. 7. Class &amp; Service Module Diagram of InsightAI Backend",
         styles,
-        width=6.0 * inch,
-        height=2.62 * inch,
+        width=6.45 * inch,
+        height=3.35 * inch,
     )
     story.append(Paragraph(
         "<b>Fig. 7</b> presents the object-oriented and functional decomposition of core backend modules: "
@@ -276,15 +276,15 @@ def append_ch2_3(story, styles, make_table):
         "Fig. 8. Context-Level Data Flow Diagram (Level 0 DFD) of InsightAI",
         styles,
         width=5.9 * inch,
-        height=2.30 * inch,
+        height=2.75 * inch,
     )
     add_figure(
         story,
         ASSETS / "fig6_dfd.png",
         "Fig. 9. Detailed Data Flow Diagram (Level 1 DFD) of InsightAI",
         styles,
-        width=6.0 * inch,
-        height=2.58 * inch,
+        width=6.45 * inch,
+        height=3.30 * inch,
     )
     story.append(Paragraph(
         "At the highest abstraction shown in <b>Fig. 8 (Level 0 Context DFD)</b>, the Business User submits spreadsheets, "
@@ -313,8 +313,8 @@ def append_ch2_3(story, styles, make_table):
         ASSETS / "fig7_er.png",
         "Fig. 10. Entity-Relationship (E-R) Diagram of InsightAI PostgreSQL Schema",
         styles,
-        width=6.0 * inch,
-        height=2.62 * inch,
+        width=6.45 * inch,
+        height=3.35 * inch,
     )
     story.append(Paragraph(
         "<b>Fig. 10</b> illustrates the third-normal-form relational database design implemented via SQLAlchemy 2.0 models. "
