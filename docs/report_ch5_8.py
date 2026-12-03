@@ -21,7 +21,7 @@ ASSETS = ROOT / "report_assets"
 SHOTS = ROOT / "screenshots"
 
 
-def _fig(story, path: Path, caption: str, styles, w=5.75 * inch, h=3.80 * inch):
+def _fig(story, path: Path, caption: str, styles, w=5.77 * inch, h=4.35 * inch):
     if not path.exists():
         raise FileNotFoundError(f"Missing visual asset: {path}")
     img = Image(str(path), width=w, height=h, kind="proportional")
@@ -206,10 +206,10 @@ def append_ch5_8(story, styles, make_table):
         "retains lower relative percentage error (35.85% MAPE) and fast sub-10ms fitting.",
         styles["Body"],
     ))
-    _fig(story, SHOTS / "landing-hero.jpg", "Fig. 13. UI Snapshot: Public Landing Page &amp; Hero Analytics Showcase.", styles, h=3.10 * inch)
-    _fig(story, ASSETS / "auth-ui.jpg", "Fig. 14. UI Snapshot: Split-Screen Authentication &amp; 1-Click Demo Access.", styles, h=3.10 * inch)
-    _fig(story, SHOTS / "executive-dashboard.jpg", "Fig. 15. UI Snapshot: Executive Analytics Dashboard ($2.35M Revenue, 52.09% Margin).", styles, h=3.10 * inch)
-    _fig(story, ASSETS / "segmentation-ui.jpg", "Fig. 16. UI Snapshot: RFM Customer Segmentation &amp; K-Means Scatter Plot.", styles, h=3.10 * inch)
+    _fig(story, SHOTS / "landing-hero.jpg", "Fig. 13. UI Snapshot: Public Landing Page &amp; Hero Analytics Showcase.", styles, h=3.45 * inch)
+    _fig(story, ASSETS / "auth-ui.jpg", "Fig. 14. UI Snapshot: Split-Screen Authentication &amp; 1-Click Demo Access.", styles, h=3.45 * inch)
+    _fig(story, SHOTS / "executive-dashboard.jpg", "Fig. 15. UI Snapshot: Executive Analytics Dashboard ($2.35M Revenue, 52.09% Margin).", styles, h=3.45 * inch)
+    _fig(story, ASSETS / "segmentation-ui.jpg", "Fig. 16. UI Snapshot: RFM Customer Segmentation &amp; K-Means Scatter Plot.", styles, h=3.45 * inch)
 
     story.append(Paragraph("6.6 Key Architectural &amp; Analytical Findings", styles["SectionHeading"]))
     story.append(Paragraph(

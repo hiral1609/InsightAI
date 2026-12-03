@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "report_assets"
 
 
-def _fig(story, path: Path, caption: str, styles, w=5.75 * inch, h=3.80 * inch):
+def _fig(story, path: Path, caption: str, styles, w=5.77 * inch, h=4.45 * inch):
     if not path.exists():
         raise FileNotFoundError(f"Missing diagram asset: {path}")
     img = Image(str(path), width=w, height=h, kind="proportional")
@@ -335,7 +335,7 @@ def append_ch1_4(story, styles, make_table, next_template):
             styles["Body"],
         ),
         Spacer(1, 0.06 * inch),
-        Image(str(ASSETS / "fig_ci_deploy.png"), width=5.75 * inch, height=3.60 * inch, kind="proportional"),
+        Image(str(ASSETS / "fig_ci_deploy.png"), width=5.77 * inch, height=4.35 * inch, kind="proportional"),
         Spacer(1, 0.06 * inch),
         Paragraph("Fig. 8. DevOps CI/CD &amp; Production Cloud / Local Deployment Architecture.", styles["Caption"]),
     ]))
