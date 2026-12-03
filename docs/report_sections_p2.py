@@ -59,16 +59,8 @@ def append_part2(story, styles, make_table):
         story.append(Paragraph("&bull; " + phase, styles["Bullet"]))
 
     story.append(Paragraph("4.2 Mathematical Formulations &amp; Core Algorithmic Pipeline", styles["SectionHeading"]))
-    add_figure(
-        story,
-        ASSETS / "fig_ml_pipeline.png",
-        "Fig. 11. End-to-End Machine Learning Feature Engineering &amp; Inference Pipeline",
-        styles,
-        width=6.45 * inch,
-        height=3.55 * inch,
-    )
     story.append(Paragraph(
-        "<b>Fig. 11</b> illustrates how cleaned transactional records fork simultaneously into three specialized feature-engineering "
+        "Inside the ML inference tier, cleaned transactional records fork simultaneously into three specialized feature-engineering "
         "and statistical inference tracks without mutating the canonical cleaned dataset on disk.",
         styles["Body"],
     ))
@@ -213,22 +205,14 @@ def append_part2(story, styles, make_table):
     story.append(Paragraph("4.6 Technology Stack Justification &amp; DevOps Topology", styles["SectionHeading"]))
     story.append(Paragraph(
         "Each framework within InsightAI was selected to balance developer velocity, execution latency, container portability, "
-        "and long-term maintainability as summarized in <b>TABLE IX</b>. The resulting cloud deployment topology spanning "
-        "GitHub, GitHub Actions CI, Vercel edge CDN hosting, and Render Docker containers appears in <b>Fig. 12</b>.",
+        "and long-term maintainability as summarized in <b>TABLE IX</b>. The resulting cloud deployment topology spans "
+        "GitHub, GitHub Actions CI, Vercel edge CDN hosting, and Render Docker containers.",
         styles["Body"],
     ))
     story.append(Paragraph("TABLE IX. TECHNOLOGY STACK SELECTION RATIONALE &amp; JUSTIFICATION", styles["TableLabel"]))
     story.append(make_table(TECH_JUSTIFICATION, [1.3 * inch, 1.5 * inch, 3.6 * inch], styles))
-    add_figure(
-        story,
-        ASSETS / "fig_ci_deploy.png",
-        "Fig. 12. DevOps CI/CD &amp; Production Cloud Deployment Topology",
-        styles,
-        width=6.45 * inch,
-        height=3.0 * inch,
-    )
     story.append(Paragraph(
-        "<b>Fig. 12</b> highlights key production hardening choices: Vercel serves static Vite chunks with SPA history rewrites "
+        "Key production hardening choices include the following: Vercel serves static Vite chunks with SPA history rewrites "
         "configured in vercel.json and calls the Render HTTPS origin over verified CORS whitelists. Because free-tier cloud "
         "containers spin down after idle windows, the frontend Landing and Auth screens issue lightweight asynchronous /health "
         "keep-warm requests upon mount so Render backend workers finish cold booting before login credentials are submitted.",
@@ -320,68 +304,72 @@ def append_part2(story, styles, make_table):
     add_figure(
         story,
         SHOTS / "landing-hero.jpg",
-        "Fig. 13. UI Snapshot: Public Landing Page &amp; Hero Analytics Showcase",
+        "Fig. 6. UI Snapshot: Public Landing Page &amp; Hero Analytics Showcase",
         styles,
-        width=6.25 * inch,
-        height=3.9 * inch,
+        width=6.50 * inch,
+        height=4.15 * inch,
     )
     story.append(Paragraph(
-        "<b>Fig. 13 (Landing Page):</b> Demonstrates the obsidian-violet editorial hero header presenting primary calls-to-action "
+        "<b>Fig. 6 (Landing Page):</b> Demonstrates the obsidian-violet editorial hero header presenting primary calls-to-action "
         "('Get Started' and 'Explore Demo'), platform value proposition highlights (Automated Data Cleaning, XGBoost &amp; RFM ML, "
         "Executive PDF Reports), and a crisp hero analytics visual framing the forecast lift badge (+18.4% MoM). Navigation anchors allow direct jumps to architecture cards while background warmup pings wake hibernated cloud workers silently.",
         styles["Body"],
     ))
+    story.append(Spacer(1, 14))
 
     story.append(Paragraph("5.2.2 Split-Screen Authentication &amp; 1-Click Demo Workspace", styles["SubHeading"]))
     add_figure(
         story,
         ASSETS / "auth-ui.jpg",
-        "Fig. 14. UI Snapshot: Split-Screen Authentication &amp; 1-Click Demo Workspace",
+        "Fig. 7. UI Snapshot: Split-Screen Authentication &amp; 1-Click Demo Workspace",
         styles,
-        width=6.25 * inch,
-        height=3.9 * inch,
+        width=6.50 * inch,
+        height=4.15 * inch,
     )
     story.append(Paragraph(
-        "<b>Fig. 14 (Authentication &amp; Onboarding):</b> Displays the split-screen Sign In / Create Account workspace featuring "
+        "<b>Fig. 7 (Authentication &amp; Onboarding):</b> Displays the split-screen Sign In / Create Account workspace featuring "
         "live sample metric previews ($2.35M revenue, 52.1% margin, 5 RFM tiers) alongside the dedicated '1-Click Demo Workspace' "
         "trigger that provisions an isolated 1,503-row demo session automatically. Submitted credentials verify salted bcrypt hashes via FastAPI, issue an HS256 JWT token into client AuthContext, and route straight to the active dashboard.",
         styles["Body"],
     ))
+    story.append(Spacer(1, 14))
 
     story.append(Paragraph("5.2.3 Executive Analytics Dashboard &amp; Interactive Filter Bar", styles["SubHeading"]))
     add_figure(
         story,
         SHOTS / "executive-dashboard.jpg",
-        "Fig. 15. UI Snapshot: Executive Analytics Dashboard ($2.35M Revenue, 52.09% Margin)",
+        "Fig. 8. UI Snapshot: Executive Analytics Dashboard ($2.35M Revenue, 52.09% Margin)",
         styles,
-        width=6.25 * inch,
-        height=3.9 * inch,
+        width=6.50 * inch,
+        height=4.15 * inch,
     )
     story.append(Paragraph(
-        "<b>Fig. 15 (Executive Analytics Dashboard):</b> Captures live KPI metrics computed over the 1,503-row demo dataset "
+        "<b>Fig. 8 (Executive Analytics Dashboard):</b> Captures live KPI metrics computed over the 1,503-row demo dataset "
         "(2026-05-25 to 2026-11-20): Total Revenue <b>$2.35M (+16.99%)</b>, Units Sold <b>6,331 (+20.52%)</b>, Total Profit "
         "<b>$1.22M (+16.51%)</b>, Total Orders <b>1,503 (+10.5%)</b>, Average Order Value <b>$1,562.19 (+5.87%)</b>, and "
         "Total Customers <b>65 (+23.4%)</b>, accompanied by interactive Daily, Monthly, and Yearly Recharts curves showing the verified <b>52.09%</b> profit margin across category, region, and custom date filter dropdowns.",
         styles["Body"],
     ))
+    story.append(Spacer(1, 14))
 
     story.append(Paragraph("5.2.4 K-Means RFM Segmentation &amp; Retention Cohorts", styles["SubHeading"]))
     add_figure(
         story,
         ASSETS / "segmentation-ui.jpg",
-        "Fig. 16. UI Snapshot: RFM Customer Segmentation &amp; K-Means Scatter Analysis",
+        "Fig. 9. UI Snapshot: RFM Customer Segmentation &amp; K-Means Scatter Analysis",
         styles,
-        width=6.25 * inch,
-        height=3.9 * inch,
+        width=6.50 * inch,
+        height=4.15 * inch,
     )
     story.append(Paragraph(
-        "<b>Fig. 16 (RFM Segmentation Interface):</b> Visualizes five automatically ranked K-Means cohorts across the 65 demo "
+        "<b>Fig. 9 (RFM Segmentation Interface):</b> Visualizes five automatically ranked K-Means cohorts across the 65 demo "
         "customers, pairing summary cohort cards (VIP 10, Loyal 18, Potential 8, At-Risk 18, Lost 11) with a side-by-side "
         "Revenue Contribution bar chart and a Frequency vs. Monetary scatter cluster map. Color-coded retention badges translate raw K-Means cluster rankings immediately into concrete CRM loyalty or win-back actions.",
         styles["Body"],
     ))
+    story.append(Spacer(1, 14))
 
-    story.append(Paragraph("5.3 Quantitative ML Evaluation, Plots &amp; Runtime Benchmarks", styles["SectionHeading"]))
+    story.append(Paragraph("5.3 Quantitative ML Evaluation &amp; Runtime Benchmarks", styles["SectionHeading"]))
     story.append(Paragraph(
         "Quantitative evaluation was conducted directly against the production demo dataset (1,503 transactional rows spanning "
         "180 contiguous daily revenue periods totaling $2,347,969.23, with mean daily revenue of $16,993.46). Visual model "
@@ -389,47 +377,23 @@ def append_part2(story, styles, make_table):
         styles["Body"],
     ))
 
-    add_figure(
-        story,
-        ASSETS / "fig12_forecast_results.png",
-        "Fig. 17. Machine Learning 30-Day Sales Forecast with 90% Confidence Bounds",
-        styles,
-        width=6.0 * inch,
-        height=2.85 * inch,
-    )
     story.append(Paragraph(
-        "<b>Fig. 17</b> plots historical daily revenue alongside the 30-day forward projection and shaded 90% residual confidence "
-        "band. As summarized quantitatively in <b>TABLE XIV</b>, Random Forest attained the lowest absolute error (MAE $5,315.46) "
+        "For forward demand forecasting across the 180-day historical series and 30-day prediction horizon with 90% residual confidence "
+        "bounds, quantitative benchmarks in <b>TABLE XIV</b> show that Random Forest attained the lowest absolute error (MAE $5,315.46) "
         "while Linear Regression minimized relative percentage error (MAPE 35.85%), demonstrating why exposing all four models "
         "equips executives to compare conservative baselines against non-linear gradient-boosted estimators.",
         styles["Body"],
     ))
 
-    add_figure(
-        story,
-        ASSETS / "fig13_anomaly_results.png",
-        "Fig. 18. Revenue Anomaly Detection Timeline (Isolation Forest &amp; Z-Score Alerts)",
-        styles,
-        width=6.0 * inch,
-        height=2.85 * inch,
-    )
     story.append(Paragraph(
-        "<b>Fig. 18</b> demonstrates Isolation Forest + Z-score anomaly detection configured at 5% contamination, automatically "
-        "isolating <b>9 anomalous trading days</b> across the 180-day window in 286.0 ms so operations leads can audit promotional "
+        "In anomaly surveillance, Isolation Forest + Z-score detection configured at 5% contamination automatically "
+        "isolated <b>9 anomalous trading days</b> across the 180-day window in 286.0 ms so operations leads can audit promotional "
         "spikes or fulfillment disruptions immediately.",
         styles["Body"],
     ))
 
-    add_figure(
-        story,
-        ASSETS / "fig_rfm_results.png",
-        "Fig. 19. Customer RFM Segment Revenue Contribution &amp; Cohort Distribution (N = 65)",
-        styles,
-        width=6.1 * inch,
-        height=2.75 * inch,
-    )
     story.append(Paragraph(
-        "<b>Fig. 19</b> and <b>TABLE XIII</b> quantify a striking Pareto concentration uncovered by K-Means RFM clustering: "
+        "<b>TABLE XIII</b> quantifies a striking Pareto concentration uncovered by K-Means RFM clustering: "
         "although <b>VIP Customers</b> represent only <b>10 accounts (15.38%)</b>, their high purchase frequency (avg 47.0 orders) "
         "and $2,179.87 order size drive <b>$1,027,884.95 (43.78% of total company revenue)</b>. Conversely, <b>18 At-Risk "
         "customers ($211,079.97)</b> and <b>11 Lost accounts ($207,851.32)</b> represent actionable churn-recovery targets.",

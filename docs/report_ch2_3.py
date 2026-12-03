@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "report_assets"
 
 
-def add_figure(story, img_path: Path, caption: str, styles, width=6.1 * inch, height=3.05 * inch):
+def add_figure(story, img_path: Path, caption: str, styles, width=6.45 * inch, height=4.40 * inch):
     if img_path.exists():
         img = Image(str(img_path), width=width, height=height, kind="proportional")
         img.hAlign = "CENTER"
@@ -155,13 +155,13 @@ def append_ch2_3(story, styles, make_table):
     add_figure(
         story,
         ASSETS / "fig2_usecase.png",
-        "Fig. 2. Use Case Diagram of InsightAI Multi-Tenant BI Platform",
+        "Fig. 1. UML Use Case Diagram of InsightAI Platform",
         styles,
         width=6.45 * inch,
-        height=3.35 * inch,
+        height=4.45 * inch,
     )
     story.append(Paragraph(
-        "<b>Fig. 2</b> illustrates actor boundaries across Authenticated Business Users, Demo Explorers, and Platform "
+        "<b>Fig. 1</b> illustrates actor boundaries across Authenticated Business Users, Demo Explorers, and Platform "
         "Administrators interacting with dataset ingestion, KPI exploration, ML forecasting/segmentation/anomaly modules, "
         "conversational Q&amp;A, and executive PDF exports. Formal triggers and expected postconditions for all core use "
         "cases are detailed in <b>TABLE VI</b>.",
@@ -184,13 +184,13 @@ def append_ch2_3(story, styles, make_table):
     add_figure(
         story,
         ASSETS / "fig3_architecture.png",
-        "Fig. 3. Four-Tier Technical Architecture of InsightAI",
+        "Fig. 2. Four-Tier Technical Architecture Diagram of InsightAI",
         styles,
         width=6.45 * inch,
-        height=3.40 * inch,
+        height=4.45 * inch,
     )
     story.append(Paragraph(
-        "As shown in <b>Fig. 3</b>, <b>Tier 1 (Presentation Layer)</b> renders a React 18 TypeScript Single-Page "
+        "As shown in <b>Fig. 2</b>, <b>Tier 1 (Presentation Layer)</b> renders a React 18 TypeScript Single-Page "
         "Application styled via Tailwind CSS utilities and interactive Recharts canvases. <b>Tier 2 (ASGI Gateway &amp; Auth "
         "Middleware)</b> executes FastAPI request routing, Pydantic v2 validation, CORS origin verification, rate limiting, "
         "and JWT identity extraction. <b>Tier 3 (Analytics &amp; ML Compute Layer)</b> encapsulates DataProcessor, "
@@ -199,16 +199,8 @@ def append_ch2_3(story, styles, make_table):
         "spreadsheet binaries on local disk or S3 buckets, supplemented by Celery and Redis for asynchronous execution.",
         styles["Body"],
     ))
-    add_figure(
-        story,
-        ASSETS / "fig3b_frontend_arch.png",
-        "Fig. 4. Frontend React Component, Context Provider &amp; API Client Architecture",
-        styles,
-        width=6.45 * inch,
-        height=3.35 * inch,
-    )
     story.append(Paragraph(
-        "<b>Fig. 4</b> zooms into the browser presentation tier. Route components are wrapped with <b>React.lazy()</b> and "
+        "Inside the browser presentation tier, route components are wrapped with <b>React.lazy()</b> and "
         "<b>Suspense</b> inside BrowserRouter so landing-page visitors download minimal JavaScript bundles before signing in. "
         "Three centralized context providers—<b>AuthContext</b> (token lifecycle and profile state), <b>DatasetContext</b> "
         "(active workspace selection and seamless switching across datasets), and <b>ThemeContext</b> (obsidian-violet dark "
@@ -221,31 +213,18 @@ def append_ch2_3(story, styles, make_table):
     add_figure(
         story,
         ASSETS / "fig4_sequence.png",
-        "Fig. 5. Sequence Diagram: Dataset Upload, Cleaning &amp; Predictive ML Pipeline",
+        "Fig. 3. UML Sequence Diagram: Dataset Upload, Cleaning &amp; ML Pipeline",
         styles,
         width=6.45 * inch,
-        height=3.35 * inch,
+        height=4.45 * inch,
     )
     story.append(Paragraph(
-        "<b>Fig. 5</b> traces end-to-end synchronous and analytical execution from multipart file submission to dashboard "
+        "<b>Fig. 3</b> traces end-to-end synchronous and analytical execution from multipart file submission to dashboard "
         "rendering. Upon POST /api/datasets/upload, FastAPI authenticates the Bearer token, forwards bytes to DataProcessor, "
         "saves cleaned parquet/CSV artifacts via StorageService, writes column statistics to DatasetColumn rows, and returns "
-        "an immediate completeness score so the frontend immediately queries /overview, /forecast, /segmentation, and /anomalies.",
-        styles["Body"],
-    ))
-    add_figure(
-        story,
-        ASSETS / "fig4b_sequence_chat_pdf.png",
-        "Fig. 6. Sequence Diagram: Grounded Ask InsightAI &amp; Executive PDF Generation",
-        styles,
-        width=6.45 * inch,
-        height=3.35 * inch,
-    )
-    story.append(Paragraph(
-        "<b>Fig. 6</b> captures interactive decision workflows. During natural-language queries, Ask InsightAI computes fresh "
-        "dataset-grounded figures via AnalyticsEngine before synthesizing prose and optional inline Recharts specs. Similarly, "
-        "clicking Generate PDF triggers ReportService to render crisp Matplotlib charts in memory and embed them directly "
-        "into a formatted multi-page ReportLab PDF stored in the reports directory for instant binary streaming.",
+        "an immediate completeness score so the frontend immediately queries /overview, /forecast, /segmentation, and /anomalies. "
+        "During interactive Ask InsightAI and reporting workflows, AnalyticsEngine computes fresh dataset-grounded figures before "
+        "synthesizing answers, while ReportService renders crisp Matplotlib charts inside downloadable ReportLab PDF briefings.",
         styles["Body"],
     ))
 
@@ -253,13 +232,13 @@ def append_ch2_3(story, styles, make_table):
     add_figure(
         story,
         ASSETS / "fig5_class.png",
-        "Fig. 7. Class &amp; Service Module Diagram of InsightAI Backend",
+        "Fig. 4. UML Class &amp; Service Module Diagram of InsightAI Backend",
         styles,
         width=6.45 * inch,
-        height=3.35 * inch,
+        height=4.45 * inch,
     )
     story.append(Paragraph(
-        "<b>Fig. 7</b> presents the object-oriented and functional decomposition of core backend modules: "
+        "<b>Fig. 4</b> presents the object-oriented and functional decomposition of core backend modules: "
         "<b>DataProcessor</b> handles extension validation, byte parsing, heuristic role assignment, and spreadsheet hygiene; "
         "<b>AnalyticsEngine</b> encapsulates stateful Pandas filtering across date, category, and region slices alongside KPI "
         "variance computation; <b>StorageService</b> provides uniform save/read abstractions over local disk and cloud object "
@@ -269,30 +248,21 @@ def append_ch2_3(story, styles, make_table):
         styles["Body"],
     ))
 
-    story.append(Paragraph("3.4 Data Flow Modeling (Level 0 &amp; Level 1 DFDs)", styles["SectionHeading"]))
-    add_figure(
-        story,
-        ASSETS / "fig6a_dfd_level0.png",
-        "Fig. 8. Context-Level Data Flow Diagram (Level 0 DFD) of InsightAI",
-        styles,
-        width=5.9 * inch,
-        height=2.75 * inch,
-    )
+    story.append(Paragraph("3.4 Data Flow Modeling", styles["SectionHeading"]))
     add_figure(
         story,
         ASSETS / "fig6_dfd.png",
-        "Fig. 9. Detailed Data Flow Diagram (Level 1 DFD) of InsightAI",
+        "Fig. 5. Detailed Data Flow Diagram (DFD) of InsightAI",
         styles,
         width=6.45 * inch,
-        height=3.30 * inch,
+        height=4.30 * inch,
     )
     story.append(Paragraph(
-        "At the highest abstraction shown in <b>Fig. 8 (Level 0 Context DFD)</b>, the Business User submits spreadsheets, "
-        "filter criteria, and questions to InsightAI (Process 0.0) and receives KPIs, forecasts, cohorts, alerts, and PDF "
-        "documents backed by PostgreSQL and File Storage. Expanding this core in <b>Fig. 9 (Level 1 DFD)</b> decomposes data "
-        "movement into Process 1.0 (Authentication &amp; Upload Validation), Process 2.0 (Cleaning &amp; Role Inference), Process "
-        "3.0 (AnalyticsEngine &amp; ML Models), and Process 4.0 (Grounded Q&amp;A &amp; PDF Report Synthesis), eliminating "
-        "ambiguous state mutations across storage stores D1 and D2.",
+        "As modeled in <b>Fig. 5 (Data Flow Diagram)</b>, the Business User submits spreadsheets, "
+        "filter criteria, and analytical questions while receiving KPIs, forecasts, cohorts, and PDF documents backed by "
+        "three persistent Data Stores (D1–D3). Data movement is decomposed cleanly across Process 1.0 (Authentication &amp; Upload "
+        "Validation), Process 2.0 (Cleaning &amp; Role Inference), Process 3.0 (KPIs &amp; ML Inference), and Process 4.0 "
+        "(Grounded Ask InsightAI &amp; PDF Synthesis), eliminating ambiguous state mutations across stores D1–D3.",
         styles["Body"],
     ))
 
@@ -307,17 +277,9 @@ def append_ch2_3(story, styles, make_table):
         styles["Body"],
     ))
 
-    story.append(Paragraph("3.6 Relational Database Schema &amp; E-R Modeling", styles["SectionHeading"]))
-    add_figure(
-        story,
-        ASSETS / "fig7_er.png",
-        "Fig. 10. Entity-Relationship (E-R) Diagram of InsightAI PostgreSQL Schema",
-        styles,
-        width=6.45 * inch,
-        height=3.35 * inch,
-    )
+    story.append(Paragraph("3.6 Relational Database Schema Design", styles["SectionHeading"]))
     story.append(Paragraph(
-        "<b>Fig. 10</b> illustrates the third-normal-form relational database design implemented via SQLAlchemy 2.0 models. "
+        "InsightAI persists state using a third-normal-form relational database design implemented via SQLAlchemy 2.0 models. "
         "One <b>User</b> owns many <b>Dataset</b> and <b>Report</b> records via cascading foreign keys; each <b>Dataset</b> "
         "tracks both immutable raw file paths and cleaned CSV paths alongside JSON data-quality audits, fanning out in 1:N "
         "cardinality to <b>DatasetColumn</b> metadata definitions and cached <b>AnalyticsResult</b> JSON snapshots. Detailed "

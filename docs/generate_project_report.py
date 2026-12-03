@@ -113,12 +113,14 @@ def make_table(rows, col_widths, styles, pad_y=5.5):
     return tbl
 
 
-def _add_grouped_index(story, groups, styles):
+def _add_grouped_index(story, groups, styles, item_space=3.2):
     for g_idx, (heading, items) in enumerate(groups):
         story.append(Paragraph(heading, styles["IndexGroup"]))
         story.append(HRFlowable(width="100%", thickness=0.6, color=colors.HexColor("#CBD5E1"), spaceBefore=1, spaceAfter=4))
         for item in items:
             story.append(Paragraph(item, styles["IndexItem"]))
+            if item_space > 0:
+                story.append(Spacer(1, item_space))
         if g_idx < len(groups) - 1:
             story.append(Spacer(1, 3))
 
@@ -290,37 +292,23 @@ def build_report():
     story.append(PageBreak())
     story.append(Paragraph("List of Figures", styles["FrontHeading"]))
     figure_groups = [
-        ("1. Chapter 1: Introduction", [
-            "Fig. 1. End-to-End System Flow Block Diagram of InsightAI",
+        ("1. Chapter 2: Requirement Engineering", [
+            "Fig. 1. UML Use Case Diagram of InsightAI Platform",
         ]),
-        ("2. Chapter 2: Requirement Engineering", [
-            "Fig. 2. Use Case Diagram of InsightAI Multi-Tenant BI Platform",
+        ("2. Chapter 3: Analysis, Conceptual Design &amp; Technical Architecture", [
+            "Fig. 2. Four-Tier Technical Architecture Diagram of InsightAI",
+            "Fig. 3. UML Sequence Diagram: Dataset Upload, Cleaning &amp; ML Pipeline",
+            "Fig. 4. UML Class &amp; Service Module Diagram of InsightAI Backend",
+            "Fig. 5. Detailed Data Flow Diagram (DFD) of InsightAI",
         ]),
-        ("3. Chapter 3: Analysis, Conceptual Design &amp; Technical Architecture", [
-            "Fig. 3. Four-Tier Technical Architecture of InsightAI",
-            "Fig. 4. Frontend React Component, Context Provider &amp; API Client Architecture",
-            "Fig. 5. Sequence Diagram: Dataset Upload, Cleaning &amp; Predictive ML Pipeline",
-            "Fig. 6. Sequence Diagram: Grounded Ask InsightAI &amp; Executive PDF Generation",
-            "Fig. 7. Class &amp; Service Module Diagram of InsightAI Backend",
-            "Fig. 8. Context-Level Data Flow Diagram (Level 0 DFD) of InsightAI",
-            "Fig. 9. Detailed Data Flow Diagram (Level 1 DFD) of InsightAI",
-            "Fig. 10. Entity-Relationship (E-R) Diagram of InsightAI PostgreSQL Schema",
-        ]),
-        ("4. Chapter 4: Implementation &amp; Testing", [
-            "Fig. 11. End-to-End Machine Learning Feature Engineering &amp; Inference Pipeline",
-            "Fig. 12. DevOps CI/CD &amp; Production Cloud Deployment Topology",
-        ]),
-        ("5. Chapter 5: Results &amp; Discussion", [
-            "Fig. 13. UI Snapshot: Public Landing Page &amp; Hero Analytics Showcase",
-            "Fig. 14. UI Snapshot: Split-Screen Authentication &amp; 1-Click Demo Workspace",
-            "Fig. 15. UI Snapshot: Executive Analytics Dashboard ($2.35M Revenue, 52.09% Margin)",
-            "Fig. 16. UI Snapshot: RFM Customer Segmentation &amp; K-Means Scatter Plot",
-            "Fig. 17. Machine Learning 30-Day Sales Forecast with 90% Confidence Bounds",
-            "Fig. 18. Revenue Anomaly Detection Timeline (Isolation Forest &amp; Z-Score Alerts)",
-            "Fig. 19. Customer RFM Segment Revenue Contribution &amp; Cohort Distribution (N = 65)",
+        ("3. Chapter 5: Results &amp; Discussion (User Interface Snapshots)", [
+            "Fig. 6. UI Snapshot: Public Landing Page &amp; Hero Analytics Showcase",
+            "Fig. 7. UI Snapshot: Split-Screen Authentication &amp; 1-Click Demo Workspace",
+            "Fig. 8. UI Snapshot: Executive Analytics Dashboard ($2.35M Revenue, 52.09% Margin)",
+            "Fig. 9. UI Snapshot: RFM Customer Segmentation &amp; K-Means Scatter Plot",
         ]),
     ]
-    _add_grouped_index(story, figure_groups, styles)
+    _add_grouped_index(story, figure_groups, styles, item_space=16)
 
     # ==================== PAGE X: FULL-PAGE LIST OF TABLES ====================
     story.append(PageBreak())
@@ -361,7 +349,7 @@ def build_report():
             "TABLE XIX. Verified GitHub Commit &amp; Version History (Appendix D)",
         ]),
     ]
-    _add_grouped_index(story, table_groups, styles)
+    _add_grouped_index(story, table_groups, styles, item_space=0)
 
     # ==================== PAGE XI: FULL-PAGE ABBREVIATIONS ====================
     story.append(PageBreak())

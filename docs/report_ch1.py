@@ -97,16 +97,8 @@ def append_ch1(story, styles, make_table, next_template):
         "aggregation-grounded conversational intelligence, and vector-crisp ReportLab PDF compilation:",
         styles["Body"],
     ))
-    add_figure(
-        story,
-        ASSETS / "fig1_block_diagram.png",
-        "Fig. 1. End-to-End System Flow Block Diagram of InsightAI",
-        styles,
-        width=6.45 * inch,
-        height=3.55 * inch,
-    )
     story.append(Paragraph(
-        "As depicted in <b>Fig. 1</b>, Stage 1 validates incoming uploads by extension whitelist and byte-size ceiling before "
+        "Specifically, the five-stage operational workflow operates sequentially from upload to decision: Stage 1 validates incoming uploads by extension whitelist and byte-size ceiling before "
         "persisting immutable raw files through the storage abstraction layer. Stage 2 invokes <b>DataProcessor</b> to "
         "normalize headers to snake_case, strip currency punctuation, parse temporal strings, remove duplicate records, "
         "impute null numeric entries via column medians, and compute a weighted completeness score. Stage 3 feeds the "

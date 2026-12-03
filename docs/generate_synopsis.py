@@ -56,7 +56,7 @@ def make_synopsis_table(rows, col_widths, styles):
     return tbl
 
 
-def add_figure(story, img_path: Path, caption: str, styles, width=5.75 * inch, height=3.00 * inch):
+def add_figure(story, img_path: Path, caption: str, styles, width=5.75 * inch, height=3.85 * inch):
     if img_path.exists():
         im = Image(str(img_path), width=width, height=height, kind="proportional")
         im.hAlign = "CENTER"
@@ -201,7 +201,7 @@ def build_synopsis():
         "revenue, profit) with interactive user overrides.",
         "<b>Stage 3 – Real-Time AnalyticsEngine:</b> Filters active records across date range, category, and region slices "
         "to compute Total Revenue, Units Sold, Total Profit, Orders, Average Order Value, Active Customers, and period-over-period growth.",
-        "<b>Stage 4 – Predictive Machine Learning Suite:</b> Executes three coordinated tracks depicted in <b>Fig.1</b>: "
+        "<b>Stage 4 – Predictive Machine Learning Suite:</b> Executes three coordinated tracks depicted in the unified pipeline: "
         "(a) 7/30/90-day forecasting across XGBoost, Random Forest, Linear Regression, and Moving Average with 90% empirical "
         "bounds; (b) K-Means RFM clustering (k=5: VIP, Loyal, Potential, At-Risk, Lost); and (c) Isolation Forest + Z-score anomaly detection.",
         "<b>Stage 5 – Grounded Ask InsightAI &amp; ReportLab PDFs:</b> Ask InsightAI computes verified Pandas metrics via "
@@ -209,7 +209,6 @@ def build_synopsis():
     ]:
         story.append(Paragraph("&bull; " + stg, styles["Bullet"]))
 
-    add_figure(story, ASSETS / "fig_ml_pipeline.png", "Fig.1. Proposed Multi-Track Machine Learning Feature Engineering & Inference Pipeline.", styles)
 
     # ==================== 5. OBJECTIVES ====================
     story.append(Paragraph("5. OBJECTIVES", styles["MainHead"]))
@@ -256,23 +255,21 @@ def build_synopsis():
     story.append(Paragraph("7. THEORETICAL ANALYSIS", styles["MainHead"]))
     story.append(Paragraph("7.1 Block Diagram", styles["SubHead"]))
     story.append(Paragraph(
-        "The end-to-end operational flow of InsightAI is modeled in <b>Fig.2</b>. Raw CSV/XLS/XLSX files enter through "
+        "The end-to-end operational flow of InsightAI is modeled in <b>Fig.1</b> (Detailed Data Flow Diagram). Raw CSV/XLS/XLSX files enter through "
         "authenticated multipart ingestion, pass through deterministic DataProcessor cleaning and 9-role heuristic mapping, "
         "populate AnalyticsEngine KPIs alongside three parallel ML inference engines (Forecasting, K-Means RFM clustering, and "
         "Isolation Forest anomaly detection), and surface in interactive Recharts dashboards, Ask InsightAI chat, and ReportLab PDF briefings.",
         styles["Body"],
     ))
-    add_figure(story, ASSETS / "fig1_block_diagram.png", "Fig.2. End-to-End System Flow Block Diagram of InsightAI.", styles)
+    add_figure(story, ASSETS / "fig6_dfd.png", "Fig.1. Detailed Data Flow Diagram (DFD) of InsightAI.", styles, width=5.75 * inch, height=3.85 * inch)
 
     story.append(Paragraph("7.2 Hardware/Software Designing", styles["SubHead"]))
     story.append(Paragraph(
         "System architecture separates browser rendering, API gateway routing, Python analytics/ML inference, and relational "
-        "persistence across four decoupled layers illustrated in <b>Fig.3</b>. The relational entity model storing users, "
-        "datasets, detected column metadata, cached analytics JSON, and generated PDF reports is depicted in <b>Fig.4</b>.",
+        "persistence across four decoupled layers illustrated in <b>Fig.2</b>. The relational entity schema stores normalized users, datasets, detected columns, cached analytics JSON, and generated PDF reports.",
         styles["Body"],
     ))
-    add_figure(story, ASSETS / "fig3_architecture.png", "Fig.3. Four-Tier Technical Architecture of InsightAI.", styles)
-    add_figure(story, ASSETS / "fig7_er.png", "Fig.4. Entity-Relationship (E-R) Schema Diagram of InsightAI Database.", styles)
+    add_figure(story, ASSETS / "fig3_architecture.png", "Fig.2. Four-Tier Technical Architecture of InsightAI.", styles, width=5.75 * inch, height=3.85 * inch)
     story.append(Paragraph(
         "The hardware environment required for both development/container orchestration and lightweight end-user browser access "
         "is summarized in <b>TABLE 2</b>, followed by the open-source backend, ML, and frontend stack in <b>TABLE 3</b>.",
