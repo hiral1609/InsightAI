@@ -278,3 +278,20 @@ BENCHMARK_TABLE = [
     ["Executive Narrative Insights", "generate_business_insights()", "1,057.8 ms", "5 cited strategic recommendations"],
     ["Ask InsightAI Query", "Natural-language revenue lookup", "494.6 ms", "Grounded product + $608,065.18 total"],
 ]
+
+
+RISK_MITIGATION_TABLE = [
+    ["Risk ID & Category", "Potential Failure / Threat", "Likelihood / Impact", "Concrete Mitigation Implemented in InsightAI"],
+    ["RSK-01 (Data Hygiene)", "Malformed CSV currencies, BOM headers, duplicate rows, or missing numeric entries.", "High / High", "DataProcessor normalizes snake_case headers, strips currency symbols, deduplicates records, and median-imputes nulls."],
+    ["RSK-02 (LLM Hallucination)", "External language model inventing inaccurate revenue sums or margins.", "Medium / Critical", "Aggregation-first compute_grounded_context() evaluates exact Pandas scalars before formatting narrative answers."],
+    ["RSK-03 (Cold-Start Latency)", "Free-tier Render web worker hibernating during idle intervals causing slow logins.", "High / Medium", "Frontend mounts useBackendWarmup() on public routes to fire asynchronous /health wakeups plus lazy bundle splitting."],
+    ["RSK-04 (Cross-Tenant Leak)", "Authenticated user attempting ID enumeration on /api/datasets/{id} routes.", "Low / Critical", "Every route verifies current_user via HS256 JWT and filters SQL queries strictly by dataset.user_id ownership."],
+    ["RSK-05 (Sparse Upload Crash)", "Small CSV upload (<14 days) triggering division-by-zero or empty forecast array.", "Medium / Medium", "AnalyticsEngine & ML modules enforce divide-by-zero guards and graceful baseline fallbacks."],
+]
+
+DATASET_TABLE = [
+    ["Sample Dataset File", "Format & Rows", "Dimensions / Columns", "Measured Purpose & Verified Quality Outcome"],
+    ["retail_sales_demo.csv", "CSV (1,503 rows)", "9 cols (order_id, order_date, customer_id, product_name, category, region, quantity, revenue, profit)", "Pre-loaded demo workspace ($2,347,969.23 revenue, 52.09% profit margin, 65 buyers); 100.0% completeness in 23.8 ms."],
+    ["ecommerce_orders_messy.csv", "CSV (225 raw rows)", "8 cols (transaction_date, client_id, item_name, department, territory, qty, total_amount, net_profit)", "Stress fixture testing messy currencies, 5 duplicate orders & 16 nulls -> cleaned to 220 valid rows (99.11%) in 11.7 ms."],
+    ["saas_subscriptions_sample.xlsx", "Excel XLSX (180 rows)", "Multi-sheet Excel subscription billing, MRR & plan tiers", "Verifies OpenPyXL XLSX parsing, synonym role detection, and recurring cohort metrics."],
+]
