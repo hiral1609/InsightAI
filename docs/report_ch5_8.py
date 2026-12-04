@@ -431,8 +431,9 @@ def append_ch5_8(story, styles, make_table):
     story.append(PageBreak())
     story.append(Paragraph("APPENDIX E — GIT/GITHUB COMMITS &amp; VERSION HISTORY", styles["ChapterTitle"]))
     story.append(Paragraph(
-        "Verified commit log extracted from https://github.com/hiral1609/InsightAI documenting incremental engineering milestones, "
-        "UI verification screenshots, and PDF documentation releases (TABLE XXI).",
+        "Verified GitHub commit log extracted from https://github.com/hiral1609/InsightAI documenting incremental engineering, testing, "
+        "ML, UI, and documentation milestones across all four team contributors (Arham Mehta, Divyanshu Patil, Hariom Patidar, and Hiral Shah, "
+        "including commits synced via the shared maintainer account hiral1609), summarized in TABLE XXI.",
         styles["Body"],
     ))
     _tbl(
