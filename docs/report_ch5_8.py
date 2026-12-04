@@ -143,7 +143,7 @@ def append_ch5_8(story, styles, make_table):
     story.append(Paragraph(
         "Three forecasting architectures—Linear Regression, Random Forest, and XGBoost—were evaluated on the Superstore demo "
         "time series across 30-day forward horizons. TABLE XIII compares MAE, RMSE, MAPE, projected totals, and training latency, "
-        "while Fig. 10 plots historical revenue alongside 90% prediction intervals.",
+        "while Fig. 11 plots historical revenue alongside 90% prediction intervals.",
         styles["Body"],
     ))
     _tbl(
@@ -157,14 +157,14 @@ def append_ch5_8(story, styles, make_table):
     _fig(
         story,
         ASSETS / "fig12_forecast_results.png",
-        "Fig. 10. 30-Day Sales Forecast with 90% Prediction Intervals (Demo Dataset).",
+        "Fig. 11. 30-Day Sales Forecast with 90% Prediction Intervals (Demo Dataset).",
         styles,
     )
 
     story.append(Paragraph("6.3 Quantitative Customer RFM Segmentation Analysis", styles["SectionHeading"]))
     story.append(Paragraph(
         "Standardized K-Means clustering (k = 5) partitioned all 65 distinct demo buyers into clear behavioral tiers (TABLE XIV, "
-        "Fig. 11). Notably, the top VIP Champions tier comprises just 10 buyers (15.38% of customers) yet drives $1,027,884.95 "
+        "Fig. 12). Notably, the top VIP Champions tier comprises just 10 buyers (15.38% of customers) yet drives $1,027,884.95 "
         "(43.78% of total revenue) with a 21.80 average order frequency, validating Pareto concentration for executive retention.",
         styles["Body"],
     ))
@@ -179,37 +179,37 @@ def append_ch5_8(story, styles, make_table):
     _fig(
         story,
         ASSETS / "fig_rfm_results.png",
-        "Fig. 11. Customer RFM Segment Revenue Contribution &amp; Cohort Distribution.",
+        "Fig. 12. Customer RFM Segment Revenue Contribution &amp; Cohort Distribution.",
         styles,
     )
 
     story.append(Paragraph("6.4 Hybrid Revenue Anomaly Detection Output", styles["SectionHeading"]))
     story.append(Paragraph(
         "Running Isolation Forest alongside Z-score residual thresholds identified 9 statistically anomalous trading days across "
-        "the demo dataset inside 286.0 ms (Fig. 12). High-severity surges pinpoint bulk enterprise procurement events (led by "
+        "the demo dataset inside 286.0 ms (Fig. 13). High-severity surges pinpoint bulk enterprise procurement events (led by "
         "Enterprise CRM Pro generating $608,065.18 across 190 orders), enabling finance teams to audit promotional spikes rapidly.",
         styles["Body"],
     ))
     _fig(
         story,
         ASSETS / "fig13_anomaly_results.png",
-        "Fig. 12. Revenue Anomaly Detection Timeline (Isolation Forest &amp; Z-Score).",
+        "Fig. 13. Revenue Anomaly Detection Timeline (Isolation Forest &amp; Z-Score).",
         styles,
     )
 
     story.append(Paragraph("6.5 Interactive Application UI Showcase &amp; Discussion", styles["SectionHeading"]))
     story.append(Paragraph(
-        "Figures 13 through 16 present verified desktop snapshots of the deployed InsightAI web interface: the public hero "
-        "landing page (Fig. 13), split-screen authentication and 1-click demo portal (Fig. 14), executive KPI and revenue breakdown "
-        "workspace (Fig. 15), and interactive RFM K-Means cluster scatter dashboard (Fig. 16). Discussion of results confirms "
+        "Figures 14 through 17 present verified desktop snapshots of the deployed InsightAI web interface: the public hero "
+        "landing page (Fig. 14), split-screen authentication and 1-click demo portal (Fig. 15), executive KPI and revenue breakdown "
+        "workspace (Fig. 16), and interactive RFM K-Means cluster scatter dashboard (Fig. 17). Discussion of results confirms "
         "that tree-based Random Forest minimizes MAE ($5,315.46) under volatile enterprise spikes while OLS Linear Regression "
         "retains lower relative percentage error (35.85% MAPE) and fast sub-10ms fitting.",
         styles["Body"],
     ))
-    _fig(story, SHOTS / "landing-hero.jpg", "Fig. 13. UI Snapshot: Public Landing Page &amp; Hero Analytics Showcase.", styles, h=3.45 * inch)
-    _fig(story, ASSETS / "auth-ui.jpg", "Fig. 14. UI Snapshot: Split-Screen Authentication &amp; 1-Click Demo Access.", styles, h=3.45 * inch)
-    _fig(story, SHOTS / "executive-dashboard.jpg", "Fig. 15. UI Snapshot: Executive Analytics Dashboard ($2.35M Revenue, 52.09% Margin).", styles, h=3.45 * inch)
-    _fig(story, ASSETS / "segmentation-ui.jpg", "Fig. 16. UI Snapshot: RFM Customer Segmentation &amp; K-Means Scatter Plot.", styles, h=3.45 * inch)
+    _fig(story, SHOTS / "landing-hero.jpg", "Fig. 14. UI Snapshot: Public Landing Page &amp; Hero Analytics Showcase.", styles, h=3.45 * inch)
+    _fig(story, ASSETS / "auth-ui.jpg", "Fig. 15. UI Snapshot: Split-Screen Authentication &amp; 1-Click Demo Access.", styles, h=3.45 * inch)
+    _fig(story, SHOTS / "executive-dashboard.jpg", "Fig. 16. UI Snapshot: Executive Analytics Dashboard ($2.35M Revenue, 52.09% Margin).", styles, h=3.45 * inch)
+    _fig(story, ASSETS / "segmentation-ui.jpg", "Fig. 17. UI Snapshot: RFM Customer Segmentation &amp; K-Means Scatter Plot.", styles, h=3.45 * inch)
 
     story.append(Paragraph("6.6 Key Architectural &amp; Analytical Findings", styles["SectionHeading"]))
     story.append(Paragraph(

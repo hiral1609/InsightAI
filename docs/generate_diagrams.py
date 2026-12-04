@@ -113,19 +113,31 @@ def _dfd_process(ax, cx, cy, r, pnum, name, fc="#EEF2FF", ec="#3730A3"):
 
 
 def make_fig6a_dfd_level0():
-    fig, ax = plt.subplots(figsize=(9.6, 6.2), dpi=240)
+    fig, ax = plt.subplots(figsize=(9.4, 6.5), dpi=240)
     ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
 
-    _dfd_entity(ax, 0.03, 0.37, 0.21, 0.24, "Business User /\nExecutive Analyst")
-    _dfd_process(ax, 0.50, 0.49, 0.18, "0.0", "InsightAI\nBI & Predictive\nML Platform", fc="#EEF2FF", ec="#3730A3")
-    _dfd_entity(ax, 0.76, 0.66, 0.21, 0.20, "External / LLM\nAPI (Optional)")
-    _dfd_store(ax, 0.75, 0.18, 0.22, 0.15, "D1", "PostgreSQL &\nFile Store")
+    _dfd_entity(ax, 0.02, 0.37, 0.21, 0.24, "Business User /\nExecutive Analyst")
 
-    _arrow(ax, 0.24, 0.54, 0.33, 0.54, "CSV/XLSX & Queries", fs=10.2, ly_off=0.03)
-    _arrow(ax, 0.33, 0.44, 0.24, 0.44, "KPIs, ML & PDF", fs=10.2, ly_off=-0.04)
-    _arrow(ax, 0.67, 0.56, 0.76, 0.74, "Grounded Prompt", fs=10.5, ly_off=0.025)
-    _arrow(ax, 0.76, 0.68, 0.67, 0.50, "Narrative Text", fs=10.5, ly_off=-0.035)
-    _arrow(ax, 0.66, 0.41, 0.75, 0.27, "SQL & Files", fs=10.5)
+    # True visual circle compensated for 9.4 x 6.5 canvas ratio
+    cx, cy, rx = 0.50, 0.49, 0.145
+    ry = rx * (9.4 / 6.5)
+    c = Ellipse((cx, cy), 2 * rx, 2 * ry, fc="#EEF2FF", ec="#3730A3", lw=2.5)
+    ax.add_patch(c)
+    ax.plot([cx - rx * 0.89, cx + rx * 0.89], [cy + ry * 0.36, cy + ry * 0.36], color="#3730A3", lw=1.5)
+    ax.text(cx, cy + ry * 0.58, "0.0", ha="center", va="center", fontsize=13.0, fontweight="bold", color="#3730A3")
+    ax.text(cx, cy - ry * 0.16, "InsightAI\nBI & Predictive\nML Platform", ha="center", va="center", fontsize=12.4, fontweight="bold", color="#0F172A", linespacing=1.2)
+
+    _dfd_entity(ax, 0.77, 0.67, 0.21, 0.20, "External LLM API\n(OpenAI / Gemini)")
+    _dfd_store(ax, 0.76, 0.14, 0.22, 0.16, "D1", "PostgreSQL &\nFile Store")
+
+    _arrow(ax, 0.23, 0.55, 0.355, 0.55, "CSV / XLSX &\nQueries", fs=10.2, ly_off=0.055, lx_off=-0.005)
+    _arrow(ax, 0.355, 0.42, 0.23, 0.42, "KPIs, ML &\nPDF Reports", fs=10.2, ly_off=-0.06, lx_off=-0.005)
+
+    # Parallel orthogonal-angled arrows to External LLM with generous separation
+    _arrow(ax, 0.635, 0.56, 0.77, 0.78, "Grounded Context", fs=10.2, ly_off=0.048, lx_off=-0.03)
+    _arrow(ax, 0.77, 0.69, 0.642, 0.49, "Narrative Answer", fs=10.2, ly_off=-0.045, lx_off=0.035)
+
+    _arrow(ax, 0.63, 0.37, 0.76, 0.23, "SQL & Files", fs=10.4, ly_off=0.035, lx_off=0.02)
 
     ax.set_title("Context-Level Data Flow Diagram (Level 0 DFD) of InsightAI", fontsize=14.8, fontweight="bold", color="#0F172A", pad=8)
     plt.tight_layout()
@@ -183,63 +195,129 @@ def make_fig6_dfd():
     plt.close(fig)
 
 
-def _crows_foot_h(ax, x_one, x_many, y, label="", fc_col="#1E293B"):
-    ax.plot([x_one, x_many], [y, y], color=fc_col, lw=1.9)
-    s = 1 if x_many > x_one else -1
-    ax.plot([x_one + s * 0.012, x_one + s * 0.012], [y - 0.015, y + 0.015], color=fc_col, lw=1.9)
-    ax.plot([x_many - s * 0.018, x_many], [y, y + 0.017], color=fc_col, lw=1.9)
-    ax.plot([x_many - s * 0.018, x_many], [y, y - 0.017], color=fc_col, lw=1.9)
-    ax.plot([x_many - s * 0.022, x_many - s * 0.022], [y - 0.015, y + 0.015], color=fc_col, lw=1.9)
-    if label:
-        ax.text((x_one + x_many) / 2, y + 0.022, label, ha="center", va="bottom", fontsize=10.2, fontweight="bold", color="#3730A3",
-                bbox=dict(boxstyle="round,pad=0.10", fc="white", ec="#CBD5E1", lw=0.5))
+def _chen_entity(ax, cx, cy, name, w=0.145, h=0.075):
+    ax.add_patch(Rectangle((cx - w / 2, cy - h / 2), w, h, fc="#92D050", ec="#0F172A", lw=1.9, zorder=4))
+    ax.text(cx, cy, name, ha="center", va="center", fontsize=12.0, fontweight="bold", style="italic", color="#0F172A", zorder=5)
 
 
-def _crows_foot_v(ax, x_one, y_one, x_many, y_many, label="", fc_col="#1E293B"):
-    ax.plot([x_one, x_many], [y_one, y_many], color=fc_col, lw=1.9)
-    ax.plot([x_one - 0.014, x_one + 0.014], [y_one - 0.012, y_one - 0.012], color=fc_col, lw=1.9)
-    ax.plot([x_many, x_many - 0.015], [y_many, y_many + 0.019], color=fc_col, lw=1.9)
-    ax.plot([x_many, x_many + 0.015], [y_many, y_many + 0.019], color=fc_col, lw=1.9)
-    ax.plot([x_many - 0.015, x_many + 0.015], [y_many + 0.023, y_many + 0.023], color=fc_col, lw=1.9)
-    if label:
-        ax.text((x_one + x_many) / 2 + 0.016, (y_one + y_many) / 2, label, ha="left", va="center", fontsize=10.0, fontweight="bold", color="#3730A3")
+def _chen_diamond(ax, cx, cy, name, w=0.118, h=0.088):
+    pts = [[cx, cy + h / 2], [cx + w / 2, cy], [cx, cy - h / 2], [cx - w / 2, cy]]
+    ax.add_patch(Polygon(pts, fc="#F59E0B", ec="#0F172A", lw=1.7, zorder=4))
+    ax.text(cx, cy, name, ha="center", va="center", fontsize=10.6, fontweight="bold", color="#0F172A", zorder=5)
+
+
+def _chen_attr(ax, ex, ey, ox, oy, label, pk=False, w=0.096, h=0.062):
+    ax.plot([ex, ox], [ey, oy], color="#1E293B", lw=1.35, zorder=1)
+    ax.add_patch(Ellipse((ox, oy), w, h, fc="#4FD1C5", ec="#0F172A", lw=1.35, zorder=3))
+    ax.text(ox, oy, label, ha="center", va="center", fontsize=9.8, fontweight="bold", color="#0F172A", zorder=5)
+    if pk:
+        uw = min(w * 0.56, 0.011 * len(label) + 0.015)
+        ax.plot([ox - uw / 2, ox + uw / 2], [oy - 0.014, oy - 0.014], color="#0F172A", lw=1.4, zorder=6)
 
 
 def make_fig7_er():
-    # TALLER CANVAS + SANS-SERIF CLEAN TYPOGRAPHY SO 100% OF TEXT FITS INSIDE BOXES AT LARGE FONT!
-    fig, ax = plt.subplots(figsize=(9.4, 6.7), dpi=240)
+    # AUTHENTIC CHEN E-R DIAGRAM (Rectangles = Entities, Ovals = Attributes, Diamonds = Relationships)
+    fig, ax = plt.subplots(figsize=(10.0, 7.0), dpi=240)
     ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
 
-    entities = [
-        (0.02, 0.56, 0.26, 0.36, "USERS", "#F5F3FF", "#6D28D9",
-         ["PK  id (INT)", "    name, email (UNQ)", "    hashed_password", "    role, company", "    created_at (TZ)"]),
-        (0.36, 0.56, 0.27, 0.36, "DATASETS", "#EEF2FF", "#4338CA",
-         ["PK  id (INT)", "FK  user_id -> users.id", "    name, file_path", "    cleaned_file_path", "    rows, status, quality"]),
-        (0.71, 0.56, 0.27, 0.36, "DATASET_COLUMNS", "#EFF6FF", "#1D4ED8",
-         ["PK  id (INT)", "FK  dataset_id -> ds.id", "    column_name", "    detected_type, role", "    missing, unique_cnt"]),
-        (0.11, 0.06, 0.34, 0.32, "REPORTS", "#ECFDF5", "#059669",
-         ["PK  id (INT)", "FK  user_id -> users.id", "FK  dataset_id -> datasets.id", "    title, report_path", "    status, created_at"]),
-        (0.55, 0.06, 0.35, 0.32, "ANALYTICS_RESULTS", "#ECFEFF", "#0284C7",
-         ["PK  id (INT)", "FK  dataset_id -> datasets.id", "    analysis_type", "    results_json (JSON)", "    created_at (TZ)"]),
-    ]
-    for x, y, w, h, title, fc, ec, fields in entities:
-        hdr_h = 0.08
-        ax.add_patch(Rectangle((x, y + h - hdr_h), w, hdr_h, fc=ec, ec=ec, lw=2.0))
-        ax.add_patch(Rectangle((x, y), w, h - hdr_h, fc=fc, ec=ec, lw=2.0))
-        ax.text(x + w / 2, y + h - hdr_h / 2, title, ha="center", va="center", fontsize=12.4, fontweight="bold", color="white")
-        ax.text(x + 0.012, y + h - hdr_h - 0.016, "\n".join(fields), ha="left", va="top", fontsize=11.4, fontweight="medium",
-                color="#0F172A", family="sans-serif", linespacing=1.30)
+    e_user = (0.21, 0.71)
+    e_ds = (0.55, 0.71)
+    e_col = (0.81, 0.49)
+    e_res = (0.63, 0.22)
+    e_rep = (0.21, 0.22)
 
-    _crows_foot_h(ax, 0.28, 0.36, 0.74, "1:N owns")
-    _crows_foot_h(ax, 0.63, 0.71, 0.74, "1:N has")
-    ax.plot([0.14, 0.14, 0.21], [0.56, 0.47, 0.47], color="#1E293B", lw=1.9)
-    _crows_foot_v(ax, 0.21, 0.47, 0.21, 0.38, "1:N exports")
-    ax.plot([0.44, 0.44, 0.37], [0.56, 0.47, 0.47], color="#1E293B", lw=1.9)
-    _crows_foot_v(ax, 0.37, 0.47, 0.37, 0.38, "1:N reports")
-    ax.plot([0.56, 0.56, 0.72], [0.56, 0.47, 0.47], color="#1E293B", lw=1.9)
-    _crows_foot_v(ax, 0.72, 0.47, 0.72, 0.38, "1:N caches")
+    # 1. User -- Uploads -- Dataset
+    r_up = (0.38, 0.71)
+    ax.plot([e_user[0], e_ds[0]], [e_user[1], e_ds[1]], color="#7F1D1D", lw=1.8, zorder=2)
+    _chen_diamond(ax, r_up[0], r_up[1], "Uploads")
+    ax.text(0.30, 0.735, "1", fontsize=11.0, fontweight="bold", style="italic", color="#DC2626")
+    ax.text(0.452, 0.735, "1..*", fontsize=11.0, fontweight="bold", style="italic", color="#DC2626")
 
-    ax.set_title("Crow's Foot Entity-Relationship (E-R) Diagram of InsightAI Schema", fontsize=14.8, fontweight="bold", color="#0F172A", pad=8)
+    # 2. User -- Exports -- Report
+    r_exp = (0.21, 0.465)
+    ax.plot([e_user[0], e_rep[0]], [e_user[1], e_rep[1]], color="#7F1D1D", lw=1.8, zorder=2)
+    _chen_diamond(ax, r_exp[0], r_exp[1], "Exports")
+    ax.text(0.225, 0.642, "1", fontsize=11.0, fontweight="bold", style="italic", color="#DC2626")
+    ax.text(0.225, 0.285, "0..*", fontsize=11.0, fontweight="bold", style="italic", color="#DC2626")
+
+    # 3. Dataset -- Defines -- DatasetColumn
+    r_def = (0.695, 0.59)
+    ax.plot([e_ds[0] + 0.06, 0.695, 0.695, e_col[0]], [e_ds[1] - 0.012, e_ds[1] - 0.012, e_col[1], e_col[1]], color="#7F1D1D", lw=1.8, zorder=2)
+    _chen_diamond(ax, r_def[0], r_def[1], "Defines")
+    ax.text(0.652, 0.718, "1", fontsize=11.0, fontweight="bold", style="italic", color="#DC2626")
+    ax.text(0.706, 0.512, "1..*", fontsize=11.0, fontweight="bold", style="italic", color="#DC2626")
+
+    # 4. Dataset -- Generates -- AnalyticsResult
+    r_gen = (0.585, 0.465)
+    ax.plot([e_ds[0] + 0.02, 0.585, 0.585, e_res[0]], [e_ds[1], e_ds[1] - 0.12, e_res[1] + 0.12, e_res[1]], color="#7F1D1D", lw=1.8, zorder=2)
+    _chen_diamond(ax, r_gen[0], r_gen[1], "Generates")
+    ax.text(0.598, 0.642, "1", fontsize=11.0, fontweight="bold", style="italic", color="#DC2626")
+    ax.text(0.618, 0.285, "1..*", fontsize=11.0, fontweight="bold", style="italic", color="#DC2626")
+
+    # 5. Dataset -- Summarizes -- Report
+    r_sum = (0.415, 0.22)
+    ax.plot([e_ds[0] - 0.03, 0.415, 0.415, e_rep[0]], [e_ds[1], 0.465, e_rep[1], e_rep[1]], color="#7F1D1D", lw=1.8, zorder=2)
+    _chen_diamond(ax, r_sum[0], r_sum[1], "Summarizes", w=0.132, h=0.090)
+    ax.text(0.478, 0.635, "1", fontsize=11.0, fontweight="bold", style="italic", color="#DC2626")
+    ax.text(0.310, 0.242, "0..*", fontsize=11.0, fontweight="bold", style="italic", color="#DC2626")
+
+    # Attribute Ovals for User
+    for ox, oy, lbl, pk in [
+        (0.06, 0.615, "company", False),
+        (0.055, 0.71, "role", False),
+        (0.068, 0.805, "email", False),
+        (0.135, 0.895, "name", False),
+        (0.24, 0.915, "user_id", True),
+        (0.33, 0.845, "password", False),
+    ]:
+        _chen_attr(ax, e_user[0], e_user[1], ox, oy, lbl, pk=pk)
+
+    # Attribute Ovals for Dataset (well-spaced top arc)
+    for ox, oy, lbl, pk in [
+        (0.42, 0.865, "ds_id", True),
+        (0.49, 0.935, "name", False),
+        (0.60, 0.935, "file_path", False),
+        (0.70, 0.885, "row_count", False),
+        (0.775, 0.805, "quality", False),
+    ]:
+        _chen_attr(ax, e_ds[0], e_ds[1], ox, oy, lbl, pk=pk, w=0.100)
+
+    # Attribute Ovals for DatasetColumn (clean non-overlapping right arc)
+    for ox, oy, lbl, pk in [
+        (0.835, 0.665, "col_id", True),
+        (0.940, 0.605, "col_name", False),
+        (0.948, 0.490, "dtype", False),
+        (0.935, 0.375, "role", False),
+        (0.815, 0.315, "missing", False),
+    ]:
+        _chen_attr(ax, e_col[0], e_col[1], ox, oy, lbl, pk=pk, w=0.090)
+
+    # Attribute Ovals for AnalyticsResult
+    for ox, oy, lbl, pk in [
+        (0.525, 0.08, "res_id", True),
+        (0.645, 0.06, "type", False),
+        (0.770, 0.09, "results_json", False),
+        (0.840, 0.195, "created_at", False),
+    ]:
+        _chen_attr(ax, e_res[0], e_res[1], ox, oy, lbl, pk=pk, w=0.112)
+
+    # Attribute Ovals for Report
+    for ox, oy, lbl, pk in [
+        (0.06, 0.315, "rep_id", True),
+        (0.055, 0.215, "title", False),
+        (0.082, 0.105, "report_path", False),
+        (0.20, 0.065, "status", False),
+        (0.315, 0.09, "created_at", False),
+    ]:
+        _chen_attr(ax, e_rep[0], e_rep[1], ox, oy, lbl, pk=pk, w=0.112)
+
+    _chen_entity(ax, *e_user, "User")
+    _chen_entity(ax, *e_ds, "Dataset")
+    _chen_entity(ax, *e_col, "DatasetColumn", w=0.155)
+    _chen_entity(ax, *e_res, "AnalyticsResult", w=0.165)
+    _chen_entity(ax, *e_rep, "Report")
+
+    ax.set_title("Chen Entity-Relationship (E-R) Diagram of InsightAI Database Schema", fontsize=14.6, fontweight="bold", color="#0F172A", pad=8)
     plt.tight_layout()
     fig.savefig(OUT / "fig7_er.png")
     plt.close(fig)

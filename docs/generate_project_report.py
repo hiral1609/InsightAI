@@ -303,25 +303,26 @@ def build_report():
         ("Chapter 3 — System Design &amp; Architecture", [
             "Fig. 3. Four-Tier Technical Architecture Diagram of InsightAI",
             "Fig. 4. UML Sequence Diagram: Dataset Upload, Cleaning &amp; ML Pipeline",
-            "Fig. 5. Detailed Data Flow Diagram (Level 1 DFD) of InsightAI",
-            "Fig. 6. Crow's Foot Entity-Relationship (E-R) Diagram of InsightAI Schema",
-            "Fig. 7. UML Class &amp; Service Module Diagram of InsightAI Backend",
-            "Fig. 8. DevOps CI/CD &amp; Production Cloud / Local Deployment Architecture",
+            "Fig. 5. Context-Level Data Flow Diagram (Level 0 DFD) of InsightAI",
+            "Fig. 6. Detailed Data Flow Diagram (Level 1 DFD) of InsightAI",
+            "Fig. 7. Chen Entity-Relationship (E-R) Diagram of InsightAI Database Schema",
+            "Fig. 8. UML Class &amp; Service Module Diagram of InsightAI Backend",
+            "Fig. 9. DevOps CI/CD &amp; Production Cloud / Local Deployment Architecture",
         ]),
         ("Chapter 4 — Methodology / Model Development", [
-            "Fig. 9. Machine Learning Feature Engineering &amp; Multi-Track Inference Pipeline",
+            "Fig. 10. Machine Learning Feature Engineering &amp; Multi-Track Inference Pipeline",
         ]),
         ("Chapter 6 — Results, Analysis &amp; Discussion", [
-            "Fig. 10. 30-Day Sales Forecast with 90% Prediction Intervals (Demo Dataset)",
-            "Fig. 11. Customer RFM Segment Revenue Contribution &amp; Cohort Distribution",
-            "Fig. 12. Revenue Anomaly Detection Timeline (Isolation Forest &amp; Z-Score)",
-            "Fig. 13. UI Snapshot: Public Landing Page &amp; Hero Analytics Showcase",
-            "Fig. 14. UI Snapshot: Split-Screen Authentication &amp; 1-Click Demo Access",
-            "Fig. 15. UI Snapshot: Executive Analytics Dashboard ($2.35M Revenue, 52.09% Margin)",
-            "Fig. 16. UI Snapshot: RFM Customer Segmentation &amp; K-Means Scatter Plot",
+            "Fig. 11. 30-Day Sales Forecast with 90% Prediction Intervals (Demo Dataset)",
+            "Fig. 12. Customer RFM Segment Revenue Contribution &amp; Cohort Distribution",
+            "Fig. 13. Revenue Anomaly Detection Timeline (Isolation Forest &amp; Z-Score)",
+            "Fig. 14. UI Snapshot: Public Landing Page &amp; Hero Analytics Showcase",
+            "Fig. 15. UI Snapshot: Split-Screen Authentication &amp; 1-Click Demo Access",
+            "Fig. 16. UI Snapshot: Executive Analytics Dashboard ($2.35M Revenue, 52.09% Margin)",
+            "Fig. 17. UI Snapshot: RFM Customer Segmentation &amp; K-Means Scatter Plot",
         ]),
     ]
-    _add_grouped_index(story, figure_groups, styles, item_space=3.5)
+    _add_grouped_index(story, figure_groups, styles, item_space=2.5)
 
     # ==================== PAGE X: LIST OF TABLES ====================
     story.append(PageBreak())

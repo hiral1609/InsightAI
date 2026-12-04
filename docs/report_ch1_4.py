@@ -270,31 +270,45 @@ def append_ch1_4(story, styles, make_table, next_template):
         styles,
     )
 
-    story.append(Paragraph("3.3 Data Flow Architecture (Level 1 DFD)", styles["SectionHeading"]))
+    story.append(Paragraph("3.3 Data Flow Architecture (Level 0 &amp; Level 1 DFD)", styles["SectionHeading"]))
     story.append(Paragraph(
-        "Using standard Yourdon-DeMarco notation, Fig. 5 traces how raw CSV/XLSX streams pass through Ingestion &amp; Validation "
-        "(Process 1.0), Automated Cleaning &amp; Role Mapping (Process 2.0), KPI Aggregation (Process 3.0), Predictive ML Suite "
-        "(Process 4.0), and Grounded AI / ReportLab Export (Processes 5.0–6.0) against five persistent data stores (D1–D5).",
+        "Using standard Yourdon-DeMarco notation, the Context-Level Data Flow Diagram (Level 0 DFD, Fig. 5) establishes the external "
+        "system boundary of InsightAI between Business Users, the PostgreSQL &amp; File Store (D1), and optional External LLM APIs. "
+        "Decomposing Process 0.0 yields the Detailed Level 1 DFD (Fig. 6), tracing Auth &amp; Upload (1.0), Clean &amp; Map Roles (2.0), "
+        "KPIs &amp; ML Inference (3.0), and Ask AI &amp; PDF Report (4.0) across persistent data stores D1–D3.",
+        styles["Body"],
+    ))
+    _fig(
+        story,
+        ASSETS / "fig6a_dfd_level0.png",
+        "Fig. 5. Context-Level Data Flow Diagram (Level 0 DFD) of InsightAI.",
+        styles,
+    )
+    story.append(Paragraph(
+        "Decomposing Context Process 0.0 exposes four internal sub-processes: Auth &amp; Upload (1.0), Clean &amp; Map Roles (2.0), "
+        "KPIs &amp; ML Inference (3.0), and Ask AI &amp; PDF Report (4.0), persisting structured records across Users &amp; Datasets DB (D1), "
+        "Raw &amp; Clean File Store (D2), and ML Results &amp; PDFs (D3), as depicted in the Level 1 DFD (Fig. 6).",
         styles["Body"],
     ))
     _fig(
         story,
         ASSETS / "fig6_dfd.png",
-        "Fig. 5. Detailed Data Flow Diagram (Level 1 DFD) of InsightAI.",
+        "Fig. 6. Detailed Data Flow Diagram (Level 1 DFD) of InsightAI.",
         styles,
     )
 
     story.append(Paragraph("3.4 Conceptual Entity-Relationship &amp; Relational Schema Design", styles["SectionHeading"]))
     story.append(Paragraph(
-        "Relational state is normalized across five SQLAlchemy ORM tables: users, datasets, dataset_columns, analytics_results, "
-        "and reports. Cascading foreign-key relationships guarantee orphan-free cleanup whenever a tenant deletes an uploaded "
-        "dataset. Fig. 6 presents the Crow's Foot Entity-Relationship diagram, and TABLE VII details all entity columns and constraints.",
+        "Relational state is normalized across five SQLAlchemy ORM entities: User, Dataset, DatasetColumn, AnalyticsResult, "
+        "and Report. Fig. 7 presents the Chen Entity-Relationship (E-R) diagram depicting entity rectangles, primary-key and "
+        "attribute ovals, relationship diamonds (Uploads, Defines, Generates, Summarizes, Exports), and cardinalities, while "
+        "TABLE VII specifies all SQL column types and constraints.",
         styles["Body"],
     ))
     _fig(
         story,
         ASSETS / "fig7_er.png",
-        "Fig. 6. Crow's Foot Entity-Relationship (E-R) Diagram of InsightAI Schema.",
+        "Fig. 7. Chen Entity-Relationship (E-R) Diagram of InsightAI Database Schema.",
         styles,
     )
     story.append(Paragraph("TABLE VII. NORMALIZED POSTGRESQL DATABASE SCHEMA SPECIFICATION", styles["TableLabel"]))
@@ -306,14 +320,14 @@ def append_ch1_4(story, styles, make_table, next_template):
     story.append(Paragraph("3.5 Object-Oriented Backend Class &amp; REST API Contracts", styles["SectionHeading"]))
     story.append(Paragraph(
         "Backend services follow strict single-responsibility boundaries among Dataset, DataProcessor, StorageService, "
-        "AnalyticsEngine, MLPredictorSuite, and LLMAndReportService, as illustrated in the UML Class diagram (Fig. 7). "
+        "AnalyticsEngine, MLPredictorSuite, and LLMAndReportService, as illustrated in the UML Class diagram (Fig. 8). "
         "All twenty-two authenticated HTTP endpoints exposed by FastAPI are documented in TABLE VIII.",
         styles["Body"],
     ))
     _fig(
         story,
         ASSETS / "fig5_class.png",
-        "Fig. 7. UML Class &amp; Service Module Diagram of InsightAI Backend.",
+        "Fig. 8. UML Class &amp; Service Module Diagram of InsightAI Backend.",
         styles,
     )
     _tbl(
@@ -331,13 +345,13 @@ def append_ch1_4(story, styles, make_table, next_template):
         Paragraph(
             "Production hosting pairs a Vercel global edge CDN serving static Vite + React bundles with a containerized FastAPI "
             "runtime backed by Render Managed PostgreSQL and AWS S3 (or local filesystem volumes in Docker Compose setups). "
-            "Automated GitHub Actions verify Vitest and Pytest prior to rollout, as shown in Fig. 8.",
+            "Automated GitHub Actions verify Vitest and Pytest prior to rollout, as shown in Fig. 9.",
             styles["Body"],
         ),
         Spacer(1, 0.06 * inch),
         Image(str(ASSETS / "fig_ci_deploy.png"), width=5.77 * inch, height=4.35 * inch, kind="proportional"),
         Spacer(1, 0.06 * inch),
-        Paragraph("Fig. 8. DevOps CI/CD &amp; Production Cloud / Local Deployment Architecture.", styles["Caption"]),
+        Paragraph("Fig. 9. DevOps CI/CD &amp; Production Cloud / Local Deployment Architecture.", styles["Caption"]),
     ]))
 
     # ==================== CHAPTER 4 ====================
@@ -348,13 +362,13 @@ def append_ch1_4(story, styles, make_table, next_template):
     story.append(Paragraph(
         "Following dataset ingestion and role verification, cleaned Pandas DataFrames enter a deterministic feature engineering "
         "stage that branches into three independent analytical tracks: (A) Daily Time-Series Forecasting, (B) RFM Customer "
-        "Value Clustering, and (C) Hybrid Revenue Anomaly Detection. Fig. 9 illustrates this multi-track pipeline.",
+        "Value Clustering, and (C) Hybrid Revenue Anomaly Detection. Fig. 10 illustrates this multi-track pipeline.",
         styles["Body"],
     ))
     _fig(
         story,
         ASSETS / "fig_ml_pipeline.png",
-        "Fig. 9. Machine Learning Feature Engineering &amp; Multi-Track Inference Pipeline.",
+        "Fig. 10. Machine Learning Feature Engineering &amp; Multi-Track Inference Pipeline.",
         styles,
     )
 
