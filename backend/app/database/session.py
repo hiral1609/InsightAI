@@ -13,6 +13,8 @@ elif db_url.startswith("postgresql://") and "+psycopg2" not in db_url:
 connect_args = {}
 if db_url.startswith("sqlite"):
     connect_args = {"check_same_thread": False}
+elif db_url.startswith("postgresql"):
+    connect_args = {"connect_timeout": 5}
 
 engine = create_engine(
     db_url,

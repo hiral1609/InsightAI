@@ -4,7 +4,7 @@ const API_BASE_URL = import.meta.env.VITE_API_URL || "/api";
 
 export const api = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 60000,
+  timeout: 45000,
 });
 
 api.interceptors.request.use((config) => {
@@ -34,6 +34,9 @@ export function getErrorMessage(err: unknown): string {
     const detail = err.response?.data?.detail;
     if (typeof detail === "string") return detail;
     if (Array.isArray(detail) && detail[0]?.msg) return String(detail[0].msg);
+    if (err.code === "ECONNABORTED" || !err.response) {
+      return "Backend server did not respond in time (sleeping or offline). Please wait a moment and try again, or verify your Render/API service.";
+    }
     return err.message || "Request failed";
   }
   return err instanceof Error ? err.message : "An unexpected error occurred";

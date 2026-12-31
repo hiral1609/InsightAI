@@ -14,7 +14,11 @@ configure_logging(settings.DEBUG)
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    Base.metadata.create_all(bind=engine)
+    try:
+        Base.metadata.create_all(bind=engine)
+    except Exception as exc:
+        import logging
+        logging.getLogger(__name__).error("Database init failed during startup: %s", exc)
     yield
 
 

@@ -8,10 +8,11 @@ import { useAuth } from "../context/AuthContext";
 import { useToast } from "../context/ToastContext";
 import { useDatasets } from "../hooks/useDataset";
 import { useBackendWarmup } from "../hooks/useBackendWarmup";
+import axios from "axios";
 import { api, getErrorMessage } from "../services/api";
 
 export default function AuthPage({ mode }: { mode: "login" | "register" | "forgot" }) {
-  useBackendWarmup();
+  const { status: backendStatus } = useBackendWarmup();
   const { login, register } = useAuth();
   const { loadDemoDataset } = useDatasets();
   const { addToast } = useToast();
@@ -65,8 +66,12 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
     try {
       try {
         await login("demo_chrome@insightai.dev", "Password123");
-      } catch {
-        await register("Demo Analyst", "demo_chrome@insightai.dev", "Password123", "InsightAI Demo Corp");
+      } catch (loginErr) {
+        if (axios.isAxiosError(loginErr) && loginErr.response?.status === 401) {
+          await register("Demo Analyst", "demo_chrome@insightai.dev", "Password123", "InsightAI Demo Corp");
+        } else {
+          throw loginErr;
+        }
       }
       await loadDemoDataset();
       addToast("Signed into Demo Workspace!", "success");
@@ -310,6 +315,23 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
                         {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                       </button>
                     </div>
+                  </div>
+                )}
+
+                {backendStatus !== "ready" && (
+                  <div className={`rounded-xl px-3 py-2 text-xs font-medium border flex items-center gap-2 ${
+                    backendStatus === "offline"
+                      ? "bg-rose-500/10 border-rose-400/30 text-rose-200"
+                      : "bg-amber-500/10 border-amber-400/30 text-amber-200"
+                  }`}>
+                    <span className={`w-2 h-2 rounded-full shrink-0 ${
+                      backendStatus === "offline" ? "bg-rose-400" : "bg-amber-400 animate-pulse"
+                    }`} />
+                    <span>
+                      {backendStatus === "offline"
+                        ? "Backend API server did not respond. Please ensure your Render/local backend is active."
+                        : "Connecting & waking up backend server..."}
+                    </span>
                   </div>
                 )}
 
