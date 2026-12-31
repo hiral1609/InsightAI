@@ -6,7 +6,7 @@ from app.core.config import get_settings
 from app.core.logging import configure_logging
 from app.core.rate_limit import RateLimitMiddleware
 from app.database.base import Base
-from app.database.session import engine
+from app.database.session import DB_MODE, engine
 
 settings = get_settings()
 configure_logging(settings.DEBUG)
@@ -49,4 +49,4 @@ app.include_router(reports.router)
 
 @app.get("/health", tags=["Health"])
 def health_check():
-    return {"status": "healthy", "app": settings.APP_NAME, "environment": settings.ENVIRONMENT}
+    return {"status": "healthy", "app": settings.APP_NAME, "environment": settings.ENVIRONMENT, "database": DB_MODE}
