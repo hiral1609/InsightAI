@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import {
   ArrowLeft, ArrowRight, BarChart3, Building2, CheckCircle2, Eye, EyeOff,
@@ -27,6 +27,19 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
   const [submitting, setSubmitting] = useState(false);
   const [wakingServer, setWakingServer] = useState(false);
   const [forgotSent, setForgotSent] = useState(false);
+
+  useEffect(() => {
+    setName("");
+    setCompany("");
+    setEmail("");
+    setPassword("");
+    setShowPassword(false);
+    setForgotSent(false);
+    if (mode === "login" || mode === "register") {
+      localStorage.removeItem("insightai_token");
+      localStorage.removeItem("insightai_active_dataset_id");
+    }
+  }, [mode]);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -236,7 +249,7 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
                 </Link>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-4">
+              <form onSubmit={handleSubmit} autoComplete="off" className="space-y-4">
                 {mode === "register" && (
                   <>
                     <div>
@@ -247,6 +260,8 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
                           type="text"
                           required
                           minLength={2}
+                          name="insightai_full_name"
+                          autoComplete="off"
                           value={name}
                           onChange={(e) => setName(e.target.value)}
                           placeholder="Alex Morgan"
@@ -260,6 +275,8 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
                         <Building2 className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
                         <input
                           type="text"
+                          name="insightai_company"
+                          autoComplete="off"
                           value={company}
                           onChange={(e) => setCompany(e.target.value)}
                           placeholder="Acme Analytics"
@@ -277,6 +294,8 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
                     <input
                       type="email"
                       required
+                      name="insightai_email"
+                      autoComplete="off"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="you@company.com"
@@ -301,6 +320,8 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
                         type={showPassword ? "text" : "password"}
                         required
                         minLength={6}
+                        name="insightai_password"
+                        autoComplete="new-password"
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
                         placeholder="••••••••"
