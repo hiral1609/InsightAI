@@ -65,7 +65,22 @@ export default function ReportsPage() {
   };
 
   if (!activeDataset && reports.length === 0) {
-    return <EmptyDatasetState onLoadDemo={loadDemoDataset} />;
+    return (
+      <EmptyDatasetState
+        accent="indigo"
+        icon={<FileText className="w-7 h-7" />}
+        badge="ReportLab + Matplotlib PDF Studio"
+        title="No Executive PDF Reports Generated Yet"
+        description="Load a dataset to compile board-ready multi-page PDF reports with KPI summary tables, forecast intervals, RFM clusters, and strategic recommendations."
+        sampleChips={["KPI Scorecards", "Sales Trend Plots", "RFM Breakdown", "Downloadable PDF"]}
+        highlights={[
+          { title: "Multi-Section Print Layout", detail: "Combines verified KPI tables, analytics commentary, and high-DPI Matplotlib charts." },
+          { title: "One-Click Export History", detail: "Every generated briefing is archived per account so you can download it anytime." },
+          { title: "Cloud & Local Storage", detail: "Streams PDF binaries cleanly over REST via ReportLab and StorageService." },
+        ]}
+        onLoadDemo={loadDemoDataset}
+      />
+    );
   }
 
   return (

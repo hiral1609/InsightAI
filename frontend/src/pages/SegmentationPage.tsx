@@ -41,7 +41,24 @@ export default function SegmentationPage() {
     runSegmentation();
   }, [runSegmentation]);
 
-  if (!activeDataset) return <EmptyDatasetState onLoadDemo={loadDemoDataset} />;
+  if (!activeDataset) {
+    return (
+      <EmptyDatasetState
+        accent="purple"
+        icon={<Users className="w-7 h-7" />}
+        badge="Track B · K-Means RFM Clustering"
+        title="Customer Segmentation Needs Transaction Data"
+        description="Activate a dataset containing customer IDs, order dates, and revenue to partition accounts via Recency, Frequency & Monetary (RFM) K-Means clustering."
+        sampleChips={["VIP Champions", "Loyal Customers", "Potential Loyalists", "At-Risk", "Lost Accounts"]}
+        highlights={[
+          { title: "Automated RFM Scoring", detail: "Aggregates Recency, Frequency, and Monetary totals per customer automatically." },
+          { title: "Standardized K-Means (k=5)", detail: "Scales behavioral features cleanly before grouping buyers into 5 clear cohorts." },
+          { title: "Pareto Revenue Visibility", detail: "Spot the top VIP share driving disproportionate revenue & retention value." },
+        ]}
+        onLoadDemo={loadDemoDataset}
+      />
+    );
+  }
   if (loading && !data) {
     return (
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">

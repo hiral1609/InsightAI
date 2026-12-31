@@ -83,7 +83,24 @@ export default function InsightsChatPage() {
     }
   };
 
-  if (!activeDataset) return <EmptyDatasetState onLoadDemo={loadDemoDataset} />;
+  if (!activeDataset) {
+    return (
+      <EmptyDatasetState
+        accent="cyan"
+        icon={<Bot className="w-7 h-7" />}
+        badge="Pandas-Grounded Conversational AI"
+        title="Ask InsightAI — Chat With Verified Numbers"
+        description="Select or upload a dataset to generate automated executive summaries and ask plain-English questions backed deterministically by Pandas aggregations."
+        sampleChips={SUGGESTED_QUESTIONS.slice(0, 4)}
+        highlights={[
+          { title: "Zero-Hallucination Grounding", detail: "Every dollar figure, growth % & top product is computed deterministically before answering." },
+          { title: "Inline Recharts Visuals", detail: "Relevant answers automatically render responsive bar or trend line charts inside chat." },
+          { title: "Built-In Offline Fallback", detail: "Works seamlessly with OpenAI/Gemini APIs or the zero-key rule-based engine." },
+        ]}
+        onLoadDemo={loadDemoDataset}
+      />
+    );
+  }
 
   return (
     <div className="space-y-6">

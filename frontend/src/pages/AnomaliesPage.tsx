@@ -34,7 +34,24 @@ export default function AnomaliesPage() {
     runDetection();
   }, [runDetection]);
 
-  if (!activeDataset) return <EmptyDatasetState onLoadDemo={loadDemoDataset} />;
+  if (!activeDataset) {
+    return (
+      <EmptyDatasetState
+        accent="amber"
+        icon={<Activity className="w-7 h-7" />}
+        badge="Track C · Isolation Forest & Z-Score Radar"
+        title="Revenue Anomaly Detection is Ready"
+        description="Upload transactional sales data or load the demo workspace to scan daily timelines for unusual promotional spikes, bulk enterprise orders, or sudden drops."
+        sampleChips={["Isolation Forest", "Rolling Z-Score", "1.5x IQR Guard", "Severity Badges"]}
+        highlights={[
+          { title: "Hybrid Outlier Detection", detail: "Combines Isolation Forest tree depth with rolling statistical Z-score & IQR bounds." },
+          { title: "Severity Ranking", detail: "Tags every flagged date as High, Medium, or Low severity with exact % deviation." },
+          { title: "Plain-English Explanations", detail: "Highlights expected vs actual daily revenue and key driver explanations automatically." },
+        ]}
+        onLoadDemo={loadDemoDataset}
+      />
+    );
+  }
   if (loading && !data) return <CardSkeleton className="h-72" />;
   if (error) return <ErrorState message={error} onRetry={runDetection} />;
   if (!data) return null;

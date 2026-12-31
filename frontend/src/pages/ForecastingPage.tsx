@@ -45,7 +45,24 @@ export default function ForecastingPage() {
     runForecast();
   }, [runForecast]);
 
-  if (!activeDataset) return <EmptyDatasetState onLoadDemo={loadDemoDataset} />;
+  if (!activeDataset) {
+    return (
+      <EmptyDatasetState
+        accent="emerald"
+        icon={<TrendingUp className="w-7 h-7" />}
+        badge="Track A · Predictive Time-Series Engine"
+        title="Sales Forecasting Studio Needs a Dataset"
+        description="Select an uploaded CSV/Excel sheet with a date and revenue column—or launch the demo workspace—to project future revenue horizons with confidence intervals."
+        sampleChips={["7-Day Forecast", "30-Day Outlook", "90-Day Quarter", "XGBoost · RF · Linear · MA"]}
+        highlights={[
+          { title: "Multi-Model Competition", detail: "Compare XGBoost, Random Forest, Linear Regression & Moving Average side by side." },
+          { title: "Verified Holdout Metrics", detail: "Automatic 80/20 chronological evaluation reporting MAE, RMSE & MAPE accuracy." },
+          { title: "90% Prediction Bands", detail: "Visual upper and lower uncertainty cones plotted directly atop historical revenue." },
+        ]}
+        onLoadDemo={loadDemoDataset}
+      />
+    );
+  }
 
   const chartData = data
     ? [
