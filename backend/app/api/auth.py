@@ -18,7 +18,7 @@ router = APIRouter(prefix="/api/auth", tags=["Authentication"])
 
 @router.post("/register", response_model=TokenResponse, status_code=status.HTTP_201_CREATED)
 def register(payload: UserRegister, db: Session = Depends(get_db)):
-    existing = db.query(User).filter(User.email == payload.email.lower()).first()
+    existing = db.query(User).filter(User.email == payload.email.strip().lower()).first()
     if existing:
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Email is already registered")
 
@@ -28,7 +28,7 @@ def register(payload: UserRegister, db: Session = Depends(get_db)):
 
     user = User(
         name=payload.name.strip(),
-        email=payload.email.lower(),
+        email=payload.email.strip().lower(),
         hashed_password=get_password_hash(payload.password),
         role=role,
         company=payload.company.strip() if payload.company else None,
@@ -43,7 +43,7 @@ def register(payload: UserRegister, db: Session = Depends(get_db)):
 
 @router.post("/login", response_model=TokenResponse)
 def login(payload: UserLogin, db: Session = Depends(get_db)):
-    user = db.query(User).filter(User.email == payload.email.lower()).first()
+    user = db.query(User).filter(User.email == payload.email.strip().lower()).first()
     if not user or not verify_password(payload.password, user.hashed_password):
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
@@ -76,7 +76,7 @@ def update_me(
 @router.post("/forgot-password")
 def forgot_password(payload: ForgotPasswordRequest, db: Session = Depends(get_db)):
     # Always return a generic success message to prevent email enumeration
-    _ = db.query(User).filter(User.email == payload.email.lower()).first()
+    _ = db.query(User).filter(User.email == payload.email.strip().lower()).first()
     return {
         "message": "If an account exists for that email address, password reset instructions have been dispatched."
     }

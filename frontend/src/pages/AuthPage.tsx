@@ -27,6 +27,7 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
   const [submitting, setSubmitting] = useState(false);
   const [wakingServer, setWakingServer] = useState(false);
   const [forgotSent, setForgotSent] = useState(false);
+  const [authError, setAuthError] = useState<string | null>(null);
 
   useEffect(() => {
     setName("");
@@ -35,6 +36,7 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
     setPassword("");
     setShowPassword(false);
     setForgotSent(false);
+    setAuthError(null);
     if (mode === "login" || mode === "register") {
       localStorage.removeItem("insightai_token");
       localStorage.removeItem("insightai_active_dataset_id");
@@ -45,6 +47,7 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
     e.preventDefault();
     setSubmitting(true);
     setWakingServer(false);
+    setAuthError(null);
     const wakeTimer = setTimeout(() => setWakingServer(true), 3000);
     try {
       if (mode === "login") {
@@ -64,7 +67,9 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
         addToast("Password reset instructions sent if the account exists.", "info");
       }
     } catch (err) {
-      addToast(getErrorMessage(err), "error");
+      const msg = getErrorMessage(err);
+      setAuthError(msg);
+      addToast(msg, "error");
     } finally {
       clearTimeout(wakeTimer);
       setWakingServer(false);
@@ -75,6 +80,7 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
   const handleInstantDemoSignIn = async () => {
     setSubmitting(true);
     setWakingServer(false);
+    setAuthError(null);
     const wakeTimer = setTimeout(() => setWakingServer(true), 3000);
     try {
       try {
@@ -90,7 +96,9 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
       addToast("Signed into Demo Workspace!", "success");
       navigate("/dashboard");
     } catch (err) {
-      addToast(getErrorMessage(err), "error");
+      const msg = getErrorMessage(err);
+      setAuthError(msg);
+      addToast(msg, "error");
     } finally {
       clearTimeout(wakeTimer);
       setWakingServer(false);
@@ -336,6 +344,20 @@ export default function AuthPage({ mode }: { mode: "login" | "register" | "forgo
                         {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                       </button>
                     </div>
+                  </div>
+                )}
+
+                {authError && mode === "login" && (
+                  <div className="rounded-xl px-3.5 py-2.5 text-xs border bg-rose-500/10 border-rose-400/30 text-rose-200 space-y-1.5">
+                    <p className="font-semibold">{authError}</p>
+                    <p className="text-slate-300 leading-relaxed">
+                      Old accounts stored in Render&apos;s expired 30-day free database are no longer present on the fallback store.
+                      Please{" "}
+                      <Link to="/register" className="text-purple-300 font-semibold underline hover:text-white">
+                        Create Account
+                      </Link>{" "}
+                      once to re-register your email, or use 1-Click Demo below.
+                    </p>
                   </div>
                 )}
 
